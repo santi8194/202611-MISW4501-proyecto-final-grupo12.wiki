@@ -1,4 +1,4 @@
-##Proyecto Integrador I ‐ Grupo 12
+# Proyecto Integrador I ‐ Grupo 12
 ### Integrantes
 
 Nombre | Correo Electrónico | Usuario GitHub
