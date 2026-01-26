@@ -1,6 +1,4 @@
-#### Aspectos generales - condiciones del proceso de desarrollo
-* [Aspectos generales - Entregas por iteración](condiciones-del-proceso-de-desarrollo)
-* [Fuentes de diseño                          ](fuentes-diseno)
+### Semana 1
+* [Acta de Constitución del Proyecto](https://drive.google.com/file/d/18wTnAP0xDIkaxPNghwLR1hSCX5-xJVvK/view?usp=drive_link)
 
-#### Flujo de trabajo
-* [Manejo de repositorios y ramas](Manejo-de-repositorios-y-ramas)
+
