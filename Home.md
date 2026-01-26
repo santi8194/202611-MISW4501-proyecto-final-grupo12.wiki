@@ -10,8 +10,8 @@ Mariana Díaz | m.diaza2@uniandes.edu.co | @marianadiaz179
 Orlando Giovanny Solarte Delgado | o.solarte@uniandes.edu.co | @orsolarte4221
 
 
-### Acuerdos de equipo
-1. Realizar entregas semanales los sabados en la noche
+## Acuerdos de equipo
+1. Realizar entregas semanales los sábados en la noche
 2. Reuniones de planificación martes 8pm
 3. Grupo de Whatsapp para comunicaciones adicional a Slack
 4. Al menos un miembro del equipo debe asistir a la reunión sincrónica semanal
