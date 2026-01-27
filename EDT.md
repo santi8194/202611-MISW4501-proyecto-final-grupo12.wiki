@@ -1,5 +1,7 @@
 # Estructura de Desglose de Trabajo
 
-![Option A_B Decision Flow-2026-01-27-052652](https://github.com/user-attachments/assets/d27b62c6-4632-433e-b4e7-52dce41a8ca0)
+![Option A_B Decision Flow-2026-01-27-053906](https://github.com/user-attachments/assets/fb80fe94-9574-44b7-9d9b-2568948b1fec)
+
+
 
 # Estructura de Desglose del Trabajo (EDT) Tabular
