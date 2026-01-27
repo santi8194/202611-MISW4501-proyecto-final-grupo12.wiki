@@ -4,4 +4,4 @@
 
 ### Semana 2
 
-* Documento de alcance ‐ EDT
+* [EDT](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/EDT)
