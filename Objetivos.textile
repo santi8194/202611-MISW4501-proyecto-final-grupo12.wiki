@@ -1,0 +1,46 @@
+<table>
+  <tr>
+    <th colspan="2">Objetivo de Negocio</th>
+  </tr>
+  <tr>
+    <td>Descripción del objetivo</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Tiempo de cumplimiento</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Mejora esperada del negocio</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cómo considera que puede afectar la arquitectura 
+del negocio este objetivo</td>
+    <td></td>
+  </tr>
+</table>
+
+
+<table>
+  <tr>
+    <th colspan="2">Objetivo de Negocio</th>
+  </tr>
+  <tr>
+    <td>Descripción del objetivo</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Tiempo de cumplimiento</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Mejora esperada del negocio</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cómo considera que puede afectar la arquitectura 
+del negocio este objetivo</td>
+    <td></td>
+  </tr>
+</table>
