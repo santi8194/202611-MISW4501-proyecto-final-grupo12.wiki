@@ -5,3 +5,4 @@
 ### Semana 2
 
 * [EDT](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/EDT)
+* [Objetivos](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Objetivos)
