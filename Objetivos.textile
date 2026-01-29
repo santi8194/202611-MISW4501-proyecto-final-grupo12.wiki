@@ -4,23 +4,34 @@
   </tr>
   <tr>
     <td>Descripción del objetivo</td>
-    <td></td>
+    <td>Incrementar la conversión de reservas y los ingresos del negocio mediante la optimización de la experiencia de usuario en los procesos de búsqueda, consulta de disponibilidad y creación de reservas, logrando una reducción significativa de los tiempos de respuesta y eliminando fricciones a lo largo del flujo de reserva.</td>
   </tr>
   <tr>
     <td>Tiempo de cumplimiento</td>
-    <td></td>
+    <td>12 meses posteriores a la puesta en producción de la nueva solución digital, con validación progresiva durante pruebas de carga y pruebas de usuario en el prototipo.</td>
   </tr>
   <tr>
     <td>Mejora esperada del negocio</td>
-    <td></td>
+    <td>
+	•	Reducción del abandono de búsqueda y carrito del 25–30% actual al 8–10%.
+	•	Incremento de la tasa de conversión de reservas en al menos 15% durante el primer año.
+	•	Incremento sostenido de ingresos asociado al aumento de reservas confirmadas.
+</td>
   </tr>
   <tr>
     <td>Cómo considera que puede afectar la arquitectura 
 del negocio este objetivo</td>
-    <td></td>
+    <td>
+Este objetivo obliga a la arquitectura a priorizar latencia baja y consistencia del flujo de reserva, lo cual implica:
+	•	Separación clara entre servicios de búsqueda, disponibilidad y reservas.
+	•	Uso de mecanismos de caché, índices optimizados y consultas eficientes.
+	•	Arquitectura distribuida que permita escalar horizontalmente los servicios más sensibles al tiempo de respuesta.
+	•	Cumplimiento de SLA durante las pruebas para lograr tiempo de respuesta de búsqueda ≤ 800 ms y tiempo de consulta de disponibilidad ≤ 200.
+</td>
   </tr>
 </table>
 
+---
 
 <table>
   <tr>
@@ -28,19 +39,67 @@ del negocio este objetivo</td>
   </tr>
   <tr>
     <td>Descripción del objetivo</td>
-    <td></td>
+    <td>Garantizar la continuidad operativa y el crecimiento sostenido del negocio para poder soportar altos volúmenes transaccionales, incluyendo picos de hasta 8.000 transacciones, manteniendo una disponibilidad mínima mensual del 99.95%, incluso durante temporadas de alta demanda, sin degradar la experiencia del usuario ni interrumpir la operación del negocio.</td>
   </tr>
   <tr>
     <td>Tiempo de cumplimiento</td>
-    <td></td>
+    <td>Desde la puesta en producción de la solución, con validación progresiva durante el primer año y soporte al crecimiento proyectado durante los próximos 3 años</td>
   </tr>
   <tr>
     <td>Mejora esperada del negocio</td>
-    <td></td>
+    <td>	•	Continuidad operativa garantizada durante eventos de alta demanda y temporadas altas.
+	•	Protección de ingresos al evitar caídas o degradaciones del sistema.
+	•	Capacidad de absorber incrementos sostenidos de demanda sin rediseños arquitectónicos.
+	•	Soporte al crecimiento del 30% anual en el volumen de reservas durante los próximos 3 años.</td>
   </tr>
   <tr>
     <td>Cómo considera que puede afectar la arquitectura 
 del negocio este objetivo</td>
-    <td></td>
+    <td>Este objetivo obliga a que la arquitectura:
+	•	Sea distribuida, modular y desacoplada, permitiendo escalar componentes de forma independiente.
+	•	Soporte escalamiento horizontal para manejar picos de hasta 8.000 transacciones.
+	•	Incorpore mecanismos de alta disponibilidad y tolerancia a fallos.
+	•	Considere explícitamente atributos de calidad como disponibilidad, escalabilidad, resiliencia y recuperación.
+	•	Incluya estrategias de respaldo y recuperación que soporten los objetivos de continuidad del negocio.</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <th colspan="2">Objetivo de Negocio</th>
+  </tr>
+  <tr>
+    <td>Descripción del objetivo</td>
+    <td>Reducir riesgos financieros, operativos y legales asegurando que los procesos de pagos y reservas sean confiables, seguros y desacoplados, cumpliendo con normativas internacionales y evitando fallos que impacten directamente los ingresos y la confianza del cliente.</td>
+  </tr>
+  <tr>
+    <td>Tiempo de cumplimiento</td>
+    <td>12 meses, con cumplimiento progresivo validado mediante pruebas funcionales, de seguridad y auditorías técnicas durante el proyecto.</td>
+  </tr>
+  <tr>
+    <td>Mejora esperada del negocio</td>
+    <td>
+	•.      Reducción de pérdidas económicas asociadas a fallos de pago o inconsistencias de inventario en al menos 50%.
+	•	Procesamiento de pagos ≤ 3 s (p95).
+	•	Mayor confianza de clientes, hoteles y agencias.
+	•	Tasa de errores técnicos en pagos ≤ 5%.
+	•	Integración funcional con al menos un proveedor de pagos.
+	•	Implementación de hold de 15 minutos en escenarios concurrentes.
+	•	Cumplimiento de PCI-DSS 3.2.1, GDPR y normativas locales dentro de 12 meses.
+	•	Cobertura de pruebas automatizadas ≥ 70% en servicios críticos.
+</td>
+  </tr>
+  <tr>
+    <td>Cómo considera que puede afectar la arquitectura 
+del negocio este objetivo</td>
+    <td>
+Este objetivo impacta directamente en:
+	•	Desacoplamiento del servicio de pagos para evitar propagación de fallos.
+	•	Implementación de mecanismos de reserva provisional (hold) para prevenir sobreventa.
+	•	Diseño orientado a seguridad, cumplimiento normativo y auditoría.
+	•	Aislamiento de datos sensibles y control estricto de accesos.
+</td>
   </tr>
 </table>
