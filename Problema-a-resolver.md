@@ -1,5 +1,3 @@
-## Problema a resolver
-
 La plataforma actual de reservas de **TravelHub** presenta limitaciones críticas en rendimiento, escalabilidad, seguridad y mantenibilidad, derivadas de una arquitectura altamente acoplada y de procesos de integración con sistemas externos poco optimizados. Estas deficiencias provocan tiempos de respuesta elevados, inconsistencias en la disponibilidad hotelera, sobreventas, una alta tasa de abandono del carrito de compra y riesgos significativos de incumplimiento normativo.
 
 Como consecuencia, la organización enfrenta pérdidas económicas, deterioro de la experiencia del usuario y una capacidad limitada para innovar y adaptarse al crecimiento proyectado del negocio, lo que pone en riesgo la continuidad operativa y la competitividad de la compañía.
