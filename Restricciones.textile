@@ -1,0 +1,201 @@
+<br>
+
+<h1> *Restricciones de Negocio*</h1>
+
+<br>
+
+<table>
+  <tr>
+    <th colspan="2">Restricción de Negocio</th>
+  </tr>
+  <tr>
+    <td>Descripción de la restricción</td>
+    <td>El proyecto debe completarse en un plazo máximo de 16 semanas para presentar una prueba de concepto funcional.</td>
+  </tr>
+  <tr>
+    <td>Usuario que la expresa</td>
+    <td>Dirección del proyecto.</td>
+  </tr>
+  <tr>
+    <td>Justificación para esta restricción</td>
+    <td> El proyecto hace parte del cronograma académico del curso y la demostración en la semana 16 es crítica para evaluar la viabilidad técnica y de negocio de la solución. </td>
+  </tr>
+  <tr>
+    <td>Cómo considera que puede afectar la arquitectura 
+del negocio esta restricción</td>
+    <td>
+Limita el nivel de profundidad de la solución arquitectónica, obligando a priorizar una arquitectura modular y evolutiva, enfocada en un subconjunto de funcionalidades críticas y evitando soluciones excesivamente complejas o de alto esfuerzo inicial.
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <th colspan="2">Restricción de Negocio</th>
+  </tr>
+  <tr>
+    <td>Descripción de la restricción</td>
+    <td>El desarrollo del prototipo debe realizarse con un presupuesto restringido, priorizando el uso de tecnologías open-source.</td>
+  </tr>
+  <tr>
+    <td>Usuario que la expresa</td>
+    <td>Dirección financiera y general de TravelHub.</td>
+  </tr>
+  <tr>
+    <td>Justificación para esta restricción</td>
+    <td>Antes de realizar una inversión significativa en licencias comerciales o infraestructura propietaria, se requiere validar la viabilidad técnica de la nueva arquitectura mediante un prototipo funcional.</td>
+  </tr>
+  <tr>
+    <td>Cómo considera que puede afectar la arquitectura 
+del negocio esta restricción</td>
+    <td>
+Condiciona la selección de frameworks, bases de datos, herramientas de mensajería y observabilidad, favoreciendo componentes open-source y arquitecturas desacopladas que permitan reemplazar tecnologías en el futuro sin afectar el diseño global.
+</td>
+  </tr>
+</table>
+
+---
+
+
+<table>
+  <tr>
+    <th colspan="2">Restricción de Negocio</th>
+  </tr>
+  <tr>
+    <td>Descripción de la restricción</td>
+    <td>El sistema debe cumplir con regulaciones de protección de datos personales, en particular LGPD (Brasil), además de otras normativas aplicables como GDPR.</td>
+  </tr>
+  <tr>
+    <td>Usuario que la expresa</td>
+    <td>Área de cumplimiento y seguridad de la información.</td>
+  </tr>
+  <tr>
+    <td>Justificación para esta restricción</td>
+    <td>TravelHub opera en múltiples países y gestiona datos personales y financieros sensibles; el incumplimiento regulatorio representa riesgos legales, financieros y reputacionales altos para la organización.</td>
+  </tr>
+  <tr>
+    <td>Cómo considera que puede afectar la arquitectura 
+del negocio esta restricción</td>
+    <td>
+Impone decisiones arquitectónicas relacionadas con gestión de datos, como segmentación por país, control de acceso basado en roles, trazabilidad, auditoría, cifrado en tránsito y en reposo, y mecanismos para anonimización o eliminación de datos personales.
+</td>
+  </tr>
+</table>
+
+<br>
+
+<h1> *Restricciones de Tecnología*</h1>
+
+<br>
+
+
+<table>
+  <tr>
+    <th colspan="2">Restricción de Tecnología</th>
+  </tr>
+  <tr>
+    <td>Descripción de la restricción</td>
+    <td>El equipo de trabajo está conformado por un máximo de 5 personas para todas las fases del proyecto.</td>
+  </tr>
+  <tr>
+    <td>Usuario que la expresa</td>
+    <td>Dirección del proyecto.</td>
+  </tr>
+  <tr>
+    <td>Justificación para esta restricción</td>
+    <td>El tamaño del equipo corresponde a la naturaleza académica del proyecto y a la disponibilidad real de recursos humanos.</td>
+  </tr>
+  <tr>
+    <td>Cómo considera que puede afectar la arquitectura 
+del negocio esta restricción</td>
+    <td>
+Limita la complejidad tecnológica y favorece decisiones arquitectónicas simples, estandarizadas y con bajo costo de mantenimiento, evitando soluciones que requieran alta especialización o gestión operativa compleja.
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <th colspan="2">Restricción de Tecnología</th>
+  </tr>
+  <tr>
+    <td>Descripción de la restricción</td>
+    <td>La solución debe ser independiente del proveedor de nube, permitiendo portabilidad entre plataformas (actualmente AWS).</td>
+  </tr>
+  <tr>
+    <td>Usuario que la expresa</td>
+    <td>Dirección tecnológica y Arquitectura</td>
+  </tr>
+  <tr>
+    <td>Justificación para esta restricción</td>
+    <td>Reducir el riesgo de dependencia de un único proveedor y facilitar la negociación de costos, escalabilidad y continuidad del negocio en el futuro.</td>
+  </tr>
+  <tr>
+    <td>Cómo considera que puede afectar la arquitectura 
+del negocio esta restricción</td>
+    <td>
+Restringe el uso de servicios propietarios específicos de un proveedor cloud y favorece el uso de contenedores, orquestadores estándar y servicios desacoplados que puedan desplegarse en distintos entornos.
+</td>
+  </tr>
+</table>
+
+---
+
+
+<table>
+  <tr>
+    <th colspan="2">Restricción de Tecnología</th>
+  </tr>
+  <tr>
+    <td>Descripción de la restricción</td>
+    <td>El sistema debe soportar un despliegue activo-activo en al menos dos regiones geográficas.</td>
+  </tr>
+  <tr>
+    <td>Usuario que la expresa</td>
+    <td>Área de infraestructura y DevOps.</td>
+  </tr>
+  <tr>
+    <td>Justificación para esta restricción</td>
+    <td>La plataforma requiere alta disponibilidad, tolerancia a fallos regionales y reducción de tiempos de recuperación ante desastres, especialmente en temporadas de alta demanda.</td>
+  </tr>
+  <tr>
+    <td>Cómo considera que puede afectar la arquitectura 
+del negocio esta restricción</td>
+    <td>
+Impone decisiones relacionadas con replicación de datos, consistencia, balanceo de carga global, manejo de latencia y sincronización entre regiones, incrementando la complejidad del diseño y de la infraestructura.
+</td>
+  </tr>
+</table>
+
+---
+
+
+
+<table>
+  <tr>
+    <th colspan="2">Restricción de Tecnología</th>
+  </tr>
+  <tr>
+    <td>Descripción de la restricción</td>
+    <td>El sistema debe cumplir con parámetros estrictos de disponibilidad y recuperación, incluyendo una disponibilidad mínima del 99.95% mensual, un RTO (Recovery Time Objective) menor o igual a 15 minutos y un RPO (Recovery Point Objective) menor o igual a 5 minutos.</td>
+  </tr>
+  <tr>
+    <td>Usuario que la expresa</td>
+    <td>Área de infraestructura y operaciones. Dirección de Tecnología.</td>
+  </tr>
+  <tr>
+    <td>Justificación para esta restricción</td>
+    <td>TravelHub opera como una plataforma transaccional, donde la indisponibilidad del sistema impacta directamente los ingresos, la experiencia del usuario y la confianza de hoteles y agencias. Los niveles actuales de disponibilidad son insuficientes para soportar el crecimiento proyectado y las temporadas de alta demanda..</td>
+  </tr>
+  <tr>
+    <td>Cómo considera que puede afectar la arquitectura 
+del negocio esta restricción</td>
+    <td>
+Obliga a diseñar una arquitectura altamente resiliente, con redundancia geográfica, replicación de datos, monitoreo continuo, detección temprana de fallas y mecanismos de recuperación automática. También condiciona decisiones sobre consistencia de datos, tolerancia a fallos y complejidad operativa del despliegue.
+</td>
+  </tr>
+</table>
