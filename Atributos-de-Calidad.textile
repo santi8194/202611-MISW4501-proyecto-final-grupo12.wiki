@@ -1,0 +1,120 @@
+<br>
+
+<h1> *Atributos de Calidad*</h1>
+
+<br>
+
+<table>
+  <tr>
+    <th colspan="2">Atributo de calidad</th>
+  </tr>
+  <tr>
+    <td>Atributo</td>
+    <td>Desempeño</td>
+  </tr>
+  <tr>
+    <td>En que situación es importante este atributo de calidad</td>
+    <td>Este atributo es crítico cuando los usuarios realizan búsquedas de hospedaje, consultan disponibilidad, cargan el detalle de una propiedad o revisan su histórico de reservas, especialmente en momentos de alta concurrencia. El bajo desempeño actual genera abandono de carritos (25–30%) y pérdidas económicas estimadas en USD $300,000 anuales.</td>
+  </tr>
+  <tr>
+    <td>Métricas y criterios</td>
+    <td>
+	•	Tiempo de respuesta de búsqueda: ≤ 800 ms
+	•	Carga del detalle de propiedad: ≤ 500 ms
+	•	Consulta de disponibilidad en tiempo real: ≤ 200 ms
+	•	Creación de reserva: ≤ 1.5 s (p95)
+	•	Histórico de reservas: ≤ 1 s (p95)
+	•	Cada 100 ms adicionales de latencia incrementan significativamente la pérdida de clientes
+	•	Situación actual: búsquedas de 3–5 s, histórico 6–8 s
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <th colspan="2">Atributo de calidad</th>
+  </tr>
+  <tr>
+    <td>Atributo</td>
+    <td>Escalabilidad</td>
+  </tr>
+  <tr>
+    <td>En que situación es importante este atributo de calidad</td>
+    <td>La escalabilidad es esencial durante picos estacionales de demanda, cuando el número de usuarios concurrentes y transacciones por minuto se multiplica. Actualmente el sistema colapsa bajo carga, llegando al 85% de CPU y rechazando hasta 40% de las peticiones.</td>
+  </tr>
+  <tr>
+    <td>Métricas y criterios</td>
+    <td>
+	•	Capacidad base: 100 usuarios concurrentes por país
+	•	Picos estacionales: hasta 600 usuarios concurrentes por país
+	•	Transacciones por minuto:
+	•	Base: 150 TPM
+	•	Pico: 800 TPM
+	•	Escalamiento horizontal automático (auto-scaling)
+	•	Crecimiento proyectado: Propiedades: 1,200 → 2,500 (108%)
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <th colspan="2">Atributo de calidad</th>
+  </tr>
+  <tr>
+    <td>Atributo</td>
+    <td>Disponibilidad</td>
+  </tr>
+  <tr>
+    <td>En que situación es importante este atributo de calidad</td>
+    <td>Este atributo es crítico para garantizar la operación 24/7 de la plataforma, especialmente durante fallas de infraestructura, despliegues de nuevas versiones o desastres regionales. Actualmente, cualquier mantenimiento implica 2–4 horas de caída, lo cual es inaceptable para una plataforma de viajes multi-país.</td>
+  </tr>
+  <tr>
+    <td>Métricas y criterios</td>
+    <td>
+	•	Disponibilidad objetivo: ≥ 99.95% mensual
+	•	Máximo 21.6 minutos de downtime al mes
+	•	RTO (Recovery Time Objective): ≤ 15 minutos
+	•	RPO (Recovery Point Objective): ≤ 5 minutos
+	•	Despliegues sin downtime
+	•	Health checks cada 10 segundos
+	•	Replicación geográfica activa-activa en mínimo 2 regiones
+	•	Capacidad de detectar fallas críticas en < 500 ms
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <th colspan="2">Atributo de calidad</th>
+  </tr>
+  <tr>
+    <td>Atributo</td>
+    <td>Seguridad</td>
+  </tr>
+  <tr>
+    <td>En que situación es importante este atributo de calidad</td>
+    <td>La seguridad es fundamental durante el procesamiento de pagos, manejo de datos personales, accesos administrativos y cumplimiento regulatorio internacional.
+TravelHub ha tenido 3 incidentes de seguridad en 18 meses y pérdidas anuales por fraude cercanas a USD $180,000.</td>
+  </tr>
+  <tr>
+    <td>Métricas y criterios</td>
+    <td>
+	•	Cumplimiento PCI-DSS 3.2.1
+	•	Tokenización de tarjetas (nunca almacenar datos crudos)
+	•	Ecriptación en tránsito: TLS 1.2+
+	•	Encriptación en reposo: AES-256
+	•	Detección de fraude y anomalías: < 2 segundos
+	•	Autenticación multifactor (MFA) para usuarios administrativos
+	•	Control de acceso basado en roles (RBAC)
+	•	Auditoría completa
+	•	GDPR (Europa)
+	•	LGPD (Brasil)
+</td>
+  </tr>
+</table>
