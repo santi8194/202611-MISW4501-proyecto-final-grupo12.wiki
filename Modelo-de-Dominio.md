@@ -1,4 +1,4 @@
-<img width="2343" height="1378" alt="image" src="https://github.com/user-attachments/assets/e6fc9b7d-19f6-4f0a-b215-5a63b0ae9ae4" />
+<img  alt="image" src="https://github.com/user-attachments/assets/e6fc9b7d-19f6-4f0a-b215-5a63b0ae9ae4" />
 
 
 ## Modelo de Dominio (VC-002)
