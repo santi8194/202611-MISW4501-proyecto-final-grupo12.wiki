@@ -11,4 +11,4 @@
 
 #### Visión de Arquitectura
 * [Problema a resolver](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Problema-a-resolver)
-* [Problema a resolver](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Dominio)
+* [Modelo de Dominio](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Dominio)
