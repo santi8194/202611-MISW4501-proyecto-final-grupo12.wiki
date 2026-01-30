@@ -11,7 +11,7 @@
 
 #### Visión de Arquitectura
 * [Problema a resolver](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Problema-a-resolver)
-* [Objetivo de los interesados](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Objetivos-de-los-Interesados)
+* [Objetivos de los interesados](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Objetivos-de-los-Interesados)
 * [Modelo de Contexto](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Contexto)
 * [Modelo de Dominio](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Dominio)
 
