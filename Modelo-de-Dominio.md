@@ -71,9 +71,9 @@ Los Value Objects representan conceptos **sin identidad propia**, definidos úni
 
 ---
 
-### Consideraciones de Evolución
 
-El modelo está diseñado para evolucionar en futuras iteraciones, donde podrán incorporarse conceptos como:
+
+El modelo se podrá destilar para incorporarse conceptos como:
 - Reseñas y calificaciones de usuarios
 - Gestión avanzada de inventario por canal o tarifa
 - Reglas fiscales y de conversión monetaria más detalladas
