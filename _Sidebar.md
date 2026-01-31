@@ -9,6 +9,7 @@
 * [Restricciones](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Restricciones)
 * [Atributos de calidad](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Atributos-de-Calidad)
 * [Backlog de Arquitectura](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Backlog-de-Arquitectura)
+* [Estrategia de pruebas](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Estrategia-de-pruebas)
 
 #### Visión de Arquitectura
 * [Problema a resolver](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Problema-a-resolver)
