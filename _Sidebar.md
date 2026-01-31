@@ -16,4 +16,5 @@
 * [Modelo de Contexto](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Contexto)
 * [Modelo de Dominio](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Dominio)
 * [Riesgos del Proyecto](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Riesgos-del-Proyecto)
+* [Restricciones de Negocio y Arquitectura](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Riesgos-del-Proyecto)
 
