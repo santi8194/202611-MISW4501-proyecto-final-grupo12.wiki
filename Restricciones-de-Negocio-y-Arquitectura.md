@@ -45,7 +45,7 @@
    El Equipo de desarrollo  ha introducido una restricción del stack tecnológico. Esto debido a que se usarán las tecnologías que hemos usado durante el desarrollo de la maestría y los miembros del equipo conocen, con el fin de asegurar mayor velocidad de desarrollo y disminuir riesgos en los tiempos de entrega:
    - Backend: **Python / Flask**
    - Frontend Web: **Angular**
-   - Aplicación móvil: **Kotlin**
+   - Aplicación móvil Android: **Kotlin**
    - Persistencia cuando necesitemos datos relacionales: **PostgreSQL** con **SQLAlchemy**
 
 6. **Despliegue sin interrupciones del servicio**  
