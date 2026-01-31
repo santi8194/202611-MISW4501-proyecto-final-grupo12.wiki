@@ -14,11 +14,11 @@
   </tr>
   <tr>
     <td>Usuario que la expresa</td>
-    <td>Dirección del proyecto.</td>
+    <td>Alta Dirección de TravelHub.</td>
   </tr>
   <tr>
     <td>Justificación para esta restricción</td>
-    <td> El proyecto hace parte del cronograma académico del curso y la demostración en la semana 16 es crítica para evaluar la viabilidad técnica y de negocio de la solución. </td>
+    <td>La demostración de la prueba de concepto es clave para validar la viabilidad técnica y de negocio de la iniciativa, así como para tomar decisiones sobre futuras inversiones y evolución del sistema.</td>
   </tr>
   <tr>
     <td>Cómo considera que puede afectar la arquitectura 
@@ -37,15 +37,15 @@ Limita el nivel de profundidad de la solución arquitectónica, obligando a prio
   </tr>
   <tr>
     <td>Descripción de la restricción</td>
-    <td>El desarrollo del prototipo debe realizarse con un presupuesto restringido, priorizando el uso de tecnologías open-source.</td>
+    <td>El desarrollo del prototipo debe realizarse con un presupuesto limitado, priorizando el uso de tecnologías open-source y evaluando la viabilidad técnica antes de una gran inversión.</td>
   </tr>
   <tr>
     <td>Usuario que la expresa</td>
-    <td>Dirección financiera y general de TravelHub.</td>
+    <td>Alta Dirección de TravelHub.</td>
   </tr>
   <tr>
     <td>Justificación para esta restricción</td>
-    <td>Antes de realizar una inversión significativa en licencias comerciales o infraestructura propietaria, se requiere validar la viabilidad técnica de la nueva arquitectura mediante un prototipo funcional.</td>
+    <td>Antes de realizar una inversión significativa en licencias comerciales o infraestructura propietaria, se requiere validar la viabilidad técnica de la nueva arquitectura mediante un prototipo funcional. Se busca minimizar el riesgo financiero mientras se valida la arquitectura propuesta, evitando compromisos tempranos con licencias o soluciones propietarias costosas.</td>
   </tr>
   <tr>
     <td>Cómo considera que puede afectar la arquitectura 
@@ -65,11 +65,39 @@ Condiciona la selección de frameworks, bases de datos, herramientas de mensajer
   </tr>
   <tr>
     <td>Descripción de la restricción</td>
+    <td>El sistema actual de TravelHub debe seguir operando durante toda la transformación digital, permitiendo una migración gradual hacia la nueva arquitectura sin interrupciones del servicio.</td>
+  </tr>
+  <tr>
+    <td>Usuario que la expresa</td>
+    <td>VP de Tecnología y Operaciones.</td>
+  </tr>
+  <tr>
+    <td>Justificación para esta restricción</td>
+    <td>La plataforma actual soporta procesos críticos del negocio como búsqueda, reservas, pagos e integraciones con hoteles y agencias. Cualquier indisponibilidad del sistema impacta directamente los ingresos, la experiencia de los clientes finales y la relación con los hoteles asociados.</td>
+  </tr>
+  <tr>
+    <td>Cómo considera que puede afectar la arquitectura 
+del negocio esta restricción</td>
+    <td>
+Obliga a diseñar una arquitectura que permita la coexistencia del sistema legado que consiste de una arquitectura monolítica con múltiples integraciones externas y los nuevos componentes, favoreciendo patrones de migración incremental como el Strangler Pattern, capas de integración, adaptadores y mecanismos de sincronización de datos. También limita la posibilidad de reemplazos totales y condiciona el ritmo de adopción de la nueva arquitectura.
+</td>
+  </tr>
+</table>
+
+
+---
+
+<table>
+  <tr>
+    <th colspan="2">Restricción de Negocio</th>
+  </tr>
+  <tr>
+    <td>Descripción de la restricción</td>
     <td>El sistema debe cumplir con regulaciones de protección de datos personales, en particular LGPD (Brasil), además de otras normativas aplicables como GDPR.</td>
   </tr>
   <tr>
     <td>Usuario que la expresa</td>
-    <td>Área de cumplimiento y seguridad de la información.</td>
+    <td>Equipo de Seguridad y Cumplimiento.</td>
   </tr>
   <tr>
     <td>Justificación para esta restricción</td>
@@ -101,11 +129,11 @@ Impone decisiones arquitectónicas relacionadas con gestión de datos, como segm
   </tr>
   <tr>
     <td>Usuario que la expresa</td>
-    <td>Dirección del proyecto.</td>
+    <td>VP de Tecnología y Operaciones.</td>
   </tr>
   <tr>
     <td>Justificación para esta restricción</td>
-    <td>El tamaño del equipo corresponde a la naturaleza académica del proyecto y a la disponibilidad real de recursos humanos.</td>
+    <td>La disponibilidad de recursos humanos es limitada y debe distribuirse de forma controlada entre las fases de arquitectura y desarrollo para garantizar la ejecución del proyecto dentro de los plazos definidos.</td>
   </tr>
   <tr>
     <td>Cómo considera que puede afectar la arquitectura 
@@ -128,11 +156,11 @@ Limita la complejidad tecnológica y favorece decisiones arquitectónicas simple
   </tr>
   <tr>
     <td>Usuario que la expresa</td>
-    <td>Dirección tecnológica y Arquitectura</td>
+    <td>VP de Tecnología y Operaciones.</td>
   </tr>
   <tr>
     <td>Justificación para esta restricción</td>
-    <td>Reducir el riesgo de dependencia de un único proveedor y facilitar la negociación de costos, escalabilidad y continuidad del negocio en el futuro.</td>
+    <td>Reducir la dependencia de un único proveedor de nube y facilitar la flexibilidad futura en términos de costos, escalabilidad y continuidad del negocio.</td>
   </tr>
   <tr>
     <td>Cómo considera que puede afectar la arquitectura 
@@ -156,11 +184,11 @@ Restringe el uso de servicios propietarios específicos de un proveedor cloud y 
   </tr>
   <tr>
     <td>Usuario que la expresa</td>
-    <td>Área de infraestructura y DevOps.</td>
+    <td>Equipo de Infraestructura y DevOps.</td>
   </tr>
   <tr>
     <td>Justificación para esta restricción</td>
-    <td>La plataforma requiere alta disponibilidad, tolerancia a fallos regionales y reducción de tiempos de recuperación ante desastres, especialmente en temporadas de alta demanda.</td>
+    <td>Garantizar alta disponibilidad y continuidad del servicio ante fallas regionales, especialmente durante temporadas de alta demanda y picos transaccionales.</td>
   </tr>
   <tr>
     <td>Cómo considera que puede afectar la arquitectura 
@@ -173,29 +201,27 @@ Impone decisiones relacionadas con replicación de datos, consistencia, balanceo
 
 ---
 
-
-
 <table>
   <tr>
     <th colspan="2">Restricción de Tecnología</th>
   </tr>
   <tr>
     <td>Descripción de la restricción</td>
-    <td>El sistema debe cumplir con parámetros estrictos de disponibilidad y recuperación, incluyendo una disponibilidad mínima del 99.95% mensual, un RTO (Recovery Time Objective) menor o igual a 15 minutos y un RPO (Recovery Point Objective) menor o igual a 5 minutos.</td>
+    <td>El prototipo del sistema debe desarrollarse utilizando Python (Flask) para los servicios backend, Angular para la aplicación web y Kotlin para la aplicación móvil. La capa de persistencia debe implementarse utilizando SQLAlchemy como ORM y PostgreSQL como motor de base de datos relacional.</td>
   </tr>
   <tr>
     <td>Usuario que la expresa</td>
-    <td>Área de infraestructura y operaciones. Dirección de Tecnología.</td>
+    <td>VP de Tecnología y Operaciones.</td>
   </tr>
   <tr>
     <td>Justificación para esta restricción</td>
-    <td>TravelHub opera como una plataforma transaccional, donde la indisponibilidad del sistema impacta directamente los ingresos, la experiencia del usuario y la confianza de hoteles y agencias. Los niveles actuales de disponibilidad son insuficientes para soportar el crecimiento proyectado y las temporadas de alta demanda..</td>
+    <td>Estas tecnologías fueron seleccionadas por su madurez, amplia adopción en entornos productivos y alineación con el uso de herramientas open-source, lo cual permite controlar costos dentro de un presupuesto limitado. Adicionalmente, el equipo cuenta con experiencia previa.</td>
   </tr>
   <tr>
     <td>Cómo considera que puede afectar la arquitectura 
 del negocio esta restricción</td>
     <td>
-Obliga a diseñar una arquitectura altamente resiliente, con redundancia geográfica, replicación de datos, monitoreo continuo, detección temprana de fallas y mecanismos de recuperación automática. También condiciona decisiones sobre consistencia de datos, tolerancia a fallos y complejidad operativa del despliegue.
+Define una arquitectura claramente desacoplada entre backend, frontend web y cliente móvil, basada en APIs REST. Limita la posibilidad de utilizar otros frameworks, lenguajes o paradigmas (por ejemplo, soluciones full-stack o multiplataforma), pero a cambio simplifica la integración entre capas, facilita el mantenimiento y favorece la escalabilidad horizontal del backend.
 </td>
   </tr>
 </table>
