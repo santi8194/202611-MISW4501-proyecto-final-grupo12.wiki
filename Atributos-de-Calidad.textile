@@ -6,84 +6,71 @@
 
 <table>
   <tr>
-    <th colspan="2">Atributo de calidad</th>
+    <th colspan="2">Atributos de calidad</th>
   </tr>
   <tr>
-    <td>Atributo</td>
+    <td>**Atributo**</td>
+    <td>**En que situación es importante este atributo de calidad**</td>
+  </tr>
+  <tr>
     <td>Desempeño</td>
+    <td>Este atributo es crítico cuando los usuarios realizan búsquedas de hospedaje, consultan disponibilidad o acceden al detalle e histórico de reservas, especialmente en momentos de alta concurrencia. Un bajo desempeño impacta directamente la experiencia del usuario, incrementa el abandono de carritos (25–30%) y genera pérdidas económicas significativas para el negocio.</td>
   </tr>
   <tr>
-    <td>En que situación es importante este atributo de calidad</td>
-    <td>Este atributo es crítico cuando los usuarios realizan búsquedas de hospedaje, consultan disponibilidad, cargan el detalle de una propiedad o revisan su histórico de reservas, especialmente en momentos de alta concurrencia. El bajo desempeño actual genera abandono de carritos (25–30%) y pérdidas económicas estimadas en USD $300,000 anuales.</td>
-  </tr>
-  <tr>
-    <td>Métricas y criterios</td>
-    <td>
-	•	Tiempo de respuesta de búsqueda: ≤ 800 ms
-	•	Carga del detalle de propiedad: ≤ 500 ms
-	•	Consulta de disponibilidad en tiempo real: ≤ 200 ms
-	•	Creación de reserva: ≤ 1.5 s (p95)
-	•	Histórico de reservas: ≤ 1 s (p95)
-	•	Cada 100 ms adicionales de latencia incrementan significativamente la pérdida de clientes
-	•	Situación actual: búsquedas de 3–5 s, histórico 6–8 s
-</td>
-  </tr>
-</table>
-
----
-
-<table>
-  <tr>
-    <th colspan="2">Atributo de calidad</th>
-  </tr>
-  <tr>
-    <td>Atributo</td>
     <td>Escalabilidad</td>
-  </tr>
-  <tr>
-    <td>En que situación es importante este atributo de calidad</td>
-    <td>La escalabilidad es esencial durante picos estacionales de demanda, cuando el número de usuarios concurrentes y transacciones por minuto se multiplica. Actualmente el sistema colapsa bajo carga, llegando al 85% de CPU y rechazando hasta 40% de las peticiones.</td>
-  </tr>
-  <tr>
-    <td>Métricas y criterios</td>
-    <td>
-	•	Capacidad base: 100 usuarios concurrentes por país
-	•	Picos estacionales: hasta 600 usuarios concurrentes por país
-	•	Transacciones por minuto:
-	•	Base: 150 TPM
-	•	Pico: 800 TPM
-	•	Escalamiento horizontal automático (auto-scaling)
-	•	Crecimiento proyectado: Propiedades: 1,200 → 2,500 (108%)
+    <td>La escalabilidad es esencial durante picos estacionales de demanda, cuando el volumen de usuarios y transacciones aumenta significativamente. El sistema debe ser capaz de crecer sin degradar el servicio ni rechazar solicitudes, evitando los cuellos de botella observados actualmente.
 </td>
   </tr>
-</table>
-
----
-
-<table>
+</tr>
   <tr>
-    <th colspan="2">Atributo de calidad</th>
-  </tr>
-  <tr>
-    <td>Atributo</td>
     <td>Disponibilidad</td>
-  </tr>
-  <tr>
-    <td>En que situación es importante este atributo de calidad</td>
-    <td>Este atributo es crítico para garantizar la operación 24/7 de la plataforma, especialmente durante fallas de infraestructura, despliegues de nuevas versiones o desastres regionales. Actualmente, cualquier mantenimiento implica 2–4 horas de caída, lo cual es inaceptable para una plataforma de viajes multi-país.</td>
-  </tr>
-  <tr>
-    <td>Métricas y criterios</td>
-    <td>
-	•	Disponibilidad objetivo: ≥ 99.95% mensual
-	•	Máximo 21.6 minutos de downtime al mes
-	•	RTO (Recovery Time Objective): ≤ 15 minutos
-	•	RPO (Recovery Point Objective): ≤ 5 minutos
-	•	Despliegues sin downtime
-	•	Health checks cada 10 segundos
-	•	Replicación geográfica activa-activa en mínimo 2 regiones
-	•	Capacidad de detectar fallas críticas en < 500 ms
+    <td>Este atributo es crítico para garantizar la operación continua de la plataforma 24/7, incluso ante fallas de infraestructura, despliegues o eventos regionales. La indisponibilidad del sistema impacta directamente a clientes, hoteles y agencias en múltiples países.
 </td>
+  </tr>
+</tr>
+  <tr>
+    <td>Seguridad</td>
+    <td>La seguridad es fundamental durante el procesamiento de pagos, la gestión de datos personales y los accesos administrativos, así como para el cumplimiento de regulaciones internacionales. Incidentes de seguridad afectan directamente la confianza de usuarios, hoteles y entidades regulatorias.
+</td>
+  </tr>
+</table>
+
+
+<br>
+
+<h1> *Escenarios de Calidad*</h1>
+
+<br>
+
+<table>
+  <tr>
+    <th colspan="2">Escenario de calidad - Desempeño</th>
+  </tr>
+  <tr>
+    <td>**Fuente**</td>
+    <td>Usuario final (viajero)</td>
+  </tr>
+  <tr>
+    <td>**Estímulo**</td>
+    <td>Búsqueda de hospedaje ingresando ciudad, fechas y número de huéspedes.</td>
+  </tr>
+  <tr>
+    <td>**Artefacto**</td>
+    <td>Motor de busqueda y consulta de hospedaje</td>
+  </tr>
+</tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td>El sistema procesa la solicitud y retorna la lista de resultados de forma ágil</td>
+  </tr>
+</tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>Tiempo de respuesta ≤ 800 ms para el percentil 95</td>
+  </tr>
+<tr>
+    <td>**Ambiente**</td>
+    <td>Operación normal con carga concurrente moderada</td>
   </tr>
 </table>
 
@@ -91,30 +78,178 @@
 
 <table>
   <tr>
-    <th colspan="2">Atributo de calidad</th>
+    <th colspan="2">Escenario de calidad - Desempeño</th>
   </tr>
   <tr>
-    <td>Atributo</td>
-    <td>Seguridad</td>
+    <td>**Fuente**</td>
+    <td>Usuario final (viajero)</td>
   </tr>
   <tr>
-    <td>En que situación es importante este atributo de calidad</td>
-    <td>La seguridad es fundamental durante el procesamiento de pagos, manejo de datos personales, accesos administrativos y cumplimiento regulatorio internacional.
-TravelHub ha tenido 3 incidentes de seguridad en 18 meses y pérdidas anuales por fraude cercanas a USD $180,000.</td>
+    <td>**Estímulo**</td>
+    <td>Solicita el detalle de una propiedad o consulta su histórico de reservas</td>
   </tr>
   <tr>
-    <td>Métricas y criterios</td>
+    <td>**Artefacto**</td>
+    <td>Servicio de gestión de reservas</td>
+  </tr>
+</tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td>El sistema presenta la información solicitada sin demoras perceptibles</td>
+  </tr>
+</tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
     <td>
-	•	Cumplimiento PCI-DSS 3.2.1
-	•	Tokenización de tarjetas (nunca almacenar datos crudos)
-	•	Ecriptación en tránsito: TLS 1.2+
-	•	Encriptación en reposo: AES-256
-	•	Detección de fraude y anomalías: < 2 segundos
-	•	Autenticación multifactor (MFA) para usuarios administrativos
-	•	Control de acceso basado en roles (RBAC)
-	•	Auditoría completa
-	•	GDPR (Europa)
-	•	LGPD (Brasil)
+	•	Detalle de propiedad ≤ 500 ms
+	•	Histórico de reservas ≤ 1 s (p95)
 </td>
+  </tr>
+<tr>
+    <td>**Ambiente**</td>
+    <td>Operación normal del sistema</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <th colspan="2">Escenario de calidad - Escalabilidad</th>
+  </tr>
+  <tr>
+    <td>**Fuente**</td>
+    <td>Usuarios concurrentes</td>
+  </tr>
+  <tr>
+    <td>**Estímulo**</td>
+    <td>Incremento significativo de accesos simultáneos durante temporada alta</td>
+  </tr>
+  <tr>
+    <td>**Artefacto**</td>
+    <td>Plataforma de búsqueda y reservas</td>
+  </tr>
+</tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td>El sistema absorbe el aumento de carga sin rechazar solicitudes</td>
+  </tr>
+</tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>
+	•	Soporte de hasta 600 usuarios concurrentes por país
+	•	Sin rechazos masivos de solicitudes
+</td>
+  </tr>
+<tr>
+    <td>**Ambiente**</td>
+    <td>Picos de tráfico en temporada alta</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <th colspan="2">Escenario de calidad - Escalabilidad</th>
+  </tr>
+  <tr>
+    <td>**Fuente**</td>
+    <td>Sistema de reservas</td>
+  </tr>
+  <tr>
+    <td>**Estímulo**</td>
+    <td>Aumento del volumen de transacciones por minuto</td>
+  </tr>
+  <tr>
+    <td>**Artefacto**</td>
+    <td>Servicios transaccionales de la plataforma</td>
+  </tr>
+</tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td>El sistema mantiene su operación estable ante el crecimiento de la demanda</td>
+  </tr>
+</tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>Soporte de hasta 800 transacciones por minuto</td>
+  </tr>
+<tr>
+    <td>**Ambiente**</td>
+    <td>Alta carga sostenida por campañas o promociones</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <th colspan="2">Escenario de calidad - Disponibilidad</th>
+  </tr>
+  <tr>
+    <td>**Fuente**</td>
+    <td>Infraestructura subyacente</td>
+  </tr>
+  <tr>
+    <td>**Estímulo**</td>
+    <td>Falla de un nodo o región de operación</td>
+  </tr>
+  <tr>
+    <td>**Artefacto**</td>
+    <td>Plataforma completa de reservas</td>
+  </tr>
+</tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td>El sistema continúa ofreciendo el servicio a los usuarios</td>
+  </tr>
+</tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>	•	Disponibilidad mensual ≥ 99.95%
+	•	RTO ≤ 15 minutos
+</td>
+  </tr>
+<tr>
+    <td>**Ambiente**</td>
+    <td>Operación en producción con falla parcial</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <th colspan="2">Escenario de calidad - Seguridad</th>
+  </tr>
+  <tr>
+    <td>**Fuente**</td>
+    <td>Usuario final (viajero)</td>
+  </tr>
+  <tr>
+    <td>**Estímulo**</td>
+    <td>Pagos durante un proceso de reserva</td>
+  </tr>
+  <tr>
+    <td>**Artefacto**</td>
+    <td>Servicio de pagos</td>
+  </tr>
+</tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td>El sistema protege la información sensible durante la transacción</td>
+  </tr>
+</tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>	•	Cumplimiento PCI-DSS 3.2.1
+	•	Encriptación en tránsito TLS 1.2+
+</td>
+  </tr>
+<tr>
+    <td>**Ambiente**</td>
+    <td>Operación normal en producción</td>
   </tr>
 </table>
