@@ -211,7 +211,7 @@ Impone decisiones relacionadas con replicación de datos, consistencia, balanceo
   </tr>
   <tr>
     <td>Usuario que la expresa</td>
-    <td>VP de Tecnología y Operaciones.</td>
+    <td>Equipo de desarrollo.</td>
   </tr>
   <tr>
     <td>Justificación para esta restricción</td>
@@ -225,3 +225,5 @@ Define una arquitectura claramente desacoplada entre backend, frontend web y cli
 </td>
   </tr>
 </table>
+
+<h3>_**Esta restricción no es propia del proyecto pero el equipo de desarrollo ha decidido introducirla por los conocimientos del equipo y para agilizar el desarrollo**_</h3>
