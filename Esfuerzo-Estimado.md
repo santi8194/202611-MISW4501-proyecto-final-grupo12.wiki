@@ -4,16 +4,21 @@ El esfuerzo estimado para el diseño y construcción del prototipo funcional del
 ### Detalle del Esfuerzo por Rol
 
 **Fase de Arquitectura**
+Durante esta fase, se definirán los lineamientos técnicos, restricciones de arquitectura y estrategias de despliegue.
+
 - 5 arquitectos de software JR
 - Dedicación: 12 horas por semana cada uno
 - Duración: 8 semanas  
 - **Esfuerzo total:** **480 Horas/Hombre**
 
 **Fase de Desarrollo**
+
 - 5 desarrolladores de software
 - Dedicación: 12 horas por semana cada uno
 - Duración: 8 semanas  
 - **Esfuerzo total:** **480 Horas/Hombre**
+
+Se destinarán horas específicas para la realización de pruebas manuales en cada ciclo de desarrollo. La finalización del desarrollo permitirá realizar pruebas de usuario antes de su implementación en producción.
 
 ### Distribución del Esfuerzo por Etapas
 
