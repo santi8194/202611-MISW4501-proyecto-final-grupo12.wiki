@@ -1,6 +1,8 @@
+### [Enlace a diagrama en draw.io](https://drive.google.com/file/d/19OpPb8h2Dn6BESm3f6r1kALnF0ZUehbz/view?usp=sharing
+---
 ## Visión de Arquitectura - Modelo de Despliegue
 
-<img width="1527" height="80" alt="image" src="https://github.com/user-attachments/assets/12438b04-d1eb-4e78-8c8e-38650ab86590" />
+<img width="1527" height="70" alt="image" src="https://github.com/user-attachments/assets/12438b04-d1eb-4e78-8c8e-38650ab86590" />
 
 ![Modelo Despliegue](https://github.com/user-attachments/assets/3b158195-3ed9-4918-a46b-02b4d7d22275)
 
