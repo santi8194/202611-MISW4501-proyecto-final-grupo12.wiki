@@ -210,48 +210,48 @@ Validar que el MVP de TravelHub cumple con los requisitos funcionales y atributo
 | Actividad | Descripción | Horas Estimadas | Responsable | Semana(s) |
 |-----------|-----------|-----------------|-------------|----------|
 | **Planificación & Setup (6 hrs)** | | | | |
-| 4.1.1 | Diseño de estrategia, casos de prueba, checklists | 4 | QA1 (Lead) | 1 |
-| 4.1.2 | Setup de entorno: herramientas, BD de prueba, repos | 2 | QA1 + QA2 | 1 |
+| 3.1.1 | Diseño de estrategia, casos de prueba, checklists | 4 | QA1 (Lead) | 1 |
+| 3.1.2 | Setup de entorno: herramientas, BD de prueba, repos | 2 | QA1 + QA2 | 1 |
 | **Pruebas Unitarias Backend (24 hrs)** | | | | |
-| 4.2.1 | Pruebas Search Service (>70 tests) | 6 | QA2 | 2-3 |
-| 4.2.2 | Pruebas Reservation Service (>60 tests) | 6 | QA2 | 3-4 |
-| 4.2.3 | Pruebas Payment Service (>40 tests) | 4 | QA2 | 4 |
-| 4.2.4 | Pruebas Auth & Notification (>50 tests) | 5 | QA2 + DEV | 4-5 |
-| 4.2.5 | Coverage check, reportes de cobertura | 3 | QA2 | 5 |
+| 3.2.1 | Pruebas Search Service (>70 tests) | 6 | QA2 | 2-3 |
+| 3.2.2 | Pruebas Reservation Service (>60 tests) | 6 | QA2 | 3-4 |
+| 3.2.3 | Pruebas Payment Service (>40 tests) | 4 | QA2 | 4 |
+| 3.2.4 | Pruebas Auth & Notification (>50 tests) | 5 | QA2 + DEV | 4-5 |
+| 3.2.5 | Coverage check, reportes de cobertura | 3 | QA2 | 5 |
 | **Pruebas de Integración API (18 hrs)** | | | | |
-| 4.3.1 | Tests de API REST: búsqueda, detalle, disponibilidad | 5 | QA2 | 3-4 |
-| 4.3.2 | Tests de API: reserva, pago, confirmación | 5 | QA2 | 4-5 |
-| 4.3.3 | Tests de concurrencia e inventario | 4 | QA2 | 5 |
-| 4.3.4 | Flujo E2E de APIs (end-to-end) | 4 | QA2 | 5-6 |
+| 3.3.1 | Tests de API REST: búsqueda, detalle, disponibilidad | 5 | QA2 | 3-4 |
+| 3.3.2 | Tests de API: reserva, pago, confirmación | 5 | QA2 | 4-5 |
+| 3.3.3 | Tests de concurrencia e inventario | 4 | QA2 | 5 |
+| 3.3.4 | Flujo E2E de APIs (end-to-end) | 4 | QA2 | 5-6 |
 | **Pruebas Funcionales Web (14 hrs)** | | | | |
-| 4.4.1 | Scripts Cypress: búsqueda y resultados | 3 | QA3 | 3-4 |
-| 4.4.2 | Scripts Cypress: detalle y carrito | 3 | QA3 | 4 |
-| 4.4.3 | Scripts Cypress: checkout y confirmación | 3 | QA3 | 4-5 |
-| 4.4.4 | Scripts Cypress: mis reservas, cancelación | 2 | QA3 | 5 |
-| 4.4.5 | Compatibilidad navegadores (manual + Cypress) | 3 | QA3 | 5-6 |
+| 3.4.1 | Scripts Cypress: búsqueda y resultados | 3 | QA3 | 3-4 |
+| 3.4.2 | Scripts Cypress: detalle y carrito | 3 | QA3 | 4 |
+| 3.4.3 | Scripts Cypress: checkout y confirmación | 3 | QA3 | 4-5 |
+| 3.4.4 | Scripts Cypress: mis reservas, cancelación | 2 | QA3 | 5 |
+| 3.4.5 | Compatibilidad navegadores (manual + Cypress) | 3 | QA3 | 5-6 |
 | **Pruebas Funcionales Mobile (12 hrs)** | | | | |
-| 4.5.1 | Unit tests + Integration tests Kotlin | 3 | QA4 | 3-4 |
-| 4.5.2 | Tests Espresso: búsqueda y detalle | 3 | QA4 | 4 |
-| 4.5.3 | Tests Espresso: reserva y pagos | 3 | QA4 | 4-5 |
-| 4.5.4 | Tests Espresso: gestión, notificaciones, QR | 2 | QA4 | 5 |
-| 4.5.5 | Testing en múltiples versiones Android | 1 | QA4 | 6 |
+| 3.5.1 | Unit tests + Integration tests Kotlin | 3 | QA4 | 3-4 |
+| 3.5.2 | Tests Espresso: búsqueda y detalle | 3 | QA4 | 4 |
+| 3.5.3 | Tests Espresso: reserva y pagos | 3 | QA4 | 4-5 |
+| 3.5.4 | Tests Espresso: gestión, notificaciones, QR | 2 | QA4 | 5 |
+| 3.5.5 | Testing en múltiples versiones Android | 1 | QA4 | 6 |
 | **Pruebas de Rendimiento (8 hrs)** | | | | |
-| 4.6.1 | Load testing con JMeter: búsqueda | 2 | QA4 | 6 |
-| 4.6.2 | Load testing: reserva, pago, disponibilidad | 3 | QA4 | 6 |
-| 4.6.3 | Stress testing y análisis de resultados | 2 | QA4 | 6 |
-| 4.6.4 | Reporte de métricas y optimizaciones | 1 | QA1 + QA4 | 6 |
+| 3.6.1 | Load testing con JMeter: búsqueda | 2 | QA4 | 6 |
+| 3.6.2 | Load testing: reserva, pago, disponibilidad | 3 | QA4 | 6 |
+| 3.6.3 | Stress testing y análisis de resultados | 2 | QA4 | 6 |
+| 3.6.4 | Reporte de métricas y optimizaciones | 1 | QA1 + QA4 | 6 |
 | **Pruebas de Seguridad (6 hrs)** | | | | |
-| 4.7.1 | Verificación TLS/HTTPS y headers de seguridad | 1 | QA1 | 7 |
-| 4.7.2 | Validación de tokenización (sin almacenamiento sensible) | 2 | QA1 + QA2 | 7 |
-| 4.7.3 | OWASP ZAP: CSRF, XSS, SQL Injection | 2 | QA1 | 7 |
-| 4.7.4 | Checklist PCI-DSS 3.2.1 | 1 | QA1 | 7 |
+| 3.7.1 | Verificación TLS/HTTPS y headers de seguridad | 1 | QA1 | 7 |
+| 3.7.2 | Validación de tokenización (sin almacenamiento sensible) | 2 | QA1 + QA2 | 7 |
+| 3.7.3 | OWASP ZAP: CSRF, XSS, SQL Injection | 2 | QA1 | 7 |
+| 3.7.4 | Checklist PCI-DSS 3.2.1 | 1 | QA1 | 7 |
 | **Pruebas Exploratorias & Cierre (8 hrs)** | | | | |
-| 4.8.1 | Exploración manual: casos edge, flujos complejos | 4 | QA3 + QA4 | 7-8 |
-| 4.8.2 | Generación de reportes finales de defectos | 2 | QA1 | 8 |
-| 4.8.3 | Lecciones aprendidas y documentación | 2 | QA1 | 8 |
+| 3.8.1 | Exploración manual: casos edge, flujos complejos | 4 | QA3 + QA4 | 7-8 |
+| 3.8.2 | Generación de reportes finales de defectos | 2 | QA1 | 8 |
+| 3.8.3 | Lecciones aprendidas y documentación | 2 | QA1 | 8 |
 | | **TOTAL HORAS** | **96 hrs** | | **1-8** |
 
-### 4.2 Gráfico de Distribución de Esfuerzo por Semana
+### 3.2 Gráfico de Distribución de Esfuerzo por Semana
 
 ```
 Semana    QA1    QA2    QA3    QA4    Total
