@@ -144,7 +144,7 @@ Validar que el MVP de TravelHub cumple con los requisitos funcionales y atributo
 
 **Valor Estimado de Recursos Humanos:**
 - Asumiendo tarifa promedio ingeniero QA en Colombia: COP $25,000/hora
-- **Valor Total: COP $2,400,000** (solo consideración referencial)
+- **Valor Total: COP $2,000,000** (solo consideración referencial)
 
 #### 2.3.2 Recursos Computacionales
 
