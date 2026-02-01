@@ -1,2 +1,4 @@
 ## [Link al diagrama de contexto. Abrir con Draw.io](https://drive.google.com/file/d/1MoqUIIGm14IBB7-xUUwN4K7OUcDqKUsm/view?usp=sharing)
 <img alt="image" src="https://github.com/user-attachments/assets/a251d689-f2e6-484c-9c1e-9e2349b63b39" />
+
+El diagrama de contexto de TravelHub representa una visión global del sistema, identificando las principales entidades externas que interactúan con la plataforma. TravelHub actúa como el núcleo central que gestiona la comunicación entre usuarios, administradores, proveedores turísticos, pasarelas de pago y servicios externos, permitiendo la búsqueda, reserva y gestión de servicios turísticos de manera integrada.
