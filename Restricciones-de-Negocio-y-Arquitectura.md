@@ -50,3 +50,7 @@
 
 6. **Despliegue sin interrupciones del servicio**  
    La solución debe permitir **despliegues sin downtime**, utilizando estrategias como *canary* o *blue-green*, en coherencia con la necesidad de continuidad operativa del negocio.
+
+7. TravelHub deberá poder utilizarse desde teléfonos móviles comunes, incluyendo aquellos con capacidades limitadas, de modo que los usuarios puedan acceder a la plataforma y realizar sus actividades sin depender de dispositivos de alta gama
+
+8. El sistema TravelHub deberá permitir el acceso a través de los navegadores web más utilizados, garantizando que los usuarios puedan ingresar y utilizar la plataforma sin inconvenientes.
