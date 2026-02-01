@@ -4,6 +4,7 @@ El esfuerzo estimado para el diseño y construcción del prototipo funcional del
 ### Detalle del Esfuerzo por Rol
 
 **Fase de Arquitectura**
+
 Durante esta fase, se definirán los lineamientos técnicos, restricciones de arquitectura y estrategias de despliegue.
 
 - 5 arquitectos de software JR
