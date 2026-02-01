@@ -16,6 +16,8 @@
 * [Objetivos de los interesados](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Objetivos-de-los-Interesados)
 * [Modelo de Contexto](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Contexto)
 * [Modelo de Dominio](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Dominio)
+* [Modelo de Componentes](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Componentes)
+* [Modelo de Despliegue](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Despliegue)
 * [Riesgos del Proyecto](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Riesgos-del-Proyecto)
 * [Restricciones de Negocio y Arquitectura](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Restricciones-de-Negocio-y-Arquitectura)
 * [Esfuerzo estimado](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Esfuerzo-Estimado)
