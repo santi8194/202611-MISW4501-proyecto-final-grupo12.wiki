@@ -1,8 +1,8 @@
 ## Visión de Arquitectura - Modelo de Componentes
 
-<img width="1526" height="101" alt="image" src="https://github.com/user-attachments/assets/0e67d8bb-1f01-4976-b076-64568a16b6b5" />
+<img width="1526" height="80" alt="image" src="https://github.com/user-attachments/assets/0e67d8bb-1f01-4976-b076-64568a16b6b5" />
 
-![Modelo Componentes](https://github.com/user-attachments/assets/8f846042-9e19-4b78-9207-e4a197933287)
+![Modelo Componentes](https://github.com/user-attachments/assets/7a935550-f1c9-43a8-b31b-73b3bbe05921)
 
 | Convención |
 |--- |
@@ -12,7 +12,7 @@
 
 ## Modelo de Componentes
 
-Esta sección describe el modelo de componentes de TravelHub, el cual define cómo se organiza el sistema a nivel de servicios y canales para soportar el flujo transaccional de búsqueda, disponibilidad, reserva, postventa, pagos y analítica para clientes y partners.
+Esta sección describe el modelo de componentes de TravelHub, el cual define cómo se organiza el sistema a nivel de servicios y canales para soportar el flujo transaccional de búsqueda, disponibilidad, reserva, postventa, pagos, notificaciones y analítica para clientes y partners, garantizando desempeño en lectura y corrección en operaciones críticas mediante orquestación (Saga) y sincronización con proveedores.
 
 ### Alcance del Modelo
 
@@ -23,6 +23,7 @@ El modelo de componentes se centra en el flujo crítico end-to-end que incluye:
 * Postventa (cambios, cancelaciones y reembolsos) con trazabilidad/auditoría
 * Coordinación de procesos largos mediante orquestación (Saga)
 * Publicación y consumo de eventos para analítica e integración desacoplada
+* Sincronización con PMS para mantener modelos de lectura local actualizados
 * Autenticación/autorización transversal para canales cliente y partners
 
 ---
@@ -60,14 +61,25 @@ La seguridad es transversal y se aplica en el borde para evitar propagar complej
 
 Los servicios encapsulan responsabilidades del negocio y operan de forma independiente, comunicándose por HTTP (síncrono) y eventos (asíncrono):
 
-* **SearchService:** resuelve búsquedas rápidas y consistentes; puede consultar disponibilidad en sistemas externos.
-* **BookingService:** gestiona creación/consulta de reservas y su ciclo de vida transaccional. Inicia procesos largos mediante orquestación.
-* **PostSalesService:** gestiona cambios, cancelaciones y postventa. Inicia procesos largos y garantiza trazabilidad/auditoría.
+* **SearchService:** resuelve búsquedas rápidas y consistentes usando la base de datos y consulta disponibilidad desde un **Availability Cache/Store.**
+
+  _Nota_: SearchService **no depende del PMS por cada query**.
+* **BookingService:** gestiona creación/consulta de reservas y su ciclo de vida transaccional. Inicia procesos largos mediante orquestación(Saga). Publica eventos de dominio asociados a reservas/holds.
+* **PostSalesService:** gestiona cambios, cancelaciones y postventa. Inicia procesos largos mediante orquestación (Saga) y garantiza trazabilidad/auditoría. Publica eventos de dominio asociados a cambios/cancelaciones.
 * **PartnerManagementService:** gestiona oferta y operación del partner (propiedades, tarifas, inventario, acceso partner). Emite eventos cuando cambia inventario o tarifas/planes.
-* **PaymentsService (Adapter):** encapsula la integración con pasarelas de pago para autorizar, capturar y reembolsar.
-* **NotificationService (Adapter):** encapsula el envío de notificaciones por canales externos (email/SMS/WhatsApp).
-* **AuditTraceService:** registra auditoría funcional y trazabilidad relevante del negocio (acciones, actor, timestamp, cambios).
+* **PaymentsService (Adapter):** encapsula la integración con pasarelas de pago para autorizar, capturar y reembolsar. Puede publicar eventos del resultado (p. ej., pago capturado o reembolso completado).
+* **NotificationService (Adapter):** encapsula el envío de notificaciones por canales externos (email/SMS/WhatsApp). Publica eventos de resultado (enviado/fallido).
+* **AuditTraceService:** registra auditoría funcional y trazabilidad relevante del negocio (acciones, actor, timestamp, cambios). Publica eventos de auditoría.
 * **AnalyticsIngestionService:** consume eventos del bus y los transforma para alimentar almacenamiento analítico (data lake/warehouse).
+
+Para evitar dependencia directa del PMS en flujos de búsqueda (lecturas), se introduce un componente de sincronización:
+
+* **SupplierSyncService:** 
+  * sincroniza desde el Hotel PMS / Channel Manager hacia modelos locales de lectura:
+    * Transactional DB (catálogo, unidades, tarifas/planes)
+    * Availability Cache/Store (disponibilidad local aproximada/reciente)
+  * puede operar por temporizador (polling), por eventos/webhooks del PMS o un enfoque híbrido.
+  * publica eventos de sincronización cuando sea útil (p. ej. CatalogUpdated, AvailabilityUpdated).
 
 ---
 
@@ -79,6 +91,7 @@ Para flujos con múltiples pasos y compensaciones (reserva, cancelación con ree
 
   * coordina secuencias de pasos entre proveedor (PMS), pagos, notificaciones y auditoría.
   * maneja fallos, reintentos, timeouts y compensaciones (por ejemplo, anular autorización de pago si el proveedor rechaza).
+  * verifica con PMS en operaciones críticas: hold/confirmación/cambio/cancelación.
   * publica eventos de avance y cierre de proceso para desacoplar consumidores.
 
 ---
@@ -97,8 +110,8 @@ Componentes fuera del control directo del sistema:
 
 Los stores y el bus soportan desacople, escalabilidad y analítica:
 
-* **Transactional DB:** persistencia OLTP para reservas, postventa, partners y auditoría (fuente transaccional).
-* **Search Index:** índice para búsqueda y consultas rápidas; alimentado por SearchService y/o actualizaciones de partners.
+* **Transactional DB:** persistencia OLTP para reservas, postventa, partners y auditoría (fuente transaccional). Alimentado principalmente por SupplierSyncService y/o cambios de partners.
+* **Availability Cache:** store local para disponibilidad consultada por SearchService. Se alimenta por **SupplierSyncService** y/o proyecciones de eventos internos.
 * **Event Bus / Queue:** Bus asíncrono donde se publican “hechos” del negocio, habilitando unna distribución y consumo desacoplado (analítica, auditoría extendida, notificaciones, extensiones futuras).
 * **Data Lake/Warehouse:** capa analítica alimentada por eventos (AnalyticsIngestionService), expone insights para partners.
 
@@ -112,28 +125,28 @@ Los stores y el bus soportan desacople, escalabilidad y analítica:
 * BFF Web → SearchService / BookingService / PostSalesService.
 * BFF Partners → PartnerManagementService / SearchService / BookingService / PostSalesService.
 * OrchestrationService → PMS / PaymentsService / NotificationService / AuditTraceService.
+* SupplierSyncService → PMS (sync por polling/webhook) y actualiza Transactional DB + Availability Cache/Store.
 
 ### Flujos asíncronos (Eventos)
 
 Publicadores típicos hacia el **Event Bus**:
 
-* **BookingService:** `BookingCreated`, `BookingFailed`
+* **BookingService:** `BookingCreated`, `BookingFailed`, `HoldCreated`, `HoldExpired`
 * **PostSalesService:** `BookingChanged`, `BookingCancelled`
 * **OrchestrationService:** `PaymentAuthorized`, `PaymentCaptured`, `RefundRequested`, `RefundCompleted`, `PartnerConfirmed`, `PartnerRejected`
 * **PartnerManagementService:** `InventoryUpdated`, `RatePlanUpdated`
+* **SupplierSyncService:** `CatalogUpdated`, `AvailabilityUpdated`
 * **NotificationService:** `NotificationSent`
 * **AuditTraceService:** `AuditRecorded`
-
-Consumidor principal:
-
-* **AnalyticsIngestionService** → Data Lake/Warehouse → Portal Partners
 
 ---
 
 ## Reglas de Arquitectura Relevantes
 
 * Los canales no consumen servicios de dominio directamente: siempre pasan por **API Gateway + BFF**.
-* Los servicios de dominio encapsulan reglas y estados propios; la coordinación multi-servicio se delega a **OrchestrationService (Saga)**.
+* Search se diseña local-first: consulta Transactional DB + Availability Cache/Store, evitando dependencia del PMS en cada búsqueda.
+* La exactitud transaccional se garantiza en la Saga, que valida con PMS en operaciones críticas (hold/confirm/cambio/cancelación).
+* Evitar “dual write”: los servicios transaccionales actualizan Transactional DB y publican eventos; el cache se actualiza por sincronización y/o proyecciones.
 * Los eventos representan “hechos ocurridos” y habilitan extensiones sin modificar emisores.
 * La autorización se resuelve en el borde mediante **IdentityAccessService**, evitando duplicación de políticas en cada servicio.
 * La analítica se alimenta preferiblemente desde eventos para evitar impacto en cargas transaccionales.
