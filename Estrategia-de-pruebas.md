@@ -201,7 +201,6 @@ Validar que el MVP de TravelHub cumple con los requisitos funcionales y atributo
 ## 3. DISTRIBUCIÓN DE ESFUERZO
 
 ### 3.1 Tabla de Distribución de Esfuerzo por Actividad
-<html><head></head><body>
 Actividad | Horas | Responsable | Semanas
 -- | -- | -- | --
 Planificación & Setup | 5 | QA1 | 1
