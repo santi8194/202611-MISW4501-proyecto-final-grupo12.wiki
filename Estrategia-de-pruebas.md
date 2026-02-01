@@ -128,24 +128,19 @@ Validar que el MVP de TravelHub cumple con los requisitos funcionales y atributo
 - **Semana 7**: Pruebas de seguridad y validación de compatibilidad móvil
 - **Semana 8**: Cierre, reportes finales, lecciones aprendidas
 
-**Disponibilidad de Recursos:**
-- 96 horas/hombre asignadas para pruebas y validación (10% de 960 horas totales)
-- Distribuidas entre 3-4 miembros del equipo en paralelo con desarrollo
-- Pruebas continuas (cada sprint/incremento) desde semana 3
-
 ### 2.3 Presupuesto de Pruebas
 
 #### 2.3.1 Recursos Humanos
 
 | ID | Rol | Perfil | Cantidad | Descripción de Conocimientos | Tiempo Disponible |
 |----|-----|--------|----------|------------------------------|------------------|
-| QA1 | QA Engineer / Test Lead | Senior | 1 | • Experiencia en estrategias de pruebas • Herramientas: Pytest, Jest, Selenium, Cypress • Python, JavaScript • Metodologías ágiles • Diseño de casos de prueba | 24 horas (estrategia, coordin., reportes) |
-| QA2 | Automatizador Backend | Junior-Mid | 1 | • Python, pytest • APIs REST y testing • PostgreSQL • Git | 24 horas (unitarias, integración) |
-| QA3 | Automatizador Frontend Web | Junior-Mid | 1 | • JavaScript, Cypress o similar • Angular • Herramientas de testing UI | 20 horas (E2E web, funcionales) |
-| QA4 | Automatizador Mobile + Perf | Junior-Mid | 1 | • Kotlin, JUnit, Espresso • Android Studio • Testing móvil • Load testing | 16 horas (Android, performance) |
-| DEV (participación) | Developers | Jr/Sr | 5 | • Apoyo en unit testing • Setup de fixtures • Debugging | 12 horas (coordinado con QA) |
+| QA1 | QA Engineer / Test Lead | Senior | 1 | • Experiencia en estrategias de pruebas • Herramientas: Pytest, Jest, Selenium, Cypress • Python, JavaScript • Metodologías ágiles • Diseño de casos de prueba | 16 horas |
+| QA2 | Automatizador Backend | Junior-Mid | 1 | • Python, pytest • APIs REST y testing • PostgreSQL • Git | 16 horas |
+| QA3 | Automatizador Frontend Web | Junior-Mid | 1 | • JavaScript, Cypress o similar • Angular • Herramientas de testing UI | 16 horas |
+| QA4 | Automatizador Mobile + Perf | Junior-Mid | 1 | • Kotlin, JUnit, Espresso • Android Studio • Testing móvil • Load testing | 16 horas |
+| QA5 | Automatizador Mobile + Perf | Junior-Mid | 1 | • Kotlin, JUnit, Espresso • Android Studio • Testing móvil • Load testing | 16 horas |
 
-**Total Horas/Hombre Asignadas a Pruebas: 96 horas**
+**Total Horas/Hombre Asignadas a Pruebas: 80 horas**
 
 **Valor Estimado de Recursos Humanos:**
 - Asumiendo tarifa promedio ingeniero QA en Colombia: COP $25,000/hora
@@ -170,7 +165,7 @@ Validar que el MVP de TravelHub cumple con los requisitos funcionales y atributo
 #### 2.3.3 Recursos Económicos para Servicios/Personal
 
 **No aplica.** El presupuesto está contenido en:
-- Personal interno del equipo (5 desarrolladores + QA)
+- Personal interno del equipo (5 desarrolladores / QA)
 - Herramientas de código abierto
 - Infraestructura en capa gratuita de AWS
 
@@ -206,65 +201,28 @@ Validar que el MVP de TravelHub cumple con los requisitos funcionales y atributo
 ## 3. DISTRIBUCIÓN DE ESFUERZO
 
 ### 3.1 Tabla de Distribución de Esfuerzo por Actividad
-
-| Actividad | Descripción | Horas Estimadas | Responsable | Semana(s) |
-|-----------|-----------|-----------------|-------------|----------|
-| **Planificación & Setup (6 hrs)** | | | | |
-| 3.1.1 | Diseño de estrategia, casos de prueba, checklists | 4 | QA1 (Lead) | 1 |
-| 3.1.2 | Setup de entorno: herramientas, BD de prueba, repos | 2 | QA1 + QA2 | 1 |
-| **Pruebas Unitarias Backend (24 hrs)** | | | | |
-| 3.2.1 | Pruebas Search Service (>70 tests) | 6 | QA2 | 2-3 |
-| 3.2.2 | Pruebas Reservation Service (>60 tests) | 6 | QA2 | 3-4 |
-| 3.2.3 | Pruebas Payment Service (>40 tests) | 4 | QA2 | 4 |
-| 3.2.4 | Pruebas Auth & Notification (>50 tests) | 5 | QA2 + DEV | 4-5 |
-| 3.2.5 | Coverage check, reportes de cobertura | 3 | QA2 | 5 |
-| **Pruebas de Integración API (18 hrs)** | | | | |
-| 3.3.1 | Tests de API REST: búsqueda, detalle, disponibilidad | 5 | QA2 | 3-4 |
-| 3.3.2 | Tests de API: reserva, pago, confirmación | 5 | QA2 | 4-5 |
-| 3.3.3 | Tests de concurrencia e inventario | 4 | QA2 | 5 |
-| 3.3.4 | Flujo E2E de APIs (end-to-end) | 4 | QA2 | 5-6 |
-| **Pruebas Funcionales Web (14 hrs)** | | | | |
-| 3.4.1 | Scripts Cypress: búsqueda y resultados | 3 | QA3 | 3-4 |
-| 3.4.2 | Scripts Cypress: detalle y carrito | 3 | QA3 | 4 |
-| 3.4.3 | Scripts Cypress: checkout y confirmación | 3 | QA3 | 4-5 |
-| 3.4.4 | Scripts Cypress: mis reservas, cancelación | 2 | QA3 | 5 |
-| 3.4.5 | Compatibilidad navegadores (manual + Cypress) | 3 | QA3 | 5-6 |
-| **Pruebas Funcionales Mobile (12 hrs)** | | | | |
-| 3.5.1 | Unit tests + Integration tests Kotlin | 3 | QA4 | 3-4 |
-| 3.5.2 | Tests Espresso: búsqueda y detalle | 3 | QA4 | 4 |
-| 3.5.3 | Tests Espresso: reserva y pagos | 3 | QA4 | 4-5 |
-| 3.5.4 | Tests Espresso: gestión, notificaciones, QR | 2 | QA4 | 5 |
-| 3.5.5 | Testing en múltiples versiones Android | 1 | QA4 | 6 |
-| **Pruebas de Rendimiento (8 hrs)** | | | | |
-| 3.6.1 | Load testing con JMeter: búsqueda | 2 | QA4 | 6 |
-| 3.6.2 | Load testing: reserva, pago, disponibilidad | 3 | QA4 | 6 |
-| 3.6.3 | Stress testing y análisis de resultados | 2 | QA4 | 6 |
-| 3.6.4 | Reporte de métricas y optimizaciones | 1 | QA1 + QA4 | 6 |
-| **Pruebas de Seguridad (6 hrs)** | | | | |
-| 3.7.1 | Verificación TLS/HTTPS y headers de seguridad | 1 | QA1 | 7 |
-| 3.7.2 | Validación de tokenización (sin almacenamiento sensible) | 2 | QA1 + QA2 | 7 |
-| 3.7.3 | OWASP ZAP: CSRF, XSS, SQL Injection | 2 | QA1 | 7 |
-| 3.7.4 | Checklist PCI-DSS 3.2.1 | 1 | QA1 | 7 |
-| **Pruebas Exploratorias & Cierre (8 hrs)** | | | | |
-| 3.8.1 | Exploración manual: casos edge, flujos complejos | 4 | QA3 + QA4 | 7-8 |
-| 3.8.2 | Generación de reportes finales de defectos | 2 | QA1 | 8 |
-| 3.8.3 | Lecciones aprendidas y documentación | 2 | QA1 | 8 |
-| | **TOTAL HORAS** | **96 hrs** | | **1-8** |
+<html><head></head><body>
+Actividad | Horas | Responsable | Semanas
+-- | -- | -- | --
+Planificación & Setup | 5 | QA1 | 1
+Unitarias Backend | 16 | QA2 | 2-4
+Integración API | 12 | QA2 | 4-6
+Funcionales Web | 13 | QA3 | 3-6
+Funcionales Mobile | 16 | QA4 + QA5 | 3-5
+Rendimiento | 8 | QA4 + QA5 | 6
+Seguridad | 5 | QA1 | 7
+Exploratorias & Cierre | 5 | QA1 + QA3 | 7-8
+TOTAL | 80 hrs |   | 1-8
 
 ### 3.2 Gráfico de Distribución de Esfuerzo por Semana
-
-```
-Semana    QA1    QA2    QA3    QA4    Total
- 1         6      0      0      0       6 (Setup)
- 2         2      6      0      0       8
- 3         2      8      4      2      16
- 4         2      8      4      4      18
- 5         2      6      4      4      16
- 6         2      2      2      6      12
- 7         4      2      2      2      10
- 8         0      2      0      0       2
-────────────────────────────────────────────
-TOTAL     20     34     16     18      88 hrs (parcial sin coordinación)
-```
-
-*Nota: Las horas incluyen overlapping y coordinación entre roles. Total asignado = 96 hrs efectivas.*
+Sem | QA1 | QA2 | QA3 | QA4 | QA5 | Total
+-- | -- | -- | -- | -- | -- | --
+1 | 5 | 0 | 0 | 0 | 0 | 5
+2 | 0 | 6 | 0 | 0 | 0 | 6
+3 | 1 | 5 | 4 | 4 | 4 | 18
+4 | 1 | 5 | 4 | 4 | 4 | 18
+5 | 1 | 0 | 4 | 4 | 4 | 13
+6 | 2 | 0 | 2 | 4 | 4 | 12
+7 | 4 | 0 | 1 | 0 | 0 | 5
+8 | 2 | 0 | 1 | 0 | 0 | 3
+Tot | 16 | 16 | 16 | 16 | 16 | 80
