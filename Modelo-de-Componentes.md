@@ -2,7 +2,7 @@
 
 <img width="1526" height="101" alt="image" src="https://github.com/user-attachments/assets/0e67d8bb-1f01-4976-b076-64568a16b6b5" />
 
-![Modelo Componentes](https://github.com/user-attachments/assets/f597282b-50ad-40ae-be5c-9f7098b915a6)
+![Modelo Componentes](https://github.com/user-attachments/assets/8f846042-9e19-4b78-9207-e4a197933287)
 
 | Convención |
 |--- |
