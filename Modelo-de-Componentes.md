@@ -1,3 +1,5 @@
+### [Enlace a diagrama en draw.io](https://drive.google.com/file/d/19OpPb8h2Dn6BESm3f6r1kALnF0ZUehbz/view?usp=sharing)
+---
 ## Visión de Arquitectura - Modelo de Componentes
 
 <img width="1526" height="80" alt="image" src="https://github.com/user-attachments/assets/0e67d8bb-1f01-4976-b076-64568a16b6b5" />
