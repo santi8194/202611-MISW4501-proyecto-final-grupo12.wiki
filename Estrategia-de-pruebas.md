@@ -52,13 +52,6 @@ TravelHub es una plataforma digital de transformación de procesos de búsqueda,
 - Push notifications para cambios de estado
 - QR code check-in (si aplica)
 
-### 1.5 Diagrama de Arquitectura
-
-
-### 1.6 Diagrama de Contexto
-
-### 1.7 Modelo de Datos
-
 ---
 
 ## 2. CONTEXTO DE LA ESTRATEGIA DE PRUEBAS
