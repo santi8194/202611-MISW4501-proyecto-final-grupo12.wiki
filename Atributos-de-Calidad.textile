@@ -56,7 +56,7 @@
   </tr>
   <tr>
     <td>**Artefacto**</td>
-    <td>Motor de búsqueda y ranking + servicio de disponibilidad</td>
+    <td>Motor de búsqueda y ranking + servicio de búsqueda</td>
   </tr>
   <tr>
     <td>**Ambiente**</td>
