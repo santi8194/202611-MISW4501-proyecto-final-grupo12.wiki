@@ -40,11 +40,11 @@
 
 <h1> *Escenarios de Calidad*</h1>
 
-<br>
+<h2> *Desempeño*</h2>
 
 <table>
   <tr>
-    <th colspan="2">Escenario de calidad - Desempeño</th>
+    <th colspan="2">Escenario D1 - Búsqueda de hospedaje</th>
   </tr>
   <tr>
     <td>**Fuente**</td>
@@ -56,66 +56,59 @@
   </tr>
   <tr>
     <td>**Artefacto**</td>
-    <td>Motor de busqueda y consulta de hospedaje</td>
+    <td>Motor de búsqueda y ranking + servicio de disponibilidad</td>
   </tr>
-</tr>
   <tr>
-    <td>**Respuesta**</td>
-    <td>El sistema procesa la solicitud y retorna la lista de resultados de forma ágil</td>
-  </tr>
-</tr>
-  <tr>
-    <td>**Medida de la respuesta**</td>
-    <td>Tiempo de respuesta ≤ 800 ms para el percentil 95</td>
-  </tr>
-<tr>
     <td>**Ambiente**</td>
     <td>Operación normal con carga concurrente moderada</td>
   </tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td>El sistema retorna resultados ordenados y consistentes con inventario.</td>
+  </tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>Tiempo de respuesta ≤ 800 ms (p95)</td>
+  </tr>
 </table>
-
----
 
 <table>
   <tr>
-    <th colspan="2">Escenario de calidad - Desempeño</th>
+    <th colspan="2">Escenario D2 - Consulta disponibilidad en tiempo real</th>
   </tr>
   <tr>
     <td>**Fuente**</td>
-    <td>Usuario final (viajero)</td>
+    <td>Canal web/móvil (usuario) o agencia (partner)</td>
   </tr>
   <tr>
     <td>**Estímulo**</td>
-    <td>Solicita el detalle de una propiedad o consulta su histórico de reservas</td>
+    <td>Consulta disponibilidad en tiempo real para una propiedad específica antes de reservar.</td>
   </tr>
   <tr>
     <td>**Artefacto**</td>
-    <td>Servicio de gestión de reservas</td>
+    <td>Servicio de búsqueda + cache/lecturas optimizadas.</td>
   </tr>
-</tr>
   <tr>
-    <td>**Respuesta**</td>
-    <td>El sistema presenta la información solicitada sin demoras perceptibles</td>
-  </tr>
-</tr>
-  <tr>
-    <td>**Medida de la respuesta**</td>
-    <td>
-	•	Detalle de propiedad ≤ 500 ms
-	•	Histórico de reservas ≤ 1 s (p95)
-</td>
-  </tr>
-<tr>
     <td>**Ambiente**</td>
     <td>Operación normal del sistema</td>
+  </tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td>El sistema responde a las bésquedas consistentemente</td>
+  </tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>Tiempo de respuesta ≤ 200 ms (p99).</td>
   </tr>
 </table>
 
 ---
 
+<h2>*Escalabilidad*</h2>
+
 <table>
   <tr>
-    <th colspan="2">Escenario de calidad - Escalabilidad</th>
+    <th colspan="2">Escenario E1 - Pico estacional por país</th>
   </tr>
   <tr>
     <td>**Fuente**</td>
@@ -123,36 +116,29 @@
   </tr>
   <tr>
     <td>**Estímulo**</td>
-    <td>Incremento significativo de accesos simultáneos durante temporada alta</td>
+    <td>Aumento estacional (Semana Santa/Navidad/Vacaciones) hasta 600 usuarios concurrentes por país</td>
   </tr>
   <tr>
     <td>**Artefacto**</td>
-    <td>Plataforma de búsqueda y reservas</td>
+    <td>Plataforma de búsqueda/reservas</td>
   </tr>
-</tr>
+  <tr>
+    <td>**Ambiente**</td>
+    <td>Picos de tráfico</td>
+  </tr>
   <tr>
     <td>**Respuesta**</td>
-    <td>El sistema absorbe el aumento de carga sin rechazar solicitudes</td>
+    <td>El sistema autoescala horizontalmente y mantiene servicio sin rechazos masivos.</td>
   </tr>
-</tr>
   <tr>
     <td>**Medida de la respuesta**</td>
-    <td>
-	•	Soporte de hasta 600 usuarios concurrentes por país
-	•	Sin rechazos masivos de solicitudes
-</td>
-  </tr>
-<tr>
-    <td>**Ambiente**</td>
-    <td>Picos de tráfico en temporada alta</td>
+    <td>Soporta hasta 600 concurrentes por país, sin degradación crítica del servicio ni rechazos masivos.</td>
   </tr>
 </table>
 
----
-
 <table>
   <tr>
-    <th colspan="2">Escenario de calidad - Escalabilidad</th>
+    <th colspan="2">Escenario E2 - Pico de transacciones por minuto</th>
   </tr>
   <tr>
     <td>**Fuente**</td>
@@ -160,33 +146,33 @@
   </tr>
   <tr>
     <td>**Estímulo**</td>
-    <td>Aumento del volumen de transacciones por minuto</td>
+    <td>Incremento de carga hasta 800 TPM por campañas o promociones</td>
   </tr>
   <tr>
     <td>**Artefacto**</td>
     <td>Servicios transaccionales de la plataforma</td>
   </tr>
-</tr>
+  <tr>
+    <td>**Ambiente**</td>
+    <td>Alta carga sostenida</td>
+  </tr>
   <tr>
     <td>**Respuesta**</td>
-    <td>El sistema mantiene su operación estable ante el crecimiento de la demanda</td>
+    <td>El sistema mantiene su operación estable escalando componentes según demanda.</td>
   </tr>
-</tr>
   <tr>
     <td>**Medida de la respuesta**</td>
-    <td>Soporte de hasta 800 transacciones por minuto</td>
-  </tr>
-<tr>
-    <td>**Ambiente**</td>
-    <td>Alta carga sostenida por campañas o promociones</td>
+    <td>Soporte de hasta 800 transacciones por minuto en pico.</td>
   </tr>
 </table>
 
 ---
 
+<h2> *Disponibilidad*</h2>
+
 <table>
   <tr>
-    <th colspan="2">Escenario de calidad - Disponibilidad</th>
+    <th colspan="2">Escenario A1 - Caída total de una región</th>
   </tr>
   <tr>
     <td>**Fuente**</td>
@@ -198,31 +184,59 @@
   </tr>
   <tr>
     <td>**Artefacto**</td>
-    <td>Plataforma completa de reservas</td>
+    <td>Plataforma de reservas (servicios + datos replicados)</td>
   </tr>
-</tr>
+  <tr>
+    <td>**Ambiente**</td>
+    <td>Producción, falla total regional</td>
+  </tr>
   <tr>
     <td>**Respuesta**</td>
-    <td>El sistema continúa ofreciendo el servicio a los usuarios</td>
+    <td>Conmutación por error (failover) sin pérdida significativa de datos ni caída prolongada.</td>
   </tr>
-</tr>
   <tr>
     <td>**Medida de la respuesta**</td>
-    <td>	•	Disponibilidad mensual ≥ 99.95%
-	•	RTO ≤ 15 minutos
-</td>
+    <td>RTO ≤ 15 min, RPO ≤ 5 min, objetivo mensual ≥ 99.95%.</td>
   </tr>
-<tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="2">Escenario A2 - Despliegue sin downtime</th>
+  </tr>
+  <tr>
+    <td>**Fuente**</td>
+    <td>Infraestructura subyacente / CI-CD</td>
+  </tr>
+  <tr>
+    <td>**Estímulo**</td>
+    <td>Despliegue de una nueva versión</td>
+  </tr>
+  <tr>
+    <td>**Artefacto**</td>
+    <td>Pipeline + enrutamiento + servicios desplegados.</td>
+  </tr>
+  <tr>
     <td>**Ambiente**</td>
-    <td>Operación en producción con falla parcial</td>
+    <td>Producción con tráfico</td>
+  </tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td>Despliegue blue-green, validación con tráfico parcial, rollback automático si falla.</td>
+  </tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>Cero downtime percibido por usuario; rollback automático ante fallas.</td>
   </tr>
 </table>
 
 ---
 
+<h2> *Seguridad*</h2>
+
 <table>
   <tr>
-    <th colspan="2">Escenario de calidad - Seguridad</th>
+    <th colspan="2">Escenario S1 - Pago seguro y compliant</th>
   </tr>
   <tr>
     <td>**Fuente**</td>
@@ -230,26 +244,52 @@
   </tr>
   <tr>
     <td>**Estímulo**</td>
-    <td>Pagos durante un proceso de reserva</td>
+    <td>Realiza pagos durante un proceso de reserva</td>
   </tr>
   <tr>
     <td>**Artefacto**</td>
-    <td>Servicio de pagos</td>
+    <td>Servicio de pagos + integración con proveedor</td>
   </tr>
-</tr>
+  <tr>
+    <td>**Ambiente**</td>
+    <td>Producción normal</td>
+  </tr>
   <tr>
     <td>**Respuesta**</td>
-    <td>El sistema protege la información sensible durante la transacción</td>
+    <td>El sistema protege los datos sensibles, evita almacenamiento de tarjeta cruda, cifra comunicaciones.
   </tr>
-</tr>
   <tr>
     <td>**Medida de la respuesta**</td>
-    <td>	•	Cumplimiento PCI-DSS 3.2.1
-	•	Encriptación en tránsito TLS 1.2+
-</td>
+    <td>PCI-DSS 3.2.1, TLS 1.2+, tokenización; no persistir tarjeta en BD propia.</td>
   </tr>
-<tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="2">Escenario S2 - Acceso administrativo sospechoso</th>
+  </tr>
+  <tr>
+    <td>**Fuente**</td>
+    <td>Actor malicioso / atacante externo o credencial comprometida.</td>
+  </tr>
+  <tr>
+    <td>**Estímulo**</td>
+    <td>Intento de login admin desde patrón inusual (ubicación/velocidad sospechosa, fuerza bruta).</td>
+  </tr>
+  <tr>
+    <td>**Artefacto**</td>
+    <td>Servicio de autenticación/autorización + monitoreo + logging/auditoría.</td>
+  </tr>
+  <tr>
     <td>**Ambiente**</td>
-    <td>Operación normal en producción</td>
+    <td>Producción</td>
+  </tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td>Bloquea/retiene acceso, fuerza MFA, registra auditoría completa y genera alerta.
+  </tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>Alerta < 2 s, MFA obligatorio, RBAC, log con timestamp/usuario/IP.</td>
   </tr>
 </table>
