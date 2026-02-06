@@ -1,12 +1,12 @@
 <br>
 
-<h1> *Atributos de Calidad*</h1>
+<h1> *Requisitos de Calidad*</h1>
 
 <br>
 
 <table>
   <tr>
-    <th colspan="2">Atributos de calidad</th>
+    <th colspan="2">Requisitos de calidad</th>
   </tr>
   <tr>
     <td>**Atributo**</td>
@@ -14,23 +14,23 @@
   </tr>
   <tr>
     <td>Desempeño</td>
-    <td>Este atributo es crítico cuando los usuarios realizan búsquedas de hospedaje, consultan disponibilidad o acceden al detalle e histórico de reservas, especialmente en momentos de alta concurrencia. Un bajo desempeño impacta directamente la experiencia del usuario, incrementa el abandono de carritos (25–30%) y genera pérdidas económicas significativas para el negocio.</td>
+    <td>El sistema debe cumplir los tiempos de respuesta objetivo para operaciones críticas de conversión: *búsqueda ≤ 800 ms (p95), detalle de propiedad ≤ 500 ms (p95), consulta de disponibilidad ≤ 200 ms (p99), creación de reserva ≤ 1.5 s (p95), pago ≤ 3 s (p95), histórico de reservas ≤ 1 s (p95)*, manteniendo estabilidad en operación normal y sin degradación severa en picos.</td>
   </tr>
   <tr>
     <td>Escalabilidad</td>
-    <td>La escalabilidad es esencial durante picos estacionales de demanda, cuando el volumen de usuarios y transacciones aumenta significativamente. El sistema debe ser capaz de crecer sin degradar el servicio ni rechazar solicitudes, evitando los cuellos de botella observados actualmente.
+    <td>El sistema debe escalar horizontalmente para soportar *100 usuarios concurrentes por país* como base y hasta *600 usuarios concurrentes por país en picos estacionales*; además debe pasar de *150 TPM (base) a 800 TPM (pico)* con *autoescalado*, evitando rechazos masivos y sin afectar de forma crítica los SLA de desempeño.
 </td>
   </tr>
 </tr>
   <tr>
     <td>Disponibilidad</td>
-    <td>Este atributo es crítico para garantizar la operación continua de la plataforma 24/7, incluso ante fallas de infraestructura, despliegues o eventos regionales. La indisponibilidad del sistema impacta directamente a clientes, hoteles y agencias en múltiples países.
+    <td>La plataforma debe garantizar ≥ *99.95% de uptime mensual*, con *redundancia geográfica activo-activo en ≥ 2 regiones* (según enunciado), *RTO (Recovery Time Objective/Rapidez) ≤ 15 min y RPO (Recovery Point Objective/Integridad) ≤ 5 min*, además de permitir despliegues sin downtime y monitoreo/health checks frecuentes para detección rápida.
 </td>
   </tr>
 </tr>
   <tr>
     <td>Seguridad</td>
-    <td>La seguridad es fundamental durante el procesamiento de pagos, la gestión de datos personales y los accesos administrativos, así como para el cumplimiento de regulaciones internacionales. Incidentes de seguridad afectan directamente la confianza de usuarios, hoteles y entidades regulatorias.
+    <td>La plataforma debe asegurar transacciones y datos sensibles con: *cumplimiento PCI-DSS 3.2.1 (tokenización, sin almacenar tarjeta cruda)*, *TLS 1.2+ en tránsito*, *AES-256 en reposo*, *MFA obligatorio para admins*, *RBAC*, *auditoría completa* (timestamp/usuario/IP), *detección de anomalías con alertas < 2s*, protección contra ataques comunes y cumplimiento *GDPR/LGPD*.
 </td>
   </tr>
 </table>
