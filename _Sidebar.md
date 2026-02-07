@@ -24,6 +24,7 @@
 
 ### Semana 3
 
+* [Estrategia de pruebas semana 3](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Estrategia-de-pruebas-semana-3)
 
 
 
