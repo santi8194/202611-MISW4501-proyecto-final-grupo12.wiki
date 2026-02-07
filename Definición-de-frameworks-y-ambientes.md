@@ -49,8 +49,7 @@ Lenguaje y Plataforma:
 
 Frameworks de Pruebas:
 
-Pruebas Unitarias: JUnit
-
+* Pruebas Unitarias: JUnit
 * Pruebas de Integración: JUnit
 * Pruebas UI / E2E: Espresso, UIAutomator
 
