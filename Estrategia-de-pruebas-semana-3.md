@@ -219,9 +219,8 @@ Validar que el MVP de TravelHub cumple con los requisitos funcionales y atributo
 ## 3. ESTRATEGIA DE PRUEBAS: TNT (TÉCNICAS, NIVELES Y TIPOS)
 
 ### 3.1 Matriz TNT - Tipos, Niveles y Técnicas
-### 3.1 Matriz TNT – Tipos, Niveles y Técnicas (Ciclo I)
 
-| ID | Componente | Nivel | Tipo | Técnica | Herramientas | Objetivo Crítico | Automatización | Prioridad (Ciclo I) |
+| ID | Componente | Nivel | Tipo | Técnica | Herramientas | Objetivo Crítico | Automatización | Prioridad (MVP) |
 |----|-----------|-------|------|---------|-------------|------------------|----------------|----------------|
 | 1 | Backend – Search Service | Unitaria | Funcional | Prueba de caja blanca (unit tests) | Pytest, unittest | Validar lógica de filtrado, ordenamiento y validación de inputs | 100% | Alta |
 | 2 | Backend – Reservation Service | Unitaria | Funcional | Prueba de caja blanca (unit tests) | Pytest | Validar cálculo de tarifa, hold de inventario y reglas de negocio | 100% | Alta |
