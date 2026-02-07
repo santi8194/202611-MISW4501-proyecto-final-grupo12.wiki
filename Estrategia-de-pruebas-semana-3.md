@@ -52,7 +52,7 @@ Permite al usuario completar el pago de la reserva mediante pasarela externa y r
 
 ### 1.5 Diagrama de contexto
 
-<img width="2367" height="1384" alt="image" src="https://github.com/user-attachments/assets/70918fd6-e6ed-4cce-a063-09405f95f4c0" />
+[Modelo de Contexto](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Contexto)
 
 El diagrama de contexto de TravelHub representa una visión global del sistema, identificando las principales entidades externas que interactúan con la plataforma. TravelHub actúa como el núcleo central que gestiona la comunicación entre usuarios, administradores, proveedores turísticos, pasarelas de pago y servicios externos, permitiendo la búsqueda, reserva y gestión de servicios turísticos de manera integrada.
 
