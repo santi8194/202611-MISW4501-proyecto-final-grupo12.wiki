@@ -219,29 +219,33 @@ Validar que el MVP de TravelHub cumple con los requisitos funcionales y atributo
 ## 3. ESTRATEGIA DE PRUEBAS: TNT (TÉCNICAS, NIVELES Y TIPOS)
 
 ### 3.1 Matriz TNT - Tipos, Niveles y Técnicas
+### 3.1 Matriz TNT – Tipos, Niveles y Técnicas (Ciclo I)
 
-| ID | Componente | Nivel | Tipo | Técnica | Herramientas | Objetivo Crítico | Automatización |
-|----|-----------|-------|------|---------|-------------|------------------|----------------|
-| 1 | Backend - Search Service | Unitaria | Funcional | Prueba de caja blanca (unit tests) | Pytest, unittest | Validar lógica de filtrado, ordenamiento, validación de inputs | 100% |
-| 2 | Backend - Reservation Service | Unitaria | Funcional | Prueba de caja blanca (unit tests) | Pytest | Validar cálculo de tarifa, hold de inventario, validación de reglas de negocio | 100% |
-| 3 | Backend - Payment Service | Unitaria | Funcional + Seguridad | Prueba de caja blanca (unit tests) + tokenización | Pytest | Validar tokenización, encriptación, sin almacenamiento de datos sensibles | 100% |
-| 4 | Backend - Auth Service | Unitaria | Funcional + Seguridad | Prueba de caja blanca (unit tests) | Pytest | Validar hash de contraseña, generación de tokens JWT, MFA | 100% |
-| 5 | Backend - APIs | Integración | Funcional | Pruebas de API REST (integration tests) | pytest + Requests/Supertest | Validar contratos entre servicios, códigos HTTP, formato de respuestas | 95% |
-| 6 | Backend - Flujo Completo | Integración | Funcional | Pruebas end-to-end de APIs | pytest, Requests | Flujo Búsqueda→Detalle→Carrito→Pago→Confirmación | 90% |
-| 7 | Backend - BD + Consistencia | Integración | Funcional | Pruebas transaccionales y de concurrencia | Pytest + threading | Consistencia de inventario bajo acceso concurrente, rollbacks | 85% |
-| 8 | Frontend Web - UI | Funcional | Funcional | Pruebas E2E (caja negra) | Cypress | Flujos completos en navegador: búsqueda, reserva, pago | 80% |
-| 9 | Frontend Web - Usabilidad | Funcional | No-Funcional | Pruebas exploratorias manuales | Manual + screenshots | Validar UX, navegabilidad, respuesta a errores | 20% (manual) |
-| 10 | Frontend Web - Compatibilidad | Funcional | No-Funcional | Pruebas en navegadores múltiples | Cypress + BrowserStack (free tier) | Chrome, Firefox, Safari (últimas versiones) | 60% |
-| 11 | Mobile App - Funcional | Funcional | Funcional | Unit tests + Integration tests | JUnit, Espresso | Lógica de negocio, llamadas a API, parseo de datos | 85% |
-| 12 | Mobile App - UI | Funcional | Funcional | Pruebas E2E en emulador/dispositivo | Espresso, UIAutomator | Búsqueda, reserva, gestión de reservas, notificaciones | 75% |
-| 13 | Mobile App - Offline | Funcional | Funcional | Pruebas de sincronización | Manual + tests en Espresso | Modo offline, cache, sincronización al conectar | 50% |
-| 14 | Mobile App - Compatibilidad | Funcional | No-Funcional | Pruebas en versiones Android | Espresso (emulador) | Android 10, 11, 12, 13 | 70% |
-| 15 | Rendimiento - APIs | No-Funcional | Rendimiento | Pruebas de carga y estrés | JMeter, Locust | Tiempo respuesta ≤800ms búsqueda, ≤200ms disponibilidad | 100% |
-| 16 | Escalabilidad - Backend | No-Funcional | Rendimiento | Load testing, stress testing | JMeter, Locust | Soportar 600 usuarios concurrentes, 800 TPM pico | 100% |
-| 17 | Seguridad - Encriptación | No-Funcional | Seguridad | Verificación de TLS 1.2+ | OpenSSL, curl | Todo el tráfico encriptado, sin datos sensibles en logs | 100% |
-| 18 | Seguridad - PCI-DSS | No-Funcional | Seguridad | Auditoría y checklist | Manual + herramientas | Validar tokenización, sin almacenamiento de tarjeta en BD | 100% (verificación) |
-| 19 | Seguridad - OWASP | No-Funcional | Seguridad | Pruebas de vulnerabilidades comunes | OWASP ZAP (free) | CSRF, XSS, SQL Injection en inputs críticos | 90% |
-| 20 | Exploración | Exploratoria | Mixto | Pruebas exploratorias manuales | Manual, casos ad-hoc | Detectar defectos no previstos, casos edge | Manual (100% tiempo dedicado) |
+| ID | Componente | Nivel | Tipo | Técnica | Herramientas | Objetivo Crítico | Automatización | Prioridad (Ciclo I) |
+|----|-----------|-------|------|---------|-------------|------------------|----------------|----------------|
+| 1 | Backend – Search Service | Unitaria | Funcional | Prueba de caja blanca (unit tests) | Pytest, unittest | Validar lógica de filtrado, ordenamiento y validación de inputs | 100% | Alta |
+| 2 | Backend – Reservation Service | Unitaria | Funcional | Prueba de caja blanca (unit tests) | Pytest | Validar cálculo de tarifa, hold de inventario y reglas de negocio | 100% | Alta |
+| 3 | Backend – Payment Service | Unitaria | Funcional + Seguridad | Unit tests + tokenización | Pytest | Validar tokenización y no persistencia de datos sensibles | 100% | Alta |
+| 4 | Backend – Auth Service | Unitaria | Funcional + Seguridad | Prueba de caja blanca (unit tests) | Pytest | Validar hash de contraseñas, JWT y MFA | 100% | Media |
+| 5 | Backend – APIs | Integración | Funcional | Pruebas de API REST | Pytest + Requests / Supertest | Validar contratos, códigos HTTP y payloads | 85% | Alta |
+| 6 | Backend – Flujo Completo | Integración | Funcional | Pruebas end-to-end de APIs | Pytest, Requests | Flujo Búsqueda → Detalle → Carrito → Pago | 80% | Alta |
+| 7 | Backend – BD + Consistencia | Integración | Funcional | Pruebas transaccionales y concurrencia | Pytest + threading | Consistencia de inventario y rollbacks | 70% | Alta |
+| 8 | Frontend Web – UI | Funcional | Funcional | Pruebas E2E (caja negra) | Cypress | Flujos críticos de búsqueda y reserva | 80% | Alta |
+| 9 | Frontend Web – Usabilidad | Funcional | No funcional | Pruebas exploratorias manuales | Manual + screenshots | UX, navegabilidad y manejo de errores | Manual | Baja |
+| 10 | Frontend Web – Compatibilidad | Funcional | No funcional | Pruebas en navegadores | Cypress + BrowserStack (free tier) | Chrome, Firefox y Safari | 60% | Media |
+| 11 | Mobile App – Funcional | Funcional | Funcional | Unit + Integration tests | JUnit, Espresso | Lógica de negocio y consumo de APIs | 85% | Media |
+| 12 | Mobile App – UI | Funcional | Funcional | Pruebas E2E | Espresso, UIAutomator | Búsqueda, reserva y gestión | 75% | Media |
+| 13 | Mobile App – Offline | Funcional | Funcional | Pruebas de sincronización | Manual + Espresso | Cache y sincronización | 50% | Baja |
+| 14 | Mobile App – Compatibilidad | Funcional | No funcional | Pruebas por versión Android | Espresso (emulador) | Android 10–13 | 70% | Baja |
+| 15 | Rendimiento – Búsqueda API | No funcional | Rendimiento | Pruebas de carga focalizadas | JMeter, Locust | Validar ≤800 ms en búsqueda (p95) | Experimental | Alta |
+| 16 | Escalabilidad – Backend | No funcional | Rendimiento | Load / stress testing | JMeter, Locust | Comportamiento bajo concurrencia | Experimental | Media |
+| 17 | Seguridad – Encriptación | No funcional | Seguridad | Verificación TLS 1.2+ | OpenSSL, curl | Tráfico cifrado end-to-end | 100% | Alta |
+| 18 | Seguridad – PCI-DSS | No funcional | Seguridad | Auditoría y checklist | Manual + herramientas | Cumplimiento de tokenización | Verificación | Alta |
+| 19 | Seguridad – OWASP | No funcional | Seguridad | Pruebas de vulnerabilidades | OWASP ZAP | XSS, CSRF y SQLi en flujos críticos | 70% | Media |
+| 20 | Exploración | Exploratoria | Mixto | Pruebas exploratorias manuales | Manual, ad-hoc | Casos edge y defectos no previstos | Manual | Media |
+
+La matriz TNT del proyecto I prioriza los flujos de mayor riesgo funcional y no funcional. Las pruebas de rendimiento y seguridad se abordan de forma focalizada y experimental, con el objetivo de reducir incertidumbre técnica y validar supuestos de diseño.
+
 
 ## 3. DISTRIBUCIÓN DE ESFUERZO
 
