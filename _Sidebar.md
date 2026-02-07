@@ -23,8 +23,12 @@
 * [Esfuerzo estimado](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Esfuerzo-Estimado)
 
 ### Semana 3
-
+* La velocidad del equipo
+* Actualización de la visión de arquitectura
+* Escenarios de calidad asociados a Historias de Usuario
+* Historias de usuario detalladas y priorizadas
 * [Estrategia de pruebas semana 3](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Estrategia-de-pruebas-semana-3)
+* Definición de frameworks y ambientes
 
 
 
