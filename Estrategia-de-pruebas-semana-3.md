@@ -62,6 +62,12 @@ El diagrama de contexto de TravelHub representa una visión global del sistema, 
 
 Describe el modelo de dominio de TravelHub, el cual representa los conceptos principales del negocio involucrados en el flujo transaccional de búsqueda, cotización, reserva y pago de hospedajes.
 
+### 1.6 Diagrama de componentes
+
+[Modelo de Componentes](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Componentes)
+
+Describe el modelo de componentes de TravelHub, el cual define cómo se organiza el sistema a nivel de servicios y canales para soportar el flujo transaccional de búsqueda, disponibilidad, reserva, postventa, pagos, notificaciones y analítica para clientes y partners.
+
 
 **Gestión de Usuario Viajero**
 
