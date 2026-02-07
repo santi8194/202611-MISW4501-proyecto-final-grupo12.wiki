@@ -82,4 +82,12 @@ Base de Datos:
 
 ### 2.2 Ambientes Definidos
 
+Desarrollo: Desarrollo local y pruebas unitarias
+Testing: Pruebas de integración, E2E y experimentación
+Producción: Uso final del sistema
 
+Gestión del Entorno:
+
+* Configuración controlada de variables de entorno. (GitHub)
+* Separación clara entre ambientes para evitar contaminación de datos.
+* Despliegues manuales o semi-automatizados para el MVP.
