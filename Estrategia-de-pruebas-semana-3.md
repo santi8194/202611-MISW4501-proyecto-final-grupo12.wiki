@@ -56,6 +56,13 @@ Permite al usuario completar el pago de la reserva mediante pasarela externa y r
 
 El diagrama de contexto de TravelHub representa una visión global del sistema, identificando las principales entidades externas que interactúan con la plataforma. TravelHub actúa como el núcleo central que gestiona la comunicación entre usuarios, administradores, proveedores turísticos, pasarelas de pago y servicios externos, permitiendo la búsqueda, reserva y gestión de servicios turísticos de manera integrada.
 
+### 1.6 Diagrama de dominio
+
+[Modelo de Dominio](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Dominio)
+
+Describe el modelo de dominio de TravelHub, el cual representa los conceptos principales del negocio involucrados en el flujo transaccional de búsqueda, cotización, reserva y pago de hospedajes.
+
+
 **Gestión de Usuario Viajero**
 
 Permite al usuario registrarse, autenticarse y consultar sus reservas actuales y pasadas.
