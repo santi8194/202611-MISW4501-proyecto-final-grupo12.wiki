@@ -50,25 +50,6 @@ Permite al usuario completar el pago de la reserva mediante pasarela externa y r
 - HU-Web-07: Pagar reserva con integración
 - HU-Web-08: Confirmación por email
 
-### 1.5 Diagrama de contexto
-
-[Modelo de Contexto](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Contexto)
-
-El diagrama de contexto de TravelHub representa una visión global del sistema, identificando las principales entidades externas que interactúan con la plataforma. TravelHub actúa como el núcleo central que gestiona la comunicación entre usuarios, administradores, proveedores turísticos, pasarelas de pago y servicios externos, permitiendo la búsqueda, reserva y gestión de servicios turísticos de manera integrada.
-
-### 1.6 Diagrama de dominio
-
-[Modelo de Dominio](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Dominio)
-
-Describe el modelo de dominio de TravelHub, el cual representa los conceptos principales del negocio involucrados en el flujo transaccional de búsqueda, cotización, reserva y pago de hospedajes.
-
-### 1.6 Diagrama de componentes
-
-[Modelo de Componentes](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Componentes)
-
-Describe el modelo de componentes de TravelHub, el cual define cómo se organiza el sistema a nivel de servicios y canales para soportar el flujo transaccional de búsqueda, disponibilidad, reserva, postventa, pagos, notificaciones y analítica para clientes y partners.
-
-
 **Gestión de Usuario Viajero**
 
 Permite al usuario registrarse, autenticarse y consultar sus reservas actuales y pasadas.
@@ -101,6 +82,26 @@ Funcionalidades complementarias orientadas a la experiencia del usuario durante 
 
 - HU-Movil-11: Notificación push al confirmar reserva
 - HU-Movil-13: Generación de código QR para registro en hotel
+
+
+### 1.5 Diagrama de contexto
+
+[Modelo de Contexto](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Contexto)
+
+El diagrama de contexto de TravelHub representa una visión global del sistema, identificando las principales entidades externas que interactúan con la plataforma. TravelHub actúa como el núcleo central que gestiona la comunicación entre usuarios, administradores, proveedores turísticos, pasarelas de pago y servicios externos, permitiendo la búsqueda, reserva y gestión de servicios turísticos de manera integrada.
+
+### 1.6 Diagrama de dominio
+
+[Modelo de Dominio](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Dominio)
+
+Describe el modelo de dominio de TravelHub, el cual representa los conceptos principales del negocio involucrados en el flujo transaccional de búsqueda, cotización, reserva y pago de hospedajes.
+
+### 1.6 Diagrama de componentes
+
+[Modelo de Componentes](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Componentes)
+
+Describe el modelo de componentes de TravelHub, el cual define cómo se organiza el sistema a nivel de servicios y canales para soportar el flujo transaccional de búsqueda, disponibilidad, reserva, postventa, pagos, notificaciones y analítica para clientes y partners.
+
 
 
 ---
