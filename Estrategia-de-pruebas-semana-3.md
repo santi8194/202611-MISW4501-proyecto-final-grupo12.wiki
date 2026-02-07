@@ -214,6 +214,34 @@ Validar que el MVP de TravelHub cumple con los requisitos funcionales y atributo
 - Herramientas de código abierto
 - Infraestructura en capa gratuita de AWS
 
+
+
+### 2.4 Fase de Experimentación de Pruebas
+
+
+Durante la estrategia de pruebas se incorpora una fase de experimentación orientada a validar supuestos de diseño y detectar puntos de sensibilidad técnica del sistema, más que a garantizar cobertura completa.
+
+Esta fase busca reducir incertidumbre sobre el comportamiento del sistema en condiciones críticas, permitiendo realizar ajustes de diseño antes de ampliar el alcance de las pruebas en ciclos posteriores.
+
+#### Objetivos de la Experimentación
+
+- Identificar cuellos de botella en el flujo de búsqueda de hospedaje
+- Evaluar la sensibilidad del sistema ante picos de carga controlados
+- Validar el manejo de concurrencia en inventario limitado
+- Analizar el impacto de latencia y fallos parciales en servicios no críticos
+
+#### Experimentos Definidos
+
+| Experimento | Componente | HU Relacionada | Supuesto de Diseño a Validar | Resultado Esperado |
+|------------|------------|---------------|------------------------------|-------------------|
+| Carga focalizada | Búsqueda API | HU-Web-01 / HU-Movil-01 | El servicio de búsqueda responde ≤800ms bajo carga moderada | Métrica p95 validada |
+| Concurrencia | Reserva / Inventario | HU-Web-04 / HU-Web-06 | No se permite sobreventa con accesos concurrentes | Consistencia transaccional |
+| Integración crítica | Pago | HU-Web-07 | Fallos en pasarela no comprometen integridad de la reserva | Rollback correcto |
+| Latencia artificial | Backend | HU-Web-01 / HU-Web-02 | El sistema degrada de forma controlada ante latencia | Comportamiento estable |
+| Fallo parcial | Servicio de notificaciones | HU-Web-08 | Fallo no bloquea confirmación de reserva | Flujo principal intacto |
+
+
+
 ---
 
 ## 3. ESTRATEGIA DE PRUEBAS: TNT (TÉCNICAS, NIVELES Y TIPOS)
