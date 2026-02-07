@@ -1,5 +1,6 @@
 ## [Enlace a diagrama en herramienta. Abrir con draw.io](https://drive.google.com/file/d/1tm9dzFFXFjhDu9zbO5jVMOAfIGzse0kc/view?usp=sharing)
-<img  alt="image" src="https://github.com/user-attachments/assets/e6fc9b7d-19f6-4f0a-b215-5a63b0ae9ae4" />
+<img  alt="image" src="https://github.com/user-attachments/assets/fe84f11c-ab39-49b8-8ce6-3b36f52836d0" />
+
 
 
 ## Modelo de Dominio 
