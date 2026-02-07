@@ -22,4 +22,8 @@
 * [Restricciones de Negocio y Arquitectura](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Restricciones-de-Negocio-y-Arquitectura)
 * [Esfuerzo estimado](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Esfuerzo-Estimado)
 
+### Semana 3
+
+
+
 
