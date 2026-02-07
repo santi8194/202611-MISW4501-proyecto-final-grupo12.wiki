@@ -220,6 +220,8 @@ Validar que el MVP de TravelHub cumple con los requisitos funcionales y atributo
 
 ### 3.1 Matriz TNT - Tipos, Niveles y Técnicas
 
+Se agrega la priorización en la ultima columna. 
+
 | ID | Componente | Nivel | Tipo | Técnica | Herramientas | Objetivo Crítico | Automatización | Prioridad (MVP) |
 |----|-----------|-------|------|---------|-------------|------------------|----------------|----------------|
 | 1 | Backend – Search Service | Unitaria | Funcional | Prueba de caja blanca (unit tests) | Pytest, unittest | Validar lógica de filtrado, ordenamiento y validación de inputs | 100% | Alta |
