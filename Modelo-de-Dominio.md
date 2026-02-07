@@ -29,8 +29,8 @@ Conceptos informativos o de experiencia de usuario (por ejemplo, reseñas detall
 Las entidades representan conceptos con **identidad propia** y **ciclo de vida** dentro del negocio:
 
 - **Usuario**: Persona que interactúa con la plataforma para buscar y reservar hospedajes.
-- **Propiedad**: Alojamiento ofrecido en la plataforma (hotel, hostal, apartamento, etc.).
-- **Unidad**: Tipo de unidad alojable dentro de una propiedad (por ejemplo, habitación doble).
+- **Partner**: Alojamiento ofrecido en la plataforma (hotel, hostal, apartamento, etc.).
+- **Propiedad**: Tipo de unidad alojable dentro de una propiedad (por ejemplo, habitación doble).
 - **Oferta de Unidad (SKU de Habitación)**: Representa la unidad comercial vendible, incluyendo condiciones de tarifa y políticas asociadas.
 - **Carrito**: Cotización activa asociada a un usuario para una única oferta de unidad.
 - **Bloqueo Temporal (Hold)**: Reserva provisional de cupo asociada al carrito, con tiempo de expiración definido.
