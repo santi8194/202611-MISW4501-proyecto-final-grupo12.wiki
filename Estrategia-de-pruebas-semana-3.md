@@ -18,39 +18,63 @@ TravelHub es una plataforma digital de transformación de procesos de búsqueda,
 
 ### 1.4 Funcionalidades Core a Probar
 
-**Backend (Servicios API):**
-- Autenticación y gestión de usuarios (login, registro, MFA)
-- Búsqueda de hospedaje con filtros (ciudad, fechas, capacidad, amenidades, precio)
-- Gestión de disponibilidad en tiempo real
-- Carrito de compra con hold provisional de 15 minutos
-- Creación de reserva con cálculo de tarifa
-- Gestión de pagos (integración con Stripe/Mercado Pago)
-- Cancelación y cambio de reservas
-- Gestión de hospedajes (CRUD)
-- Servicio de notificaciones (email, push)
+Las funcionalidades core del MVP de TravelHub se definen a partir de las Historias de Usuario (HU) gestionadas en Jira.
 
-**Portal Web (Frontend):**
-- Flujo de búsqueda y presentación de resultados
-- Detalle de propiedad con imágenes, descripciones, reseñas
-- Proceso de checkout y pago
-- Confirmación de reserva
-- Consulta de reservas del usuario
-- Cancelación desde portal
+**Búsqueda y Descubrimiento de Hospedaje (Web / Mobile)**
 
-**Portal de Hoteles:**
-- Autenticación de hoteles
-- Dashboard con reservas (listado filtrable)
-- Detalle de reserva
-- Gestión de tarifas (crear, editar, descuentos)
-- Reportes de ingresos por mes
+Permite al usuario buscar hospedajes disponibles según ciudad, fechas, capacidad y filtros relevantes, siendo el principal punto de entrada al sistema.
 
-**Aplicación Móvil Android (Kotlin):**
-- Búsqueda de hospedaje
-- Detalle de propiedad
-- Creación de reserva desde móvil
-- Visualización de reservas
-- Push notifications para cambios de estado
-- QR code check-in (si aplica)
+- HU-Web-01: Buscar hospedaje por ciudad, fechas y capacidad
+- HU-Web-02: Ver detalle de propiedad
+- HU-Web-03: Seleccionar oferta
+- HU-Movil-01: Búsqueda de hospedaje
+- HU-Movil-03: Filtrar resultados por precio
+- HU-Movil-04: Filtrar resultados por amenidades
+- HU-Movil-05: Filtrar resultados por tipo de propiedad
+- HU-Movil-06: Detalle de la propiedad
+
+**Gestión de Reserva y Carrito de Compra**
+
+Gestiona el flujo de selección, cálculo de precio y retención temporal de disponibilidad previo al pago.
+
+- HU-Web-04: Carrito provisional
+- HU-Web-05: Ver precio total
+- HU-Web-06: Crear reserva
+- HU-Movil-07: Detalle del precio para una reserva
+- HU-Movil-09: Detalles de reserva
+
+**Pagos Seguros y Confirmación**
+
+Permite al usuario completar el pago de la reserva mediante pasarela externa y recibir confirmación del proceso.
+
+- HU-Web-07: Pagar reserva con integración
+- HU-Web-08: Confirmación por email
+
+
+**Gestión de Usuario Viajero**
+
+Permite al usuario registrarse, autenticarse y consultar sus reservas actuales y pasadas.
+
+- HU-Web-12: Registro de viajero
+- HU-Web-13: Autenticación de viajero
+- HU-Web-09: Consultar mis reservas
+- HU-Web-10: Ver detalle de reserva
+- HU-Web-11: Cancelar reserva
+- HU-Movil-10: Lista de reservas pasadas y futuras
+
+**Portal de Hoteles / Agencias (Web)**
+
+Permite a los hoteles gestionar reservas, tarifas y consultar reportes operativos y financieros.
+
+- HU-PH-1: Dashboard de reservas de hotel
+- HU-PH-2: Detalle y trazabilidad de reserva
+- HU-PH-3: Contestar reserva
+- HU-PH-4: Gestionar tarifas y disponibilidad
+- HU-PH-5: Impacto comercial de las tarifas
+- HU-PH-6: Reporte de ocupación
+- HU-PH-7: Generar reportes financieros
+- HU-PH-8: Autenticación segura en el portal de hoteles
+- HU-PH-9: Políticas de cancelación
 
 ---
 
