@@ -39,3 +39,26 @@ Estrategia de Pruebas Frontend Web:
 * Las pruebas E2E validan flujos críticos de usuario: búsqueda, selección, reserva y pago.
 * Se priorizan flujos de alto impacto al negocio sobre cobertura total del frontend.
 * Las pruebas de compatibilidad se ejecutan en navegadores modernos.
+
+### 1.3 Aplicación Móvil – Android (Kotlin)
+
+Lenguaje y Plataforma:
+
+* Kotlin
+* Android nativo
+
+Frameworks de Pruebas:
+
+Pruebas Unitarias: JUnit
+
+* Pruebas de Integración: JUnit
+* Pruebas UI / E2E: Espresso, UIAutomator
+
+Estrategia de Pruebas Mobile:
+
+* Las pruebas unitarias validan lógica de negocio local y utilidades.
+* Las pruebas de integración validan consumo de APIs REST.
+* Las pruebas E2E validan flujos críticos en dispositivos y emuladores.
+* Se realizan pruebas de compatibilidad en diferentes versiones de Android (10+).
+* Las pruebas offline se ejecutan de forma parcial y exploratoria.
+
