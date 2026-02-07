@@ -1,1 +1,41 @@
 # Definición de Frameworks y Ambientes para el Proyecto TravelHub
+
+## 1. Frameworks para Pruebas
+
+### 1.1 Backend – API REST (Python)
+
+* Python
+* API REST desacoplada (arquitectura de servicios)
+
+Frameworks de Pruebas:
+* Pruebas Unitarias: Pytest
+* Pruebas de Integración: Pytest + Requests
+* Pruebas End-to-End (E2E): Pytest / Kraken
+* Pruebas de Concurrencia: Pytest + threading
+* Pruebas de Seguridad (básicas): OWASP ZAP (free)
+
+Estrategia de Pruebas Backend:
+
+Las pruebas unitarias validan la lógica de negocio crítica (búsqueda, reservas, pagos).
+Las pruebas de integración validan la comunicación entre servicios y contratos API.
+Las pruebas end-to-end validan flujos completos de negocio a nivel API.
+Las pruebas de concurrencia se enfocan en inventario y reservas.
+Las pruebas de seguridad se focalizan en autenticación y pagos.
+
+###  1.2 Frontend Web – Angular
+
+Framework Frontend:
+
+* Angular (SPA)
+
+Frameworks de Pruebas:
+
+* Pruebas Unitarias: Jasmine + Karma
+* Pruebas End-to-End (E2E): Cypress
+
+Estrategia de Pruebas Frontend Web:
+
+* Las pruebas unitarias validan componentes, servicios y lógica de presentación.
+* Las pruebas E2E validan flujos críticos de usuario: búsqueda, selección, reserva y pago.
+* Se priorizan flujos de alto impacto al negocio sobre cobertura total del frontend.
+* Las pruebas de compatibilidad se ejecutan en navegadores modernos.
