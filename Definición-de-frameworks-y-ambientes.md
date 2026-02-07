@@ -61,3 +61,25 @@ Estrategia de Pruebas Mobile:
 * Se realizan pruebas de compatibilidad en diferentes versiones de Android (10+).
 * Las pruebas offline se ejecutan de forma parcial y exploratoria.
 
+## 2. Ambiente Cloud para Backend y Pruebas
+
+### 2.1 Plataforma Cloud
+
+Proveedor Cloud:
+
+* AWS 
+
+Servicios Utilizados:
+
+* EC2 / contenedores para servicios backend
+* RDS PostgreSQL (entorno de pruebas)
+
+Base de Datos:
+
+* PostgreSQL
+* Entorno de pruebas con datos controlados
+
+
+### 2.2 Ambientes Definidos
+
+
