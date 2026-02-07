@@ -50,6 +50,11 @@ Permite al usuario completar el pago de la reserva mediante pasarela externa y r
 - HU-Web-07: Pagar reserva con integración
 - HU-Web-08: Confirmación por email
 
+### 1.5 Diagrama de contexto
+
+<img width="2367" height="1384" alt="image" src="https://github.com/user-attachments/assets/70918fd6-e6ed-4cce-a063-09405f95f4c0" />
+
+El diagrama de contexto de TravelHub representa una visión global del sistema, identificando las principales entidades externas que interactúan con la plataforma. TravelHub actúa como el núcleo central que gestiona la comunicación entre usuarios, administradores, proveedores turísticos, pasarelas de pago y servicios externos, permitiendo la búsqueda, reserva y gestión de servicios turísticos de manera integrada.
 
 **Gestión de Usuario Viajero**
 
