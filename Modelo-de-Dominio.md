@@ -1,4 +1,4 @@
-## [Enlace a diagrama en herramienta. Abrir con draw.io](https://drive.google.com/file/d/1tm9dzFFXFjhDu9zbO5jVMOAfIGzse0kc/view?usp=sharing)
+## [Enlace a diagrama en herramienta. Abrir con draw.io](https://drive.google.com/file/d/1b0WUEy6ne0ZQj6yPTTq0brzf2mWuu6zx/view?usp=sharing)
 <img  alt="image" src="https://github.com/user-attachments/assets/fe84f11c-ab39-49b8-8ce6-3b36f52836d0" />
 
 
