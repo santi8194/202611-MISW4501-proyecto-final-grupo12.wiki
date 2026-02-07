@@ -76,6 +76,15 @@ Permite a los hoteles gestionar reservas, tarifas y consultar reportes operativo
 - HU-PH-8: Autenticación segura en el portal de hoteles
 - HU-PH-9: Políticas de cancelación
 
+
+**Check-in y Notificaciones**
+
+Funcionalidades complementarias orientadas a la experiencia del usuario durante y después de la reserva.
+
+- HU-Movil-11: Notificación push al confirmar reserva
+- HU-Movil-13: Generación de código QR para registro en hotel
+
+
 ---
 
 ## 2. CONTEXTO DE LA ESTRATEGIA DE PRUEBAS
