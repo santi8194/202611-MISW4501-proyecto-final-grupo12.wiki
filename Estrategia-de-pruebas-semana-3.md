@@ -252,10 +252,10 @@ Se agrega la priorización en la ultima columna.
 
 | ID | Componente | Nivel | Tipo | Técnica | Herramientas | Objetivo Crítico | Automatización | Prioridad (MVP) |
 |----|-----------|-------|------|---------|-------------|------------------|----------------|----------------|
-| 1 | Backend – Search Service | Unitaria | Funcional | Prueba de caja blanca (unit tests) | Pytest, unittest | Validar lógica de filtrado, ordenamiento y validación de inputs | 100% | Alta |
-| 2 | Backend – Reservation Service | Unitaria | Funcional | Prueba de caja blanca (unit tests) | Pytest | Validar cálculo de tarifa, hold de inventario y reglas de negocio | 100% | Alta |
-| 3 | Backend – Payment Service | Unitaria | Funcional + Seguridad | Unit tests + tokenización | Pytest | Validar tokenización y no persistencia de datos sensibles | 100% | Alta |
-| 4 | Backend – Auth Service | Unitaria | Funcional + Seguridad | Prueba de caja blanca (unit tests) | Pytest | Validar hash de contraseñas, JWT y MFA | 100% | Media |
+| 1 | Backend – Search Service | Unitaria | Funcional | Prueba de caja blanca (unit tests) | Pytest, unittest | Validar lógica de filtrado, ordenamiento y validación de inputs | 80% | Alta |
+| 2 | Backend – Reservation Service | Unitaria | Funcional | Prueba de caja blanca (unit tests) | Pytest | Validar cálculo de tarifa, hold de inventario y reglas de negocio | 80% | Alta |
+| 3 | Backend – Payment Service | Unitaria | Funcional + Seguridad | Unit tests + tokenización | Pytest | Validar tokenización y no persistencia de datos sensibles | 80% | Alta |
+| 4 | Backend – Auth Service | Unitaria | Funcional + Seguridad | Prueba de caja blanca (unit tests) | Pytest | Validar hash de contraseñas, JWT y MFA | 80% | Media |
 | 5 | Backend – APIs | Integración | Funcional | Pruebas de API REST | Pytest + Requests / Supertest | Validar contratos, códigos HTTP y payloads | 85% | Alta |
 | 6 | Backend – Flujo Completo | Integración | Funcional | Pruebas end-to-end de APIs | Pytest, Requests | Flujo Búsqueda → Detalle → Carrito → Pago | 80% | Alta |
 | 7 | Backend – BD + Consistencia | Integración | Funcional | Pruebas transaccionales y concurrencia | Pytest + threading | Consistencia de inventario y rollbacks | 70% | Alta |
