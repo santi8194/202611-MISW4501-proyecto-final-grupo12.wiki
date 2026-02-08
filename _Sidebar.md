@@ -25,7 +25,7 @@
 ### Semana 3
 * [La velocidad del equipo](https://docs.google.com/spreadsheets/d/1GdiQVaRECaff4cGKulU_ksIJlOZIjMhz/edit?usp=sharing&ouid=113597405783870542022&rtpof=true&sd=true)
 * Actualización de la visión de arquitectura
-* Escenarios de calidad asociados a Historias de Usuario
+* [Escenarios de calidad asociados a Historias de Usuario de Arquitectura](https://202611-misw4501-proyecto-final-grupo12.atlassian.net/browse/SCRUM-52)
 * Historias de usuario detalladas y priorizadas
 * [Estrategia de pruebas semana 3](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Estrategia-de-pruebas-semana-3)
 * [Definición de frameworks y ambientes](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Definici%C3%B3n-de-frameworks-y-ambientes)
