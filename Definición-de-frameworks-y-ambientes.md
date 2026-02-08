@@ -93,7 +93,7 @@ Gestión del Entorno:
 * Despliegues manuales o semi-automatizados para el MVP.
 
 
-### 3. Herramientas de Pruebas y Soporte
+## 3. Herramientas de Pruebas y Soporte
 
 Pruebas de API:
 
@@ -113,14 +113,14 @@ Control de Versiones:
 
 * Git (repositorio central del proyecto).
 
-### 4. Estrategia General de Uso de Frameworks
+## 4. Estrategia General de Uso de Frameworks
 
 * Los frameworks se seleccionan según el tipo de prueba y el componente del sistema.
 * Se prioriza la reutilización de herramientas para mantener consistencia.
 * Las pruebas E2E se concentran en Cypress (Web) y Espresso (Mobile).
 * Las pruebas de rendimiento y seguridad se ejecutan de forma focalizada y experimental.
 
-### 5. Tecnologías Principales del Proyecto
+## 5. Tecnologías Principales del Proyecto
 
 * Backend: Python – API REST
 * Frontend Web: Angular
