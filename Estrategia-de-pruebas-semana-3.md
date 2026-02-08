@@ -182,8 +182,8 @@ Validar que el MVP de TravelHub cumple con los requisitos funcionales y atributo
 | QA1 | QA Engineer / Test Lead | Senior | 1 | • Experiencia en estrategias de pruebas • Herramientas: Pytest, Jest, Selenium, Cypress • Python, JavaScript • Metodologías ágiles • Diseño de casos de prueba | 16 horas |
 | QA2 | Automatizador Backend | Junior-Mid | 1 | • Python, pytest • APIs REST y testing • PostgreSQL • Git | 16 horas |
 | QA3 | Automatizador Frontend Web | Junior-Mid | 1 | • JavaScript, Cypress o similar • Angular • Herramientas de testing UI | 16 horas |
-| QA4 | Automatizador Mobile + Perf | Junior-Mid | 1 | • Kotlin, JUnit, Espresso • Android Studio • Testing móvil • Load testing | 16 horas |
-| QA5 | Automatizador Mobile + Perf | Junior-Mid | 1 | • Kotlin, JUnit, Espresso • Android Studio • Testing móvil • Load testing | 16 horas |
+| QA4 | Automatizador Mobile + Perf | Junior-Mid | 1 | • Dart • Flutter ("test", "flutter_test", "integration_test") • Testing móvil • Load testing | 16 horas |
+| QA5 | Automatizador Mobile + Perf | Junior-Mid | 1 | • Dart • Flutter ("test", "flutter_test", "integration_test") • Android Studio • Testing móvil • Load testing | 16 horas |
 
 **Total Horas/Hombre Asignadas a Pruebas: 80 horas**
 
@@ -201,7 +201,7 @@ Validar que el MVP de TravelHub cumple con los requisitos funcionales y atributo
 | Servidores de Testing | AWS t3.medium (free tier) | 2 | Dev env + staging para pruebas |
 | Base de Datos de Prueba | PostgreSQL 14 (managed RDS free tier) | 1 | Réplica de producción en versión reducida |
 | Dispositivos Android | Emuladores + dispositivo físico (mínimo) | 2 | Testing de app móvil |
-| Herramientas (licencias) | - | Gratuitas | Pytest, Jest, Cypress, Espresso, JMeter (open-source) |
+| Herramientas (licencias) | - | Gratuitas | Pytest, Jest, Cypress, Flutter, JMeter (open-source) |
 
 **Costo Estimado de Infraestructura:**
 - Capa gratuita de AWS cubre necesidades de MVP
@@ -262,10 +262,10 @@ Se agrega la priorización en la ultima columna.
 | 8 | Frontend Web – UI | Funcional | Funcional | Pruebas E2E (caja negra) | Cypress | Flujos críticos de búsqueda y reserva | 80% | Alta |
 | 9 | Frontend Web – Usabilidad | Funcional | No funcional | Pruebas exploratorias manuales | Manual + screenshots | UX, navegabilidad y manejo de errores | Manual | Baja |
 | 10 | Frontend Web – Compatibilidad | Funcional | No funcional | Pruebas en navegadores | Cypress + BrowserStack (free tier) | Chrome, Firefox y Safari | 60% | Media |
-| 11 | Mobile App – Funcional | Funcional | Funcional | Unit + Integration tests | JUnit, Espresso | Lógica de negocio y consumo de APIs | 85% | Media |
-| 12 | Mobile App – UI | Funcional | Funcional | Pruebas E2E | Espresso, UIAutomator | Búsqueda, reserva y gestión | 75% | Media |
-| 13 | Mobile App – Offline | Funcional | Funcional | Pruebas de sincronización | Manual + Espresso | Cache y sincronización | 50% | Baja |
-| 14 | Mobile App – Compatibilidad | Funcional | No funcional | Pruebas por versión Android | Espresso (emulador) | Android 10–13 | 70% | Baja |
+| 11 | Mobile App – Funcional | Funcional | Funcional | Unit + Integration tests | Flutter | Lógica de negocio y consumo de APIs | 85% | Media |
+| 12 | Mobile App – UI | Funcional | Funcional | Pruebas E2E | "integration_test" (Flutter), UIAutomator | Búsqueda, reserva y gestión | 75% | Media |
+| 13 | Mobile App – Offline | Funcional | Funcional | Pruebas de sincronización | Manual + "integration_test" (Flutter) | Cache y sincronización | 50% | Baja |
+| 14 | Mobile App – Compatibilidad | Funcional | No funcional | Pruebas por versión Android | "integration_test" (Flutter) | Android 10–13 | 70% | Baja |
 | 15 | Rendimiento – Búsqueda API | No funcional | Rendimiento | Pruebas de carga focalizadas | JMeter, Locust | Validar ≤800 ms en búsqueda (p95) | Experimental | Alta |
 | 16 | Escalabilidad – Backend | No funcional | Rendimiento | Load / stress testing | JMeter, Locust | Comportamiento bajo concurrencia | Experimental | Media |
 | 17 | Seguridad – Encriptación | No funcional | Seguridad | Verificación TLS 1.2+ | OpenSSL, curl | Tráfico cifrado end-to-end | 100% | Alta |
