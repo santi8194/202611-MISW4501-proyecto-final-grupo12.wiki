@@ -91,3 +91,24 @@ Gestión del Entorno:
 * Configuración controlada de variables de entorno. (GitHub)
 * Separación clara entre ambientes para evitar contaminación de datos.
 * Despliegues manuales o semi-automatizados para el MVP.
+
+
+### 3. Herramientas de Pruebas y Soporte
+
+Pruebas de API:
+
+* Postman (pruebas manuales y exploratorias)
+* Pytest + Requests (automatizadas)
+
+Pruebas de Rendimiento:
+
+* JMeter
+Enfoque experimental y focalizado en flujos críticos (búsqueda)
+
+Gestión de Defectos:
+
+* Jira para registro y seguimiento de incidencias.
+
+Control de Versiones:
+
+* Git (repositorio central del proyecto).
