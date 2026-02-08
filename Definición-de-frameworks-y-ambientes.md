@@ -40,18 +40,17 @@ Estrategia de Pruebas Frontend Web:
 * Se priorizan flujos de alto impacto al negocio sobre cobertura total del frontend.
 * Las pruebas de compatibilidad se ejecutan en navegadores modernos.
 
-### 1.3 Aplicación Móvil – Android (Kotlin)
+### 1.3 Aplicación Móvil – Android (Flutter)
 
 Lenguaje y Plataforma:
 
-* Kotlin
-* Android nativo
+* Dart
+* Cross Platform Flutter (compilado para Android)
 
 Frameworks de Pruebas:
 
-* Pruebas Unitarias: JUnit
-* Pruebas de Integración: JUnit
-* Pruebas UI / E2E: Espresso, UIAutomator
+* Pruebas Unitarias: paquetes "test" y "flutter_test" de flutter
+* Pruebas de Integración y E2E: paquete "integration_test" de flutter
 
 Estrategia de Pruebas Mobile:
 
@@ -124,6 +123,6 @@ Control de Versiones:
 
 * Backend: Python – API REST
 * Frontend Web: Angular
-* Aplicación Móvil: Android nativo (Kotlin)
+* Aplicación Móvil: Android cross platform (flutter)
 * Base de Datos: PostgreSQL
 * Infraestructura: AWS (entorno MVP)
