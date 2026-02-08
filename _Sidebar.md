@@ -23,7 +23,7 @@
 * [Esfuerzo estimado](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Esfuerzo-Estimado)
 
 ### Semana 3
-* La velocidad del equipo
+* [La velocidad del equipo](https://docs.google.com/spreadsheets/d/1GdiQVaRECaff4cGKulU_ksIJlOZIjMhz/edit?usp=sharing&ouid=113597405783870542022&rtpof=true&sd=true)
 * Actualización de la visión de arquitectura
 * Escenarios de calidad asociados a Historias de Usuario
 * Historias de usuario detalladas y priorizadas
