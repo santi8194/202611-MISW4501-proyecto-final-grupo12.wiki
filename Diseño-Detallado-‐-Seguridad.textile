@@ -1,0 +1,61 @@
+<h2> *Seguridad*</h2>
+
+<table>
+  <tr>
+    <th colspan="2">Escenario S1 - Pago seguro y compliant</th>
+  </tr>
+  <tr>
+    <td>**Fuente**</td>
+    <td>Usuario final (viajero)</td>
+  </tr>
+  <tr>
+    <td>**Estímulo**</td>
+    <td>Realiza pagos durante un proceso de reserva</td>
+  </tr>
+  <tr>
+    <td>**Artefacto**</td>
+    <td>Servicio de pagos + integración con proveedor</td>
+  </tr>
+  <tr>
+    <td>**Ambiente**</td>
+    <td>Producción normal</td>
+  </tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td>El sistema protege los datos sensibles, evita almacenamiento de tarjeta cruda, cifra comunicaciones.
+  </tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>PCI-DSS 3.2.1, TLS 1.2+, tokenización; no persistir tarjeta en BD propia.</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="2">Escenario S2 - Acceso administrativo sospechoso</th>
+  </tr>
+  <tr>
+    <td>**Fuente**</td>
+    <td>Actor malicioso / atacante externo o credencial comprometida.</td>
+  </tr>
+  <tr>
+    <td>**Estímulo**</td>
+    <td>Intento de login admin desde patrón inusual (ubicación/velocidad sospechosa, fuerza bruta).</td>
+  </tr>
+  <tr>
+    <td>**Artefacto**</td>
+    <td>Servicio de autenticación/autorización + monitoreo + logging/auditoría.</td>
+  </tr>
+  <tr>
+    <td>**Ambiente**</td>
+    <td>Producción</td>
+  </tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td>Bloquea/retiene acceso, fuerza MFA, registra auditoría completa y genera alerta.
+  </tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>Alerta < 2 s, MFA obligatorio, RBAC, log con timestamp/usuario/IP.</td>
+  </tr>
+</table>

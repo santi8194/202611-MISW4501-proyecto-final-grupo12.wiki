@@ -1,1 +1,0 @@
-## Escenarios de calidad asociados
