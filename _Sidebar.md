@@ -29,5 +29,5 @@
 * [Estrategia de pruebas semana 3](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Estrategia-de-pruebas-semana-3)
 * [Definición de frameworks y ambientes](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Definici%C3%B3n-de-frameworks-y-ambientes)
 
-
-
+### Semana 4
+* [Diseño detallado - Seguridad](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Diseño-detallado---Seguridad)
