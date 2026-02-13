@@ -1,8 +1,8 @@
-<h2> *Seguridad*</h2>
+<h2> *Escenarios de calidad Asociados*</h2>
 
 <table>
   <tr>
-    <th colspan="2">Escenario S1 - Pago seguro y compliant</th>
+    <th colspan="2">Escenario S1 - Protección de datos de pago</th>
   </tr>
   <tr>
     <td>**Fuente**</td>
@@ -10,29 +10,30 @@
   </tr>
   <tr>
     <td>**Estímulo**</td>
-    <td>Realiza pagos durante un proceso de reserva</td>
+    <td>Realizar pagos durante un proceso de reserva, el usuario ingresa los datos de la tarjeta para completar el proceso.</td>
   </tr>
   <tr>
     <td>**Artefacto**</td>
-    <td>Servicio de pagos + integración con proveedor</td>
+    <td>API Gateway + Servicio de Pagos + Integración con proveedor externo + PostgreSQL RDS.</td>
   </tr>
   <tr>
     <td>**Ambiente**</td>
-    <td>Producción normal</td>
+    <td>Producción normal en AWS, comunicaciones externas expuestas vía HTTPS, base de datos RDS en subnet privada.</td>
   </tr>
   <tr>
     <td>**Respuesta**</td>
-    <td>El sistema protege los datos sensibles, evita almacenamiento de tarjeta cruda, cifra comunicaciones.
+    <td>El sistema protege los datos sensibles, evita almacenamiento de tarjeta cruda, cifra comunicaciones en transito, los datos sensibles se almacenan en PostgresQL, Así mismo, se utiliza la tokenización del proveedor externo y los logs no contienen ninguna información sensible.
   </tr>
   <tr>
     <td>**Medida de la respuesta**</td>
-    <td>PCI-DSS 3.2.1, TLS 1.2+, tokenización; no persistir tarjeta en BD propia.</td>
+    <td>Cumplimiento de PCI-DSS 3.2.1 validado, 100% del tráfico cifrado con TLS 1.2+ o superior, tokenización; y no persistir tarjeta en BD propia.</td>
   </tr>
 </table>
 
+
 <table>
   <tr>
-    <th colspan="2">Escenario S2 - Acceso administrativo sospechoso</th>
+    <th colspan="2">Escenario S2 - Acceso administrativo no autorizado</th>
   </tr>
   <tr>
     <td>**Fuente**</td>
@@ -44,18 +45,111 @@
   </tr>
   <tr>
     <td>**Artefacto**</td>
-    <td>Servicio de autenticación/autorización + monitoreo + logging/auditoría.</td>
+    <td>Servicio de Autenticación (IdP en AWS) + API Gateway + Sistema de auditoría.</td>
   </tr>
   <tr>
     <td>**Ambiente**</td>
-    <td>Producción</td>
+    <td>Producción en AWS, servicio expuesto públicamente vía HTTPS, con integración a servicio de identidad.</td>
   </tr>
   <tr>
     <td>**Respuesta**</td>
-    <td>Bloquea/retiene acceso, fuerza MFA, registra auditoría completa y genera alerta.
+    <td> Se valida autenticación mediante credenciales seguras. Se exige MFA obligatorio para roles administrativos, se bloquea acceso tras intentos fallidos consecutivos y se registra el evento en logs de auditoría.</td>
   </tr>
   <tr>
     <td>**Medida de la respuesta**</td>
-    <td>Alerta < 2 s, MFA obligatorio, RBAC, log con timestamp/usuario/IP.</td>
+    <td>100% de cuentas administrativas con MFA activo, bloqueo automático tras N intentos fallidos, RBAC, log con timestamp/usuario/IP.</td>
   </tr>
 </table>
+
+
+<table>
+  <tr>
+    <th colspan="2">Escenario S3 - Acceso a recursos sin permiso</th>
+  </tr>
+  <tr>
+    <td>**Fuente**</td>
+    <td>Usuario autenticado con rol insuficiente</td>
+  </tr>
+  <tr>
+    <td>**Estímulo**</td>
+    <td>Intento de acceso a un endpoint administrativo o a información restringida.</td>
+  </tr>
+  <tr>
+    <td>**Artefacto**</td>
+    <td>API Gateway + Middleware de autorización (RBAC) + Servicio backend.</td>
+  </tr>
+  <tr>
+    <td>**Ambiente**</td>
+    <td>Producción en AWS, servicios desplegados en contenedores dentro de VPC privada.</td>
+  </tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td> Se valida el token JWT y se verifica el rol del usuario. Se rechaza la solicitud con código 403 y se registra intento de acceso no autorizado.</td>
+  </tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>100% de endpoints protegidos por control de autorización, ningún acceso sin rol válido es procesado por lógica de negocio y se realizar el debido registro del evento en los logs con el timestamp esperado.</td>
+  </tr>
+</table>
+
+
+<table>
+  <tr>
+    <th colspan="2">Escenario S4 - Intento de Inyección o Ataque Web</th>
+  </tr>
+  <tr>
+    <td>**Fuente**</td>
+    <td>Actor malicioso externo</td>
+  </tr>
+  <tr>
+    <td>**Estímulo**</td>
+    <td>Envio payload malicioso en formularios o endpoints API.</td>
+  </tr>
+  <tr>
+    <td>**Artefacto**</td>
+    <td>AWS WAF + API Gateway + Servicio backend + PostgreSQL RDS.</td>
+  </tr>
+  <tr>
+    <td>**Ambiente**</td>
+    <td>Producción en AWS, aplicación expuesta públicamente a Internet.</td>
+  </tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td>El WAF inspecciona el tráfico y bloquea patrones maliciosos, posteriormene el backend valida y sanitiza entradas. Las consultas a PostgreSQL se ejecutan mediante parámetros y se registra el intento en sistema de monitoreo.
+</td>
+  </tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>Protección contra OWASP Top 10. 0 ejecución de consultas dinámicas sin parametrización. Registro de intento de ataque en logs de seguridad.</td>
+  </tr>
+</table>
+
+<br>
+
+<h2> *ASRs - Seguridad*</h2>
+
+<h3>*ASR-SEC-01 – Protección de Datos de Pago*</h3>
+
+*Escenario asociado*: S1 – Protección de Datos de Pago
+
+_*ASR*_: Cuando un usuario ingrese información de tarjeta para realizar un pago, dado que el sistema opera en producción sobre AWS con PostgreSQL RDS y está expuesto a Internet, quiero que la arquitectura proteja los datos sensibles de pago mediante cifrado en tránsito y tokenización, para que no se almacene ni exponga información financiera crítica, esto debe suceder garantizando TLS 1.2 o superior en todas las comunicaciones, prohibiendo el almacenamiento de PAN en la base de datos y cumpliendo PCI-DSS 3.2.1.
+
+<h3>*ASR-SEC-02 – Autenticación Robusta con MFA*</h3>
+
+*Escenario asociado*: S2 – Acceso Administrativo No Autorizado
+
+_*ASR*_: Cuando se intente acceder a funcionalidades administrativas del sistema, dado que el sistema está desplegado en AWS y expuesto a autenticación pública, quiero que la arquitectura implemente autenticación robusta con MFA obligatorio para roles privilegiados, para que se reduzca el riesgo de compromiso de cuentas críticas, esto debe suceder bloqueando accesos tras intentos fallidos configurables y registrando todos los eventos en un sistema de auditoría centralizado.
+
+
+<h3>*ASR-SEC-03 – Autorización Basada en Roles*</h3>
+
+*Escenario asociado*: S3 – Acceso a Recursos sin Permiso
+
+_*ASR*_: Cuando un usuario autenticado intente acceder a un recurso o endpoint del sistema, dado que existen diferentes roles con distintos niveles de privilegio, quiero que la arquitectura valide los permisos antes de ejecutar la lógica de negocio, para que se garantice el principio de mínimo privilegio, esto debe suceder rechazando accesos no autorizados con código 403 y registrando el evento en el sistema de auditoría.
+
+
+<h3>*ASR-SEC-04 – Protección contra Ataques Web*</h3>
+
+*Escenario asociado*: S4 – Intento de Inyección o Ataque Web
+
+_*ASR*_: Cuando el sistema reciba solicitudes provenientes de Internet con posibles payloads maliciosos, dado que la aplicación está expuesta públicamente en AWS, quiero que la arquitectura incorpore mecanismos de validación de entrada y protección perimetral, para que se mitiguen vulnerabilidades del OWASP Top 10, esto debe suceder mediante reglas activas en el WAF, validación de entradas en backend y uso exclusivo de consultas parametrizadas hacia PostgreSQL.
