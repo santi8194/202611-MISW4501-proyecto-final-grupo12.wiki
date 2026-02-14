@@ -8,6 +8,15 @@ El experimento tiene como propósito evaluar si la arquitectura propuesta para e
 
 ``El tiempo de respuesta de las búsquedas debe ser ≤ 800 ms en el percentil 95 (p95) bajo carga concurrente moderada.``
 
+La evaluación analizará el impacto de decisiones arquitectónicas propias de microservicios como:
+
+* Despliegue independiente del servicio Search.
+* Separación de responsabilidades (CQRS).
+* Uso de un índice especializado para lectura.
+* Replicación horizontal del microservicio.
+* Particionamiento del índice por región.
+* Balanceo de carga entre instancias.
+
 ##  1.2 Resultados esperados
 ##  1.3 Recursos requeridos
 ##  1.4 Elementos de arquitectura involucrados
