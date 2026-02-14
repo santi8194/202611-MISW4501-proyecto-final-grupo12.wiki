@@ -76,7 +76,7 @@
   </tr>
   <tr>
     <td>**Artefacto**</td>
-    <td>API Gateway + Middleware de autorización (RBAC) + Servicio backend.</td>
+    <td>WAF -> API Gateway -> Chain of Responsibility de middleware (JWT Validation → RBAC/Policy Check → Audit Logging) → Servicio backend</td>
   </tr>
   <tr>
     <td>**Ambiente**</td>
@@ -84,7 +84,7 @@
   </tr>
   <tr>
     <td>**Respuesta**</td>
-    <td> Se valida el token JWT y se verifica el rol del usuario. Se rechaza la solicitud con código 403 y se registra intento de acceso no autorizado.</td>
+    <td> Se valida el token JWT y se evalúa el rol del usuario. Se rechaza la solicitud con código 403 y se registra intento de acceso no autorizado.</td>
   </tr>
   <tr>
     <td>**Medida de la respuesta**</td>
@@ -107,7 +107,7 @@
   </tr>
   <tr>
     <td>**Artefacto**</td>
-    <td>AWS WAF + API Gateway + Servicio backend + PostgreSQL RDS.</td>
+    <td>WAF -> API Gateway -> Chain of Responsibility de middleware (JWT Validation → RBAC/Policy Check → Audit Logging) -> Capa de persistencia con queries parametrizadas (PostgreSQL RDS).</td>
   </tr>
   <tr>
     <td>**Ambiente**</td>
@@ -115,7 +115,7 @@
   </tr>
   <tr>
     <td>**Respuesta**</td>
-    <td>El WAF inspecciona el tráfico y bloquea patrones maliciosos, posteriormene el backend valida y sanitiza entradas. Las consultas a PostgreSQL se ejecutan mediante parámetros y se registra el intento en sistema de monitoreo.
+    <td>El WAF inspecciona el tráfico y bloquea patrones maliciosos, posteriormente, si el payload pasa el perímetro, el backend valida y sanitiza entradas. Las consultas a PostgreSQL se ejecutan mediante parámetros y se registra el intento en sistema de monitoreo.
 </td>
   </tr>
   <tr>
