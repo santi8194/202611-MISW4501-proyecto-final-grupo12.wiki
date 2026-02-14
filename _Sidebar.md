@@ -42,7 +42,7 @@
   * [Diseño](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Dise%C3%B1o-Detallado-%E2%80%90-Seguridad)
 
 #### Diseño Experimentos de Arquitectura
-  * Diseño Experimento : HU-Web-01 Buscar hospedaje por ciudad, fechas y capacidad
+  * [Diseño Experimento : HU-Web-01 Buscar hospedaje por ciudad, fechas y capacidad](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Dise%C3%B1o-Experimento). 
 
 #### Estrategia de pruebas semana 4
 * [Estrategia de pruebas](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Estrategia-de-pruebas-semana-4)
