@@ -31,7 +31,7 @@
 
 ### Semana 4
 #### Diseño Arquitectura
-* [Modelo de Dominio]()
+* [Modelo de Datos]()
 * [Modelo de Componentes](https://app.diagrams.net/#G19OpPb8h2Dn6BESm3f6r1kALnF0ZUehbz#%7B%22pageId%22%3A%22o6d0pi9eaQy48D4OlWQQ%22%7D)
 * [Modelo de Despliegue]()
 
