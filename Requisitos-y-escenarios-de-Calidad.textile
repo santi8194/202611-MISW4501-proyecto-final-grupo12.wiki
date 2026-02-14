@@ -56,7 +56,7 @@
   </tr>
   <tr>
     <td>**Artefacto**</td>
-    <td>Load Balancer + Search Service + SearchDB (Indice)</td>
+    <td> Search Service + SearchDB (Indice)</td>
   </tr>
   <tr>
     <td>**Ambiente**</td>
