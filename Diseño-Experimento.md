@@ -11,17 +11,17 @@
 ## 2.1 Punto de sensibilidad
 ## 2.2 Historia de arquitectura asociada
 
-[ ### * HU-Web-01 – Buscar hospedaje por ciudad, fechas y capacidad
-Como Viajero quiero buscar hospedajes por ciudad, fechas y capacidad teniendo en cuenta la disponibilidad existente durante el periodo seleccionado para ver solo opciones adecuadas
+### * HU-Web-01 – Buscar hospedaje por ciudad, fechas y capacidad
+_Como Viajero quiero buscar hospedajes por ciudad, fechas y capacidad teniendo en cuenta la disponibilidad existente durante el periodo seleccionado para ver solo opciones adecuadas_
 
 ### * HU-Movil-01 – Búsqueda de hospedaje
-Como viajero quiero poder ingresar mi ciudad de destino, capacidad y las fechas exactas de mi viaje para ver únicamente las propiedades que están disponibles en ese periodo específico, destino y capacidad.
+_Como viajero quiero poder ingresar mi ciudad de destino, capacidad y las fechas exactas de mi viaje para ver únicamente las propiedades que están disponibles en ese periodo específico, destino y capacidad._
 
 ### * HU-Web-02 – Ver detalle de propiedad
-Como Viajero quiero ver el detalle de una propiedad con una lista de imágenes, descripción, amenidades específicas (piscina, wifi, desayuno incluido)  y reseñas para decidir si la reservo.
+_Como Viajero quiero ver el detalle de una propiedad con una lista de imágenes, descripción, amenidades específicas (piscina, wifi, desayuno incluido)  y reseñas para decidir si la reservo._
 
 ### * HU-Web-03 – Seleccionar oferta
-Como Viajero quiero seleccionar una oferta de hospedaje desde el listado o el detalle de una propiedad para indicar mi intención de reservar una opción específica y continuar con el proceso de compra evitando que otros usuarios puedan tomar la oferta mientras la confirmo ]
+_Como Viajero quiero seleccionar una oferta de hospedaje desde el listado o el detalle de una propiedad para indicar mi intención de reservar una opción específica y continuar con el proceso de compra evitando que otros usuarios puedan tomar la oferta mientras la confirmo_ 
 
 ## 2.3 Nivel de incertidumbre
 
