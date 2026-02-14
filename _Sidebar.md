@@ -31,8 +31,8 @@
 
 ### Semana 4
 #### Diseño Detallado - ASR - Rendimiento
-  * [Explicación](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Dise%C3%B1o-Detallado-%E2%80%90-Rendimiento)
-  * [Diseño](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Dise%C3%B1o-Detallado-%E2%80%90-Rendimiento)
+  * [Explicación]()
+  * [Diseño](https://drive.google.com/file/d/1DipUJDxUW-aFOIB_gVmglSrke8QcgJG9/view?usp=sharing)
 #### Diseño Detallado - ASR - Seguridad
   * [Diseño](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Dise%C3%B1o-Detallado-%E2%80%90-Seguridad)
 #### Estrategia de pruebas semana 4
