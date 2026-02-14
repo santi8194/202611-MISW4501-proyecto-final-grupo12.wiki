@@ -12,7 +12,8 @@
 ## 2.2 Historia de arquitectura asociada
 
 ### * HU-Web-01 – Buscar hospedaje por ciudad, fechas y capacidad
-Como usuario viajero, quiero buscar hospedaje ingresando ciudad, fechas y número de huéspedes, para encontrar opciones disponibles acordes a mis necesidades.
+
+Como Viajero quiero buscar hospedajes por ciudad, fechas y capacidad teniendo en cuenta la disponibilidad existente durante el periodo seleccionado para ver solo opciones adecuadas
 
 ## 2.3 Nivel de incertidumbre
 
