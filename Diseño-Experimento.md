@@ -3,6 +3,11 @@
 _Validación del ASR de Desempeño del componente SearchQuery en una Arquitectura de Microservicios mediante CQRS, particionamiento por región y escalabilidad horizontal en TravelHub_
 
 ##  1.1 Propósito del experimento
+
+El experimento tiene como propósito evaluar si la arquitectura propuesta para el componente de búsqueda de hospedaje, implementada dentro de una Arquitectura de Microservicios, permite cumplir el siguiente ASR de desempeño:
+
+``El tiempo de respuesta de las búsquedas debe ser ≤ 800 ms en el percentil 95 (p95) bajo carga concurrente moderada.``
+
 ##  1.2 Resultados esperados
 ##  1.3 Recursos requeridos
 ##  1.4 Elementos de arquitectura involucrados
