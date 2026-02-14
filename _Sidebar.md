@@ -30,6 +30,11 @@
 * [Definición de frameworks y ambientes](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Definici%C3%B3n-de-frameworks-y-ambientes)
 
 ### Semana 4
+#### Diseño Arquitectura
+* [Modelo de Dominio]()
+* [Modelo de Componentes](https://app.diagrams.net/#G19OpPb8h2Dn6BESm3f6r1kALnF0ZUehbz#%7B%22pageId%22%3A%22o6d0pi9eaQy48D4OlWQQ%22%7D)
+* [Modelo de Despliegue]()
+
 #### Diseño Detallado - ASR - Rendimiento
   * [Explicación](https://drive.google.com/file/d/1PNbA1cAS3bdk3oTcCJvEogcSNAJHiyc6/view?usp=sharing)
   * [Diseño](https://drive.google.com/file/d/1DipUJDxUW-aFOIB_gVmglSrke8QcgJG9/view?usp=sharing)
