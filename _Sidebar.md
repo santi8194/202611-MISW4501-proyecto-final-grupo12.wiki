@@ -40,5 +40,9 @@
   * [Diseño](https://drive.google.com/file/d/1DipUJDxUW-aFOIB_gVmglSrke8QcgJG9/view?usp=sharing)
 #### Diseño Detallado - ASR - Seguridad
   * [Diseño](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Dise%C3%B1o-Detallado-%E2%80%90-Seguridad)
+
+#### Diseño Experimentos de Arquitectura
+  * Diseño Experimento : HU-Web-01 Buscar hospedaje por ciudad, fechas y capacidad
+
 #### Estrategia de pruebas semana 4
 * [Estrategia de pruebas](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Estrategia-de-pruebas-semana-4)
