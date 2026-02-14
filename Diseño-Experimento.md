@@ -10,6 +10,10 @@
 
 ## 2.1 Punto de sensibilidad
 ## 2.2 Historia de arquitectura asociada
+
+### * HU-Web-01 – Buscar hospedaje por ciudad, fechas y capacidad
+Como usuario viajero, quiero buscar hospedaje ingresando ciudad, fechas y número de huéspedes, para encontrar opciones disponibles acordes a mis necesidades.
+
 ## 2.3 Nivel de incertidumbre
 
 # 3. Estilos de Arquitectura asociados al experimento
