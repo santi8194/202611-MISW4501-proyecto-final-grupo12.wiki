@@ -1,4 +1,4 @@
-### Semana 1
+````### Semana 1
 * [Acta de Constitución del Proyecto](https://drive.google.com/file/d/18wTnAP0xDIkaxPNghwLR1hSCX5-xJVvK/view?usp=drive_link)
 * [Backlog](https://202611-misw4501-proyecto-final-grupo12.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?epics=visible)
 
@@ -30,7 +30,7 @@
 * [Definición de frameworks y ambientes](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Definici%C3%B3n-de-frameworks-y-ambientes)
 
 ### Semana 4
-Diseño Detallado - ASR - Rendimiento
+#### Diseño Detallado - ASR - Rendimiento
 * [Explicación](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Dise%C3%B1o-Detallado-%E2%80%90-Seguridad)
 * [Diseño](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Dise%C3%B1o-Detallado-%E2%80%90-Seguridad)
 
