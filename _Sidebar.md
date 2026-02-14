@@ -30,5 +30,10 @@
 * [Definición de frameworks y ambientes](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Definici%C3%B3n-de-frameworks-y-ambientes)
 
 ### Semana 4
-* [Diseño detallado - Seguridad](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Dise%C3%B1o-Detallado-%E2%80%90-Seguridad)
+Diseño Detallado - ASR - Rendimiento
+* [Explicación](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Dise%C3%B1o-Detallado-%E2%80%90-Seguridad)
+* [Diseño](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Dise%C3%B1o-Detallado-%E2%80%90-Seguridad)
+Diseño Detallado - ASR - Seguridad
+* [Diseño](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Dise%C3%B1o-Detallado-%E2%80%90-Seguridad)
+
 * [Estrategia de pruebas semana 4](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Estrategia-de-pruebas-semana-4)
