@@ -15,3 +15,11 @@
 # Estilos de Arquitectura asociados al experimento
 
 # Tácticas de Arquitectura asociadas al experimento
+
+# Listado de componentes (Microservicios) involucrados en el experimento
+
+# Listado de conectores involucrados en el experimento
+
+# Tecnología asociada con el experimento (Desarrollo, infraestructura, almacenamiento)
+
+# Distribución de actividades por integrante
