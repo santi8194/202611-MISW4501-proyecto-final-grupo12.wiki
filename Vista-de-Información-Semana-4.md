@@ -1,5 +1,15 @@
 
+<img alt="image" src="https://github.com/user-attachments/assets/d4a92034-9945-4434-bc6a-440750f3e7bb" />
+<img alt="VistaInformaciónFinal" src="https://github.com/user-attachments/assets/28747aa4-779a-44fa-bdf5-62f22c3f77aa" />
+
+
+
+
+
 Esta vista describe la estructura de los datos, las fronteras de consistencia (**Agregados**) y la lógica de negocio necesaria para cumplir con los **Atributos de Calidad (ASR)**, especialmente la búsqueda de disponibilidad en **< 800ms** e integración técnica con **1,200 hoteles**.
+
+
+
 
 ---
 
