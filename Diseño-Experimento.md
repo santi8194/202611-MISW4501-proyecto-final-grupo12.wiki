@@ -137,7 +137,7 @@ Incremento de recursos (Escalado vertical):  Aumento de CPU y memoria del nodo q
 | **David Alejandro Ruiz Villota** | Configuración y optimización de SearchDB (índices avanzados ). Ajustes de consultas para mejorar desempeño. | 7 horas |
 | **Mariana Díaz** | Configuración de infraestructura (Docker) y configuración de Nginx como balanceador de carga. | 6 horas |
 | **Steven Hernandez Rios** | Diseño e implementación de escenarios de prueba en Apache JMeter, configuración de usuarios concurrentes, medición de p95 y generación de reportes. | 5 horas |
-| **Orlando Giovanny Solarte Delgado** | Recolección y análisis de métricas, comparación entre escenarios (baseline vs replicación), documentación de resultados y conclusiones del experimento. | 5 horas |
+| **Orlando Giovanny Solarte Delgado** | Recolección y análisis de métricas, comparación entre escenarios, documentación de resultados y conclusiones del experimento. | 5 horas |
 
 
 
