@@ -34,7 +34,7 @@
 #### Diseño Arquitectura
 * [Vista de Información - Modelo de Datos](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Vista-de-Informaci%C3%B3n-Semana-4)
 * [Vista funcional - Modelo de Componentes](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Vista-funcional-‐-Modelo-de-componentes)
-* [Modelo de Despliegue](despliegue-semana-4)
+* [Modelo de Despliegue](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-Despliegue-Semana-4)
 
 #### Diseño Detallado - ASR - Rendimiento
   * [Explicación](https://drive.google.com/file/d/1PNbA1cAS3bdk3oTcCJvEogcSNAJHiyc6/view?usp=sharing)
