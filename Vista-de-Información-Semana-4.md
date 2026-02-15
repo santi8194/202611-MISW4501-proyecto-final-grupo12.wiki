@@ -1,17 +1,88 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><p>Claro ✅ Aquí tienes el documento convertido completamente a <strong>Markdown</strong>, listo para pegar en la Wiki.</p><blockquote><p>Documento original:</p></blockquote><hr><h1>🏛️ Vista de Información: Arquitectura de TravelHub</h1><p>Esta vista describe la estructura de los datos, las fronteras de consistencia (<strong>Agregados</strong>) y la lógica de negocio necesaria para cumplir con los <strong>Atributos de Calidad (ASR)</strong>, especialmente:</p><ul><li><p>Búsqueda de disponibilidad en <strong>&lt; 800ms</strong></p></li><li><p>Sincronización con sistemas externos en <strong>&lt;&lt; 2 minutos</strong></p></li></ul><hr><h2>1️⃣ Decisiones de Diseño (DDD)</h2><p>Para garantizar la <strong>escalabilidad</strong> y la <strong>modificabilidad</strong>, hemos aplicado los siguientes principios:</p><h3>🔹 Encapsulamiento en Agregados</h3><p>Cada raíz de agregado garantiza la integridad de sus entidades internas.</p><h3>🔹 Separación de Ciclos de Vida</h3><p>El catálogo de hospedaje (estático) está desacoplado de:</p><ul><li><p>La oferta comercial (volátil)</p></li><li><p>La reserva (transaccional)</p></li></ul><h3>🔹 Modelo de Lectura (CQRS)</h3><p>Se define un índice de búsqueda desnormalizado (<code inline="">Search_Index</code>) para optimizar el rendimiento de las consultas pesadas.</p><hr><h2>2️⃣ Catálogo de Agregados y Entidades</h2>
-Agregado | Raíz (Aggregate Root) | Propósito Principal
--- | -- | --
-Socio | Partner | Gestión legal de proveedores e integración técnica (PMS).
-Hospedaje | Propiedad | Información física, multimedia y ubicación geográfica.
-Oferta | Oferta_SKU | Definición comercial de habitaciones, tarifas e inventario diario.
-Reserva | Reserva | Gestión del contrato, estados de pago, reembolsos y bloqueos temporales.
-Reputación | Reseña | Gestión de feedback verificado post-estadía.
-Notificación | Notificacion | Trazabilidad de comunicaciones y vouchers enviados al usuario.
-Soporte | Usuario, Auditoría | Identidad, perfiles de acceso y trazabilidad técnica (PCI-DSS).
 
-<hr><h2>3️⃣ Lógica de Negocio Crítica</h2><h3>📦 Gestión de Disponibilidad</h3><p>La disponibilidad <strong>no es un valor estático</strong>, sino una proyección temporal calculada para cada fecha del calendario.</p><h3>📐 Fórmula de Capacidad Real</h3><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>C</mi><mi>a</mi><mi>p</mi><mi>a</mi><mi>c</mi><mi>i</mi><mi>d</mi><mi>a</mi><msub><mi>d</mi><mrow><mi>R</mi><mi>e</mi><mi>a</mi><mi>l</mi></mrow></msub><mo>=</mo><mi>C</mi><mi>a</mi><mi>p</mi><mi>a</mi><mi>c</mi><mi>i</mi><mi>d</mi><mi>a</mi><msub><mi>d</mi><mrow><mi>T</mi><mi>o</mi><mi>t</mi><mi>a</mi><mi>l</mi></mrow></msub><mo>−</mo><mo stretchy="false">(</mo><mi>R</mi><mi>e</mi><mi>s</mi><mi>e</mi><mi>r</mi><mi>v</mi><mi>a</mi><msub><mi>s</mi><mrow><mi>C</mi><mi>o</mi><mi>n</mi><mi>f</mi><mi>i</mi><mi>r</mi><mi>m</mi><mi>a</mi><mi>d</mi><mi>a</mi><mi>s</mi></mrow></msub><mo>+</mo><mi>H</mi><mi>o</mi><mi>l</mi><mi>d</mi><msub><mi>s</mi><mrow><mi>A</mi><mi>c</mi><mi>t</mi><mi>i</mi><mi>v</mi><mi>o</mi><mi>s</mi></mrow></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">Capacidad_{Real} = Capacidad_{Total} - (Reservas_{Confirmadas} + Holds_{Activos})</annotation></semantics></math></span><h3>🔐 Nota sobre el "Hold"</h3><p>Para evitar el <em>overbooking</em> durante el proceso de pago:</p><ul><li><p>Se utiliza un <strong>bloqueo temporal (15 min)</strong></p></li><li><p>El sistema reserva el cupo antes de confirmar la transacción financiera</p></li></ul><hr><h2>4️⃣ Modelo de Proyección para Búsqueda (SearchDB)</h2><p>Para alcanzar el <strong>ASR de rendimiento</strong>, el sistema proyecta datos desde el modelo de escritura (transaccional) hacia un índice plano en la base de datos de búsqueda.</p><h3>📌 Atributos Desnormalizados</h3><ul><li><p>Nombre del hotel</p></li><li><p>Estrellas</p></li><li><p>Ciudad</p></li><li><p>Coordenadas</p></li></ul><h3>📌 Datos Dinámicos</h3><ul><li><p>Precio mínimo por SKU</p></li><li><p>Promedio de calificaciones (Reputación)</p></li><li><p>Mapa de fechas disponibles</p></li></ul><hr><h2>5️⃣ Matriz de Cardinalidades</h2><ul><li><p><strong>Partner (1) : Propiedad (N)</strong><br>Un socio puede administrar múltiples hoteles.</p></li><li><p><strong>Propiedad (1) : Oferta_SKU (N)</strong><br>Un hotel define diversos productos y tarifas.</p></li><li><p><strong>Oferta_SKU (1) : Inventario (N)</strong><br>Una oferta posee un calendario de cupos por fecha.</p></li><li><p><strong>Reserva (1) : Pago (N)</strong><br>Soporte para múltiples intentos de pago o pagos parciales.</p></li><li><p><strong>Reserva (1) : Reseña (1)</strong><br>Solo se permite una calificación por estadía verificada.</p></li></ul><hr><h2>6️⃣ Consideraciones de Implementación</h2><h3>⚖️ Consistencia</h3><ul><li><p>Consistencia fuerte dentro de los agregados</p></li><li><p>Consistencia eventual para:</p><ul><li><p>Proyecciones de búsqueda</p></li><li><p>Auditoría</p></li></ul></li></ul><h3>🔐 Seguridad</h3><p>Los datos sensibles de pago residen exclusivamente en el microservicio de pagos, cumpliendo con <strong>PCI-DSS</strong>.</p><hr><h1>📖 Glosario de Términos Técnicos y de Negocio</h1><p>Para asegurar una comunicación fluida entre los integrantes del equipo (comercial, desarrollo y arquitectura), se definen los siguientes conceptos fundamentales del dominio de TravelHub.</p><hr><h2>🏨 Conceptos de Dominio (Hospedaje y Ventas)</h2><h3>🔹 SKU (Stock Keeping Unit)</h3><p>Unidad vendible mínima.</p><p>En nuestro contexto:</p><pre><code>Propiedad + Tipo de Habitación + Tarifa
-</code></pre><p>Ejemplo:</p><blockquote><p>Habitación Doble en Hotel X con Tarifa No Reembolsable.</p></blockquote><hr><h3>🔹 Hold (Bloqueo Temporal)</h3><p>Estado transitorio de una unidad de inventario.</p><ul><li><p>Se activa cuando un usuario inicia el pago.</p></li><li><p>Reserva el cupo por <strong>15 minutos</strong>.</p></li><li><p>Evita compras simultáneas.</p></li></ul><hr><h3>🔹 Capacidad Real</h3><p>Cantidad de unidades disponibles para la venta en una fecha específica.</p><p>Se calcula restando:</p><ul><li><p>Reservas confirmadas</p></li><li><p>Holds activos</p></li><li><p>De la capacidad total</p></li></ul><hr><h3>🔹 Voucher</h3><p>Documento digital generado tras una reserva exitosa.</p><p>Funciona como contrato de servicio entre el viajero y el hotel.</p><hr><h2>🧠 Conceptos de Arquitectura (DDD y Patrones)</h2><h3>🔹 Agregado (Aggregate)</h3><p>Patrón de diseño de dominio que agrupa entidades y objetos de valor que deben tratarse como una unidad lógica de consistencia.</p><hr><h3>🔹 Raíz de Agregado (Aggregate Root)</h3><p>Entidad principal dentro de un agregado.</p><p>Es el único punto de entrada para realizar cambios en los objetos internos.</p><p>Ejemplo:</p><blockquote><p><code inline="">Reserva</code> controla sus <code inline="">Pagos</code> y <code inline="">Reembolsos</code>.</p></blockquote><hr><h3>🔹 VO (Value Object)</h3><p>Objeto sin identidad propia.</p><ul><li><p>Se define únicamente por sus atributos.</p></li><li><p>Es inmutable.</p></li></ul><p>Ejemplos:</p><ul><li><p>Ubicación</p></li><li><p>Precio</p></li></ul><hr><h3>🔹 CQRS (Command Query Responsibility Segregation)</h3><p>Patrón arquitectónico que separa:</p><ul><li><p><strong>Comandos (escritura)</strong></p></li><li><p><strong>Consultas (lectura)</strong></p></li></ul><p>Permite que la <code inline="">SearchDB</code> sea extremadamente rápida sin afectar la base de datos transaccional.</p><hr><h2>🔗 Conceptos de Integración y Seguridad</h2><h3>🔹 PMS (Property Management System)</h3><p>Software externo utilizado por hoteles para gestionar operaciones diarias.</p><p>TravelHub se integra con estos sistemas para sincronizar:</p><ul><li><p>Precios</p></li><li><p>Disponibilidad</p></li></ul><hr><h3>🔹 ASR (Architectural Significance Requirement)</h3><p>Requerimientos no funcionales de alta prioridad que guían las decisiones de arquitectura.</p><p>Ejemplo:</p><blockquote><p>Tiempo de respuesta en búsqueda &lt; 800ms.</p></blockquote><hr><h3>🔹 PCI-DSS (Payment Card Industry Data Security Standard)</h3><p>Estándar internacional de seguridad para manejo de información sensible de tarjetas de crédito.</p><p>Previene fraudes y regula el almacenamiento y transmisión de datos financieros.</p><hr><p>Si quieres, también puedo prepararte una versión con:</p><ul><li><p>📌 Anclas internas para navegación en Wiki</p></li><li><p>📌 Numeración automática compatible con GitHub</p></li><li><p>📌 Versión más ejecutiva (para visión de arquitectura)</p></li><li><p>📌 Versión más técnica (para documentación de diseño)</p></li></ul></body></html><!--EndFragment-->
-</body>
-</html>
+Esta vista describe la estructura de los datos, las fronteras de consistencia (**Agregados**) y la lógica de negocio necesaria para cumplir con los **Atributos de Calidad (ASR)**, especialmente la búsqueda de disponibilidad en **< 800ms** e integración técnica con **1,200 hoteles**.
+
+---
+
+## 1. Decisiones de Diseño (DDD)
+
+Para garantizar la escalabilidad y la modificabilidad, hemos aplicado los siguientes principios de **Domain-Driven Design**:
+
+* **Encapsulamiento en Agregados:** Cada raíz de agregado garantiza la integridad de sus entidades internas.
+* **Separación de Ciclos de Vida:** El catálogo de hospedaje (estático) está desacoplado de la oferta comercial (volátil) y de la reserva (transaccional).
+* **Modelo de Lectura (CQRS):** Se define un índice de búsqueda desnormalizado (`Search_Index`) para optimizar el rendimiento de las consultas pesadas.
+
+---
+
+## 2. Catálogo de Agregados y Entidades
+
+| Agregado | Raíz (Aggregate Root) | Propósito Principal |
+| :--- | :--- | :--- |
+| **Socio** | Partner | Gestión legal de proveedores e integración técnica (PMS). |
+| **Hospedaje** | Propiedad | Información física, multimedia y ubicación geográfica. |
+| **Oferta** | Oferta_SKU | Definición comercial de habitaciones, tarifas e inventario diario. |
+| **Reserva** | Reserva | Gestión del contrato, estados de pago y bloqueos temporales. |
+| **Reputación** | Reseña | Gestión de feedback verificado post-estadía. |
+| **Notificación** | Notificacion | Trazabilidad de comunicaciones y vouchers enviados. |
+| **Soporte** | Usuario, Auditoría | Identidad, perfiles de acceso y trazabilidad (PCI-DSS). |
+
+---
+
+## 3. Lógica de Negocio Crítica
+
+### Gestión de Disponibilidad
+
+La disponibilidad no es un valor estático, sino una proyección temporal calculada para cada fecha del calendario. La **Capacidad Real** se rige por la siguiente fórmula:
+
+> **El Concepto de "Hold":** Para evitar el *overbooking* durante el proceso de pago, se utiliza un bloqueo temporal (15 min) que reserva el cupo antes de confirmar la transacción financiera. Si el pago falla o expira, el sistema libera automáticamente esta capacidad.
+
+---
+
+## 4. Modelo de Proyección para Búsqueda (SearchDB)
+
+Para alcanzar el ASR de rendimiento, el sistema proyecta datos desde el modelo de escritura (transaccional) hacia un índice plano en la base de datos de búsqueda:
+
+* **Atributos Desnormalizados:** Nombre del hotel, estrellas, ciudad, coordenadas.
+* **Datos Dinámicos:** Precio mínimo por SKU, promedio de calificaciones (Reputación) y mapa de fechas disponibles.
+
+---
+
+## 5. Matriz de Cardinalidades
+
+* **Partner (1) : Propiedad (N):** Un socio puede administrar múltiples hoteles.
+* **Propiedad (1) : Oferta_SKU (N):** Un hotel define diversos productos y tarifas.
+* **Oferta_SKU (1) : Inventario (N):** Una oferta posee un calendario de cupos por fecha.
+* **Reserva (1) : Pago (N):** Soporte para múltiples intentos de pago o pagos parciales.
+* **Reserva (1) : Notificacion (N):** Una reserva dispara múltiples alertas.
+* **Reserva (1) : Reseña (0..1):** Solo se permite una calificación por estadía verificada.
+
+---
+
+## 6. Consideraciones de Implementación
+
+* **Consistencia:** El sistema utiliza consistencia **fuerte** dentro de los agregados y consistencia **eventual** para las proyecciones de búsqueda y auditoría.
+* **Seguridad:** Los datos sensibles de pago residen exclusivamente en el microservicio de pagos, cumpliendo con **PCI-DSS**.
+
+---
+
+## 📖 Glosario de Términos
+
+### Conceptos de Dominio
+
+* **SKU (Stock Keeping Unit):** Unidad vendible mínima (Propiedad + Habitación + Tarifa).
+* **Hold (Bloqueo Temporal):** Reserva de cupo provisional mientras se procesa el pago.
+* **Capacidad Real:** Cantidad de unidades disponibles tras restar reservas y bloqueos activos.
+* **Voucher:** Comprobante digital de reserva exitosa.
+
+### Conceptos de Arquitectura
+
+* **Agregado (Aggregate):** Conjunto de objetos de dominio que se tratan como una unidad.
+* **Aggregate Root:** Entidad principal que actúa como puerta de entrada al agregado.
+* **VO (Value Object):** Objeto definido por sus atributos, sin identidad propia (ej. Moneda).
+* **CQRS:** Segregación de operaciones de lectura y escritura para maximizar el desempeño.
+
+### Integración
+
+* **PMS (Property Management System):** Software del hotel con el que TravelHub sincroniza inventario.
+* **ASR:** Atributos de calidad que guían las decisiones arquitectónicas.
+
+
