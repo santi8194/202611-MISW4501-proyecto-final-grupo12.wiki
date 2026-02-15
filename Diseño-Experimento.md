@@ -31,7 +31,7 @@ La evaluación analizará el impacto de decisiones arquitectónicas propias de m
 2. 1 a 3 instancias del microservicio SearchQuery.
 3. Motor de base de datos con índice previamente construido.
 4. Balanceador de carga (Nginx).
-5. Herramienta de generación de carga (k6).
+5. Herramienta de generación de carga (JMeter).
 6. Herramienta de monitoreo (Prometheus / OpenTelemetry).
 7. Infraestructura Linux para ejecución de pruebas.
 
@@ -39,7 +39,7 @@ La evaluación analizará el impacto de decisiones arquitectónicas propias de m
 
 La arquitectura experimental está basada en Microservicios independientes, donde cada servicio tiene responsabilidad específica:
 
-* Generador de carga (k6).
+* Generador de carga (JMeter).
 + Balanceador de carga (Nginx).
 * Microservicio SearchQuery (lado lectura).
 * SearchDB (Base de datos índice particionada).
@@ -100,7 +100,7 @@ Incremento de recursos (Escalado vertical):  Aumento de CPU y memoria del nodo q
 | **SearchQuery Service** | Microservicio responsable de procesar solicitudes de búsqueda por ciudad, fechas y capacidad. Implementa validación de parámetros, aplicación de filtros y algoritmo de ranking (Strategy). Es el componente crítico del experimento y el principal objeto de medición del ASR de desempeño. | Python (FastAPI) |
 | **SearchDB (Índice de búsqueda)** | Base de datos optimizada exclusivamente para consultas (modelo CQRS – lado lectura). Se encuentra previamente indexada y puede estar particionada por región (Sharding) para mejorar el desempeño bajo carga. | PostgreSQL con índices avanzados o ElasticSearch |
 | **Nginx (Load Balancer)** | Distribuye solicitudes HTTP entre múltiples instancias del microservicio SearchQuery cuando se aplica replicación horizontal. Permite evaluar la escalabilidad del servicio. | Nginx |
-| **k6 (Generador de carga)** | Simula entre 200 y 400 usuarios concurrentes realizando búsquedas. Permite medir tiempo de respuesta, percentil 95, throughput y tasa de errores. | k6 |
+| **JMeter (Generador de carga)** | Simula entre 200 y 400 usuarios concurrentes realizando búsquedas. Permite medir tiempo de respuesta, percentil 95, throughput y tasa de errores. | JMeter|
 
 
 # 6. Listado de conectores involucrados en el experimento
