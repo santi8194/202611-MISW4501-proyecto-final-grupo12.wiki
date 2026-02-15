@@ -1,4 +1,5 @@
 # Requisitos de Calidad
+
 | Atributo | En que situación es importante este atributo de calidad |
 | **Mantenibilidad** | El sistema debe facilitar la evolución y corrección ágil mediante una arquitectura desacoplada, permitiendo **agregar un nuevo proveedor de pago en ≤ 40 horas**, **modificar políticas en ≤ 8 horas** y **nuevos canales (OTA) en ≤ 60 horas**. Debe garantizar estabilidad con **cobertura de pruebas ≥ 80%**, documentación actualizada y **CI/CD** para despliegues sin interrupción. |
 | **Desempeño** | El sistema debe cumplir los tiempos de respuesta objetivo para operaciones críticas de conversión: **búsqueda ≤ 800 ms (p95), detalle de propiedad ≤ 500 ms (p95), consulta de disponibilidad ≤ 200 ms (p99), creación de reserva ≤ 1.5 s (p95), pago ≤ 3 s (p95), histórico de reservas ≤ 1 s (p95)**, manteniendo estabilidad en operación normal y sin degradación severa en picos. |
