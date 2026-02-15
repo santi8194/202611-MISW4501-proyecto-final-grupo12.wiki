@@ -1,5 +1,5 @@
 # Requisitos de Calidad
-| **Atributo** |En que situación es importante este atributo de calidad|
+| Atributo | En que situación es importante este atributo de calidad |
 | **Mantenibilidad** | El sistema debe facilitar la evolución y corrección ágil mediante una arquitectura desacoplada, permitiendo **agregar un nuevo proveedor de pago en ≤ 40 horas**, **modificar políticas en ≤ 8 horas** y **nuevos canales (OTA) en ≤ 60 horas**. Debe garantizar estabilidad con **cobertura de pruebas ≥ 80%**, documentación actualizada y **CI/CD** para despliegues sin interrupción. |
 | **Desempeño** | El sistema debe cumplir los tiempos de respuesta objetivo para operaciones críticas de conversión: **búsqueda ≤ 800 ms (p95), detalle de propiedad ≤ 500 ms (p95), consulta de disponibilidad ≤ 200 ms (p99), creación de reserva ≤ 1.5 s (p95), pago ≤ 3 s (p95), histórico de reservas ≤ 1 s (p95)**, manteniendo estabilidad en operación normal y sin degradación severa en picos. |
 | **Escalabilidad** | El sistema debe escalar horizontalmente para soportar **100 usuarios concurrentes por país** como base y hasta **600 usuarios concurrentes por país en picos estacionales**; además debe pasar de **150 TPM (base) a 800 TPM (pico)** con **autoescalado**, evitando rechazos masivos y sin afectar de forma crítica los SLA de desempeño. |
@@ -12,7 +12,7 @@
 
 ### Escenario D1 – Búsqueda de hospedaje
 
-|**Elemento**|Descripción|
+| Elemento | Descripción |
 | **Fuente** | Usuario final (viajero) |
 | **Estímulo** | Búsqueda de hospedaje ingresando ciudad, fechas y número de huéspedes. |
 | **Artefacto** | Search Service + SearchDB (Índice) |
@@ -22,7 +22,7 @@
 
 ### Escenario D2 – Consulta disponibilidad en tiempo real
 
-|**Elemento**|Descripción|
+| Elemento | Descripción |
 | **Fuente** | Canal web/móvil (usuario) o agencia (partner) |
 | **Estímulo** | Consulta disponibilidad en tiempo real para una propiedad específica antes de reservar. |
 | **Artefacto** |Search Service + SearchDB (Índice) |
@@ -35,7 +35,7 @@
 
 ### Escenario E1 – Pico estacional por país
 
-|**Elemento**|Descripción|
+| Elemento | Descripción |
 | **Fuente** | Usuarios concurrentes |
 | **Estímulo** | Aumento estacional (Semana Santa/Navidad/Vacaciones) hasta 600 usuarios concurrentes por país. |
 | **Artefacto** | Booking Services |
@@ -45,7 +45,7 @@
 
 ### Escenario E2 – Pico de transacciones por minuto
 
-|**Elemento**|Descripción|
+| Elemento | Descripción |
 | **Fuente** | Sistema de reservas |
 | **Estímulo** | Incremento de carga hasta 800 TPM por campañas o promociones. |
 | **Artefacto** | Servicios transaccionales de la plataforma |
@@ -58,7 +58,7 @@
 
 ### Escenario A1 – Caída total de una región
 
-|**Elemento**|Descripción|
+| Elemento | Descripción |
 | **Fuente** | Infraestructura subyacente |
 | **Estímulo** | Falla de un nodo o región de operación. |
 | **Artefacto** | Plataforma de reservas (servicios + datos replicados) |
@@ -68,7 +68,7 @@
 
 ### Escenario A2 – Despliegue sin downtime
 
-|**Elemento**|Descripción|
+| Elemento | Descripción |
 | **Fuente** | Infraestructura subyacente / CI-CD |
 | **Estímulo** | Despliegue de una nueva versión. |
 | **Artefacto** | Pipeline + enrutamiento + servicios desplegados. |
@@ -82,7 +82,7 @@
 
 ### Escenario S1 – Pago seguro y compliant
 
-|**Elemento**|Descripción|
+| Elemento | Descripción |
 | **Fuente** | Usuario final (viajero) |
 | **Estímulo** | Realiza pagos durante un proceso de reserva. |
 | **Artefacto** | Servicio de pagos + integración con proveedor |
@@ -92,7 +92,7 @@
 
 ### Escenario S2 – Acceso administrativo sospechoso
 
-|**Elemento**|Descripción|
+| Elemento | Descripción |
 | **Fuente** | Actor malicioso / atacante externo o credencial comprometida. |
 | **Estímulo** | Intento de login admin desde patrón inusual (ubicación/velocidad sospechosa, fuerza bruta). |
 | **Artefacto** | Servicio de autenticación/autorización + monitoreo + logging/auditoría. |
@@ -106,7 +106,7 @@
 
 ### Escenario M1 – Integración de nuevo proveedor de pagos
 
-|**Elemento**|Descripción|
+| Elemento | Descripción |
 | **Fuente** | Equipo de Negocio / Product Owner |
 | **Estímulo** | Se requiere integrar un nuevo proveedor de pagos local (ej. MercadoPago) para un nuevo país. |
 | **Artefacto** | Servicio de Pagos (Payment Service) + Adaptadores |
@@ -116,7 +116,7 @@
 
 ### Escenario M2 – Extensión de reglas de negocio (Impuestos/Políticas)
 
-|**Elemento**|Descripción|
+| Elemento | Descripción |
 | **Fuente** | Equipo Legal / Financiero |
 | **Estímulo** | Cambio en legislación tributaria o política de cancelación en un país específico. |
 | **Artefacto** | Motor de Reglas / Servicio de Reservas |
