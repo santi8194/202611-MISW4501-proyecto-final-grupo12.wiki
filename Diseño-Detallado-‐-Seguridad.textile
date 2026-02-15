@@ -153,3 +153,8 @@ _*ASR*_: Cuando un usuario autenticado intente acceder a un recurso o endpoint d
 *Escenario asociado*: S4 – Intento de Inyección o Ataque Web
 
 _*ASR*_: Cuando el sistema reciba solicitudes provenientes de Internet con posibles payloads maliciosos, dado que la aplicación está expuesta públicamente en AWS, quiero que la arquitectura incorpore mecanismos de validación de entrada y protección perimetral, para que se mitiguen vulnerabilidades del OWASP Top 10, esto debe suceder mediante reglas activas en el WAF, validación de entradas en backend y uso exclusivo de consultas parametrizadas hacia PostgreSQL.
+
+
+<h2> *Presentación Arquitectura Detallada*</h2>
+
+https://uniandes-my.sharepoint.com/:p:/g/personal/m_diaza2_uniandes_edu_co/IQBxV4WkMZQ2QIeySpgWEoURAQ28DfSDNQXcNcEEII1hizk?e=lQdVBw
