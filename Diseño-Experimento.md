@@ -105,8 +105,6 @@ Incremento de recursos (Escalado vertical):  Aumento de CPU y memoria del nodo q
 
 # 6. Listado de conectores involucrados en el experimento
 
-# 6. Listado de conectores involucrados en el experimento
-
 En el experimento se utilizan conectores propios de una Arquitectura de Microservicios simplificada, enfocada exclusivamente en el modelo de consulta (Query).
 
 | Conector | Componentes que conecta | Comportamiento esperado en el experimento | Tecnología asociada |
