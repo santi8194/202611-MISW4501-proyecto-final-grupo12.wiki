@@ -145,4 +145,4 @@ Incremento de recursos (Escalado vertical):  Aumento de CPU y memoria del nodo q
 
 ## 9. Procedimiento de ejecución del experimento
 
-<img width="4084" height="2172" alt="image" src="https://github.com/user-attachments/assets/feb041eb-b5e8-4bf4-9d23-eb4ba3a72662" />
+<img width="1020" height="521" alt="image" src="https://github.com/user-attachments/assets/cf86ee3b-2bf4-45cb-8760-75b18025c9e8" />
