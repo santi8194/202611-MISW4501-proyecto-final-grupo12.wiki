@@ -94,7 +94,6 @@ Replicación del microservicio Search:  Se despliegan múltiples instancias del 
 Incremento de recursos (Escalado vertical):  Aumento de CPU y memoria del nodo que aloja SearchDB, con el objetivo de Incrementar throughput y reducir saturación.
 
 # 5. Listado de componentes (Microservicios) involucrados en el experimento
-# 5. Listado de componentes (Microservicios) involucrados en el experimento
 
 | Microservicio / Componente | Propósito y comportamiento esperado | Tecnología asociada |
 |----------------------------|------------------------------------|---------------------|
