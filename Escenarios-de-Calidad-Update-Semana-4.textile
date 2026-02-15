@@ -1,14 +1,12 @@
 # Requisitos de Calidad
 
 | Atributo | En que situación es importante este atributo de calidad |
+| :--- | :--- |
 | **Mantenibilidad** | El sistema debe facilitar la evolución y corrección ágil mediante una arquitectura desacoplada, permitiendo **agregar un nuevo proveedor de pago en ≤ 40 horas**, **modificar políticas en ≤ 8 horas** y **nuevos canales (OTA) en ≤ 60 horas**. Debe garantizar estabilidad con **cobertura de pruebas ≥ 80%**, documentación actualizada y **CI/CD** para despliegues sin interrupción. |
 | **Desempeño** | El sistema debe cumplir los tiempos de respuesta objetivo para operaciones críticas de conversión: **búsqueda ≤ 800 ms (p95), detalle de propiedad ≤ 500 ms (p95), consulta de disponibilidad ≤ 200 ms (p99), creación de reserva ≤ 1.5 s (p95), pago ≤ 3 s (p95), histórico de reservas ≤ 1 s (p95)**, manteniendo estabilidad en operación normal y sin degradación severa en picos. |
 | **Escalabilidad** | El sistema debe escalar horizontalmente para soportar **100 usuarios concurrentes por país** como base y hasta **600 usuarios concurrentes por país en picos estacionales**; además debe pasar de **150 TPM (base) a 800 TPM (pico)** con **autoescalado**, evitando rechazos masivos y sin afectar de forma crítica los SLA de desempeño. |
 | **Disponibilidad** | La plataforma debe garantizar **≥ 99.95% de uptime mensual**, con **redundancia geográfica activo-activo en ≥ 2 regiones**, **RTO ≤ 15 min y RPO ≤ 5 min**, además de permitir despliegues sin downtime y monitoreo/health checks frecuentes para detección rápida. |
 | **Seguridad** | La plataforma debe asegurar transacciones y datos sensibles con: **cumplimiento PCI-DSS 3.2.1** (tokenización, sin almacenar tarjeta cruda), **TLS 1.2+ en tránsito**, **AES-256 en reposo**, **MFA obligatorio para admins**, **RBAC**, auditoría completa y detección de anomalías con **alertas < 2s**. |
-
-
----
 
 # Escenarios de Calidad
 
@@ -17,6 +15,7 @@
 ### Escenario D1 – Búsqueda de hospedaje
 
 | Elemento | Descripción |
+| :--- | :--- |
 | **Fuente** | Usuario final (viajero) |
 | **Estímulo** | Búsqueda de hospedaje ingresando ciudad, fechas y número de huéspedes. |
 | **Artefacto** | Search Service + SearchDB (Índice) |
@@ -27,23 +26,23 @@
 ### Escenario D2 – Consulta disponibilidad en tiempo real
 
 | Elemento | Descripción |
+| :--- | :--- |
 | **Fuente** | Canal web/móvil (usuario) o agencia (partner) |
 | **Estímulo** | Consulta disponibilidad en tiempo real para una propiedad específica antes de reservar. |
-| **Artefacto** | Servicio de búsqueda + cache/lecturas optimizadas. |
+| **Artefacto** | Search Service + SearchDB (Índice) |
 | **Ambiente** | Operación normal del sistema |
 | **Respuesta** | El sistema responde a las búsquedas consistentemente. |
 | **Medida de la respuesta** | Tiempo de respuesta **≤ 200 ms (p99)**. |
-
----
 
 ## Escalabilidad
 
 ### Escenario E1 – Pico estacional por país
 
 | Elemento | Descripción |
+| :--- | :--- |
 | **Fuente** | Usuarios concurrentes |
 | **Estímulo** | Aumento estacional (Semana Santa/Navidad/Vacaciones) hasta 600 usuarios concurrentes por país. |
-| **Artefacto** | Plataforma de búsqueda/reservas |
+| **Artefacto** | Booking Services |
 | **Ambiente** | Picos de tráfico |
 | **Respuesta** | El sistema autoescala horizontalmente y mantiene servicio sin rechazos masivos. |
 | **Medida de la respuesta** | Soporta hasta **600 concurrentes por país**, sin degradación crítica del servicio ni rechazos masivos. |
@@ -51,6 +50,7 @@
 ### Escenario E2 – Pico de transacciones por minuto
 
 | Elemento | Descripción |
+| :--- | :--- |
 | **Fuente** | Sistema de reservas |
 | **Estímulo** | Incremento de carga hasta 800 TPM por campañas o promociones. |
 | **Artefacto** | Servicios transaccionales de la plataforma |
@@ -58,13 +58,12 @@
 | **Respuesta** | El sistema mantiene su operación estable escalando componentes según demanda. |
 | **Medida de la respuesta** | Soporte de hasta **800 transacciones por minuto** en pico. |
 
----
-
 ## Disponibilidad
 
 ### Escenario A1 – Caída total de una región
 
 | Elemento | Descripción |
+| :--- | :--- |
 | **Fuente** | Infraestructura subyacente |
 | **Estímulo** | Falla de un nodo o región de operación. |
 | **Artefacto** | Plataforma de reservas (servicios + datos replicados) |
@@ -75,6 +74,7 @@
 ### Escenario A2 – Despliegue sin downtime
 
 | Elemento | Descripción |
+| :--- | :--- |
 | **Fuente** | Infraestructura subyacente / CI-CD |
 | **Estímulo** | Despliegue de una nueva versión. |
 | **Artefacto** | Pipeline + enrutamiento + servicios desplegados. |
@@ -82,13 +82,12 @@
 | **Respuesta** | Despliegue blue-green/canary, validación con tráfico parcial, rollback automático si falla. |
 | **Medida de la respuesta** | **Cero downtime** percibido por usuario; rollback automático ante fallas. |
 
----
-
 ## Seguridad
 
 ### Escenario S1 – Pago seguro y compliant
 
 | Elemento | Descripción |
+| :--- | :--- |
 | **Fuente** | Usuario final (viajero) |
 | **Estímulo** | Realiza pagos durante un proceso de reserva. |
 | **Artefacto** | Servicio de pagos + integración con proveedor |
@@ -99,6 +98,7 @@
 ### Escenario S2 – Acceso administrativo sospechoso
 
 | Elemento | Descripción |
+| :--- | :--- |
 | **Fuente** | Actor malicioso / atacante externo o credencial comprometida. |
 | **Estímulo** | Intento de login admin desde patrón inusual (ubicación/velocidad sospechosa, fuerza bruta). |
 | **Artefacto** | Servicio de autenticación/autorización + monitoreo + logging/auditoría. |
@@ -113,6 +113,7 @@
 ### Escenario M1 – Integración de nuevo proveedor de pagos
 
 | Elemento | Descripción |
+| :--- | :--- |
 | **Fuente** | Equipo de Negocio / Product Owner |
 | **Estímulo** | Se requiere integrar un nuevo proveedor de pagos local (ej. MercadoPago) para un nuevo país. |
 | **Artefacto** | Servicio de Pagos (Payment Service) + Adaptadores |
@@ -123,6 +124,7 @@
 ### Escenario M2 – Extensión de reglas de negocio (Impuestos/Políticas)
 
 | Elemento | Descripción |
+| :--- | :--- |
 | **Fuente** | Equipo Legal / Financiero |
 | **Estímulo** | Cambio en legislación tributaria o política de cancelación en un país específico. |
 | **Artefacto** | Motor de Reglas / Servicio de Reservas |
