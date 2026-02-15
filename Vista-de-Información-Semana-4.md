@@ -1,5 +1,5 @@
 [Link al modelo](https://drive.google.com/file/d/1DfVzH2Yxmhv5yXv_JRNu8G8UKUVNhyxP/view?usp=sharing)
-<img alt="image" src="https://github.com/user-attachments/assets/bc4a69f6-6254-42ab-a832-d33f3dfa030c" />
+<img alt="image" src="https://github.com/user-attachments/assets/a72cda8d-a0f4-4208-9b6d-19ef62ea062c" />
 <img alt="VistaInformaciónFinal" src="https://github.com/user-attachments/assets/28747aa4-779a-44fa-bdf5-62f22c3f77aa" />
 
 
