@@ -142,3 +142,7 @@ Incremento de recursos (Escalado vertical):  Aumento de CPU y memoria del nodo q
 
 
 **Total estimado: 30 horas**
+
+## 9. Procedimiento de ejecución del experimento
+
+<img width="4084" height="2172" alt="image" src="https://github.com/user-attachments/assets/feb041eb-b5e8-4bf4-9d23-eb4ba3a72662" />
