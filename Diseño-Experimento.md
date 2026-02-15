@@ -32,7 +32,7 @@ La evaluación analizará el impacto de decisiones arquitectónicas propias de m
 3. Motor de base de datos con índice previamente construido.
 4. Balanceador de carga (Nginx).
 5. Herramienta de generación de carga (JMeter).
-6. Herramienta de monitoreo (Prometheus / OpenTelemetry).
+6. Herramienta de monitoreo (Prometheus / OpenTelemetry). ??????????
 7. Infraestructura Linux para ejecución de pruebas.
 
 ##  1.4 Elementos de arquitectura involucrados
