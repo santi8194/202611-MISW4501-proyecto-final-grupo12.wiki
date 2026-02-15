@@ -89,6 +89,10 @@ Arquitectura de Microservicios:  El experimento se desarrolla dentro de una Arqu
 
 # 4. Tácticas de Arquitectura asociadas al experimento
 
+Replicación del microservicio Search:  Se despliegan múltiples instancias del microservicio SearchQuery con el objetivo  Distribuir carga y mejorar el tiempo de respuesta bajo concurrencia.
+
+Incremento de recursos (Escalado vertical):  Aumento de CPU y memoria del nodo que aloja SearchDB, con el objetivo de Incrementar throughput y reducir saturación.
+
 # 5. Listado de componentes (Microservicios) involucrados en el experimento
 
 # 6. Listado de conectores involucrados en el experimento
