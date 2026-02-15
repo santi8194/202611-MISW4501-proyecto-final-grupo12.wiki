@@ -95,6 +95,46 @@ Incremento de recursos (Escalado vertical):  Aumento de CPU y memoria del nodo q
 
 # 5. Listado de componentes (Microservicios) involucrados en el experimento
 
+  ------------------------------------------------------------------------
+  Microservicio /         Propósito y comportamiento     Tecnología
+  Componente              esperado                       asociada
+  ----------------------- ------------------------------ -----------------
+  **SearchQuery Service** Microservicio responsable de   Python (FastAPI)
+                          procesar solicitudes de        
+                          búsqueda de hospedaje por      
+                          ciudad, fechas y capacidad.    
+                          Implementa validación de       
+                          parámetros, aplicación de      
+                          filtros y algoritmo de ranking 
+                          (Strategy). Es el componente   
+                          crítico del experimento y el   
+                          principal objeto de medición   
+                          del ASR de desempeño.          
+
+  **SearchDB (Índice de   Base de datos optimizada       PostgreSQL con
+  búsqueda)**             exclusivamente para consultas  índices avanzados
+                          (modelo CQRS -- lado lectura). (o ElasticSearch)
+                          Se encuentra previamente       
+                          indexada y puede estar         
+                          particionada por región        
+                          (sharding) para mejorar el     
+                          desempeño bajo carga.          
+
+  **Nginx (Load           Distribuye solicitudes HTTP    Nginx
+  Balancer)**             entre múltiples instancias del 
+                          microservicio SearchQuery      
+                          cuando se aplica replicación   
+                          horizontal. Permite evaluar la 
+                          escalabilidad del servicio.    
+
+  **k6 (Generador de      Simula entre 200 y 400         k6
+  carga)**                usuarios concurrentes          
+                          realizando búsquedas. Permite  
+                          medir tiempo de respuesta,     
+                          percentil 95, throughput y     
+                          tasa de errores.               
+  ------------------------------------------------------------------------
+
 # 6. Listado de conectores involucrados en el experimento
 
 # 7. Tecnología asociada con el experimento (Desarrollo, infraestructura, almacenamiento)
