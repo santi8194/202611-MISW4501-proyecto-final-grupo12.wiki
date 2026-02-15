@@ -123,7 +123,8 @@ Incremento de recursos (Escalado vertical):  Aumento de CPU y memoria del nodo q
 | **Base de datos (Modelo de lectura)** | PostgreSQL con índices avanzados (o ElasticSearch) | Actúa como SearchDB optimizado para consultas. Se asume previamente indexado y puede estar particionado por región (sharding) para mejorar desempeño. |
 | **Balanceador de carga** | Nginx | Distribuye solicitudes entre múltiples instancias del microservicio SearchQuery cuando se aplica replicación horizontal. |
 | **Pruebas de carga** | Apache JMeter | Genera entre 200 y 400 usuarios concurrentes simulando búsquedas. Permite medir tiempo de respuesta, percentil 95, throughput y tasa de errores. |
-| **Infraestructura de contenedores** | Docker | Permite desplegar de forma aislada el microservicio, la base de datos y el balanceador dentro de un entorno controlado. |
+| Docker Swarm | Docker | Plataforma de orquestación para el despliegue y escalabilidad de los
+microservicios. |
 | **Red interna** | Docker Network | Facilita la comunicación entre contenedores simulando una arquitectura distribuida real. |
 | **Monitoreo  ???????????| Prometheus / Métricas internas de FastAPI | Permite recolectar métricas de CPU, memoria y latencia durante la ejecución del experimento. |
 
