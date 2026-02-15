@@ -48,5 +48,6 @@
 #### Estrategia de pruebas semana 4
 * [Estrategia de pruebas](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Estrategia-de-pruebas-semana-4)
 
-
+### Actualizaciones
 * [Escenarios de calidad actualizados con atributo mantenibilidad](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Escenarios-de-Calidad-Update-Semana-4)
+* [PBL Actualizado con Priorización con niveles  niveles High/Medium/Low](https://202611-misw4501-proyecto-final-grupo12.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?epics=visible&jql=type%20%3D%20Story%20AND%20priority%20IN%20%28High%2C%20Medium%2C%20Low%2C%20Highest%29)
