@@ -135,8 +135,8 @@ Incremento de recursos (Escalado vertical):  Aumento de CPU y memoria del nodo q
 |------------|----------------------|-------------------|
 | **Santiago Alvarez** | Implementación del microservicio SearchQuery en FastAPI, configuración del patrón Strategy para ranking y validación de parámetros. | 7 horas |
 | **David Alejandro Ruiz Villota** | Configuración y optimización de SearchDB (índices avanzados y particionamiento por región si aplica). Ajustes de consultas para mejorar desempeño. | 7 horas |
-| **Steven Hernandez Rios** | Configuración de infraestructura Docker, despliegue de múltiples instancias del microservicio y configuración de Nginx como balanceador de carga. | 6 horas |
-| **Mariana Díaz** | Diseño e implementación de escenarios de prueba en Apache JMeter, configuración de usuarios concurrentes, medición de p95 y generación de reportes. | 5 horas |
+| **Mariana Díaz** | Configuración de infraestructura Docker, despliegue de múltiples instancias del microservicio y configuración de Nginx como balanceador de carga. | 6 horas |
+| **Steven Hernandez Rios** | Diseño e implementación de escenarios de prueba en Apache JMeter, configuración de usuarios concurrentes, medición de p95 y generación de reportes. | 5 horas |
 | **Orlando Giovanny Solarte Delgado** | Recolección y análisis de métricas, comparación entre escenarios (baseline vs replicación), documentación de resultados y conclusiones del experimento. | 5 horas |
 
 
