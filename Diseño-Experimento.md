@@ -1,6 +1,6 @@
 # 1. Titulo del experimento 
 
-_Validación del ASR de Desempeño del componente SearchQuery en una Arquitectura de Microservicios mediante CQRS, particionamiento por región y escalabilidad horizontal en TravelHub_
+_Validación del ASR de Desempeño del microservicio SearchQuery en una Arquitectura de Microservicios bajo carga concurrente controlada en TravelHub_
 
 ##  1.1 Propósito del experimento
 
@@ -14,8 +14,8 @@ La evaluación analizará el impacto de decisiones arquitectónicas propias de m
 * Separación de responsabilidades (CQRS).
 * Uso de un índice especializado para lectura.
 * Replicación horizontal del microservicio.
-* Particionamiento del índice por región.
-* Balanceo de carga entre instancias.
+* Se evalúa únicamente el comportamiento del microservicio de búsqueda bajo carga
+* Se asume que el índice SearchDB ya está construido y optimizado.
 
 ##  1.2 Resultados esperados
 
@@ -28,8 +28,8 @@ La evaluación analizará el impacto de decisiones arquitectónicas propias de m
 ##  1.3 Recursos requeridos
 
 1. Entorno Docker para despliegue de microservicios.
-2. 2 a 3 instancias del microservicio SearchQuery.
-3. Motor de base de datos optimizado como índice (PostgreSQL con índices avanzados o ElasticSearch).
+2. 1 a 3 instancias del microservicio SearchQuery.
+3. Motor de base de datos con índice previamente construido.
 4. Balanceador de carga (Nginx).
 5. Herramienta de generación de carga (k6).
 6. Herramienta de monitoreo (Prometheus / OpenTelemetry).
@@ -39,28 +39,30 @@ La evaluación analizará el impacto de decisiones arquitectónicas propias de m
 
 La arquitectura experimental está basada en Microservicios independientes, donde cada servicio tiene responsabilidad específica:
 
-* Frontend Web (Angular).
-* API Gateway / Balanceador.
+* Generador de carga (k6).
++ Balanceador de carga (Nginx).
 * Microservicio SearchQuery (lado lectura).
-* Microservicio BookingService (lado escritura).
-* Microservicio SyncService (sincronización de disponibilidad).
 * SearchDB (Base de datos índice particionada).
 
 ##  1.5 Esfuerzo estimado
 
 
-
+Configuración entorno Docker: 6 horas
 Preparación del entorno de microservicios: 6 horas
-Configuración y separación lectura/escritura: 8 horas
-Configuración de particionamiento y replicación: 6 horas
+Configuración índice y optimización: 6 horas
 Implementación de pruebas de carga: 6 horas jmeter
-Análisis de resultados: 4 horas
+Análisis de resultados: 6 horas
 
 Total estimado: 30 horas aprox
 
 # 2. Hipótesis de diseño
 
+En una Arquitectura de Microservicios, la separación del componente Search como servicio independiente, junto con el uso de un índice optimizado y replicación horizontal controlada, permitirá mantener tiempos de respuesta inferiores a 800 ms en el percentil 95 bajo carga concurrente moderada.
+
 ## 2.1 Punto de sensibilidad
+
+Los principales puntos de sensibilidad del experimento son: La latencia de acceso al índice SearchDB, saturación de CPU en instancias Search, número de réplicas activas. Un incremento en cualquiera de estos factores puede afectar directamente el p95.
+
 ## 2.2 Historia de arquitectura asociada
 
 ### * HU-Web-01 – Buscar hospedaje por ciudad, fechas y capacidad
@@ -77,7 +79,17 @@ _Como Viajero quiero seleccionar una oferta de hospedaje desde el listado o el d
 
 ## 2.3 Nivel de incertidumbre
 
+Intermedio, ya que al utilizar el  SearchQuery, , existe incertidumbre sobre si podremos cumplir con la variabilidad en el comportamiento bajo carga concurrente yla efectividad real del índice bajo múltiples consultas simultáneas.
+
 # 3. Estilos de Arquitectura asociados al experimento
+
+
+Arquitectura de Microservicios: Permite desplegar y escalar el microservicio Search de forma independiente.
+
+Cliente–Servidor: k6 actúa como cliente REST que consume el microservicio.
+
+CQRS (lado lectura): El microservicio implementa únicamente el modelo de consulta.
+
 
 # 4. Tácticas de Arquitectura asociadas al experimento
 
