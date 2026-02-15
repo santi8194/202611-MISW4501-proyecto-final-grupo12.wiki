@@ -84,11 +84,7 @@ Intermedio, ya que al utilizar el  SearchQuery, , existe incertidumbre sobre si 
 # 3. Estilos de Arquitectura asociados al experimento
 
 
-Arquitectura de Microservicios: Permite desplegar y escalar el microservicio Search de forma independiente.
-
-Cliente–Servidor: k6 actúa como cliente REST que consume el microservicio.
-
-CQRS (lado lectura): El microservicio implementa únicamente el modelo de consulta.
+Arquitectura de Microservicios:  El experimento se desarrolla dentro de una Arquitectura de Microservicios, donde el componente SearchQuery es un servicio independiente, desplegable y escalable de forma autónoma.
 
 
 # 4. Tácticas de Arquitectura asociadas al experimento
