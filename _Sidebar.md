@@ -30,7 +30,7 @@
 * [Definición de frameworks y ambientes](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Definici%C3%B3n-de-frameworks-y-ambientes)
 
 ### Semana 4
-* [Escenarios de calidad actualizados con atributo mantenibilidad] (https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Escenarios-de-Calidad-Update-Semana-4)
+* [Escenarios de calidad actualizados con atributo mantenibilidad](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Escenarios-de-Calidad-Update-Semana-4)
 #### Diseño Arquitectura
 * [Vista de Información - Modelo de Datos](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Vista-de-Informaci%C3%B3n-Semana-4)
 * [Modelo de Componentes](https://app.diagrams.net/#G19OpPb8h2Dn6BESm3f6r1kALnF0ZUehbz#%7B%22pageId%22%3A%22o6d0pi9eaQy48D4OlWQQ%22%7D)
