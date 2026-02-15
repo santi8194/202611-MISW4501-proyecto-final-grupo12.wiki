@@ -105,7 +105,6 @@ Incremento de recursos (Escalado vertical):  Aumento de CPU y memoria del nodo q
 
 # 6. Listado de conectores involucrados en el experimento
 
-
 | Conector | Componentes que conecta | Comportamiento esperado en el experimento | Tecnología asociada |
 |-----------|--------------------------|--------------------------------------------|---------------------|
 | **HTTP REST** | JMeter → Nginx → SearchQuery | Permite el envío de solicitudes de búsqueda simulando usuarios concurrentes. Debe soportar entre 200 y 400 requests simultáneos sin generar errores 5xx. | HTTP/1.1 |
