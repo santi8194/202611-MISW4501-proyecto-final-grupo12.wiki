@@ -48,6 +48,16 @@ La arquitectura experimental está basada en Microservicios independientes, dond
 
 ##  1.5 Esfuerzo estimado
 
+
+
+Preparación del entorno de microservicios: 6 horas
+Configuración y separación lectura/escritura: 8 horas
+Configuración de particionamiento y replicación: 6 horas
+Implementación de pruebas de carga: 6 horas jmeter
+Análisis de resultados: 4 horas
+
+Total estimado: 30 horas aprox
+
 # 2. Hipótesis de diseño
 
 ## 2.1 Punto de sensibilidad
