@@ -94,46 +94,15 @@ Replicación del microservicio Search:  Se despliegan múltiples instancias del 
 Incremento de recursos (Escalado vertical):  Aumento de CPU y memoria del nodo que aloja SearchDB, con el objetivo de Incrementar throughput y reducir saturación.
 
 # 5. Listado de componentes (Microservicios) involucrados en el experimento
+# 5. Listado de componentes (Microservicios) involucrados en el experimento
 
-  ------------------------------------------------------------------------
-  Microservicio /         Propósito y comportamiento     Tecnología
-  Componente              esperado                       asociada
-  ----------------------- ------------------------------ -----------------
-  **SearchQuery Service** Microservicio responsable de   Python (FastAPI)
-                          procesar solicitudes de        
-                          búsqueda de hospedaje por      
-                          ciudad, fechas y capacidad.    
-                          Implementa validación de       
-                          parámetros, aplicación de      
-                          filtros y algoritmo de ranking 
-                          (Strategy). Es el componente   
-                          crítico del experimento y el   
-                          principal objeto de medición   
-                          del ASR de desempeño.          
+| Microservicio / Componente | Propósito y comportamiento esperado | Tecnología asociada |
+|----------------------------|------------------------------------|---------------------|
+| **SearchQuery Service** | Microservicio responsable de procesar solicitudes de búsqueda por ciudad, fechas y capacidad. Implementa validación de parámetros, aplicación de filtros y algoritmo de ranking (Strategy). Es el componente crítico del experimento y el principal objeto de medición del ASR de desempeño. | Python (FastAPI) |
+| **SearchDB (Índice de búsqueda)** | Base de datos optimizada exclusivamente para consultas (modelo CQRS – lado lectura). Se encuentra previamente indexada y puede estar particionada por región (Sharding) para mejorar el desempeño bajo carga. | PostgreSQL con índices avanzados o ElasticSearch |
+| **Nginx (Load Balancer)** | Distribuye solicitudes HTTP entre múltiples instancias del microservicio SearchQuery cuando se aplica replicación horizontal. Permite evaluar la escalabilidad del servicio. | Nginx |
+| **k6 (Generador de carga)** | Simula entre 200 y 400 usuarios concurrentes realizando búsquedas. Permite medir tiempo de respuesta, percentil 95, throughput y tasa de errores. | k6 |
 
-  **SearchDB (Índice de   Base de datos optimizada       PostgreSQL con
-  búsqueda)**             exclusivamente para consultas  índices avanzados
-                          (modelo CQRS -- lado lectura). (o ElasticSearch)
-                          Se encuentra previamente       
-                          indexada y puede estar         
-                          particionada por región        
-                          (sharding) para mejorar el     
-                          desempeño bajo carga.          
-
-  **Nginx (Load           Distribuye solicitudes HTTP    Nginx
-  Balancer)**             entre múltiples instancias del 
-                          microservicio SearchQuery      
-                          cuando se aplica replicación   
-                          horizontal. Permite evaluar la 
-                          escalabilidad del servicio.    
-
-  **k6 (Generador de      Simula entre 200 y 400         k6
-  carga)**                usuarios concurrentes          
-                          realizando búsquedas. Permite  
-                          medir tiempo de respuesta,     
-                          percentil 95, throughput y     
-                          tasa de errores.               
-  ------------------------------------------------------------------------
 
 # 6. Listado de conectores involucrados en el experimento
 
