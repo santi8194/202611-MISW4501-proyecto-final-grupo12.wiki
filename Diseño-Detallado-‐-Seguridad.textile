@@ -157,4 +157,4 @@ _*ASR*_: Cuando el sistema reciba solicitudes provenientes de Internet con posib
 
 <h2> *Presentación Arquitectura Detallada*</h2>
 
-https://uniandes-my.sharepoint.com/:p:/g/personal/m_diaza2_uniandes_edu_co/IQBxV4WkMZQ2QIeySpgWEoURAQ28DfSDNQXcNcEEII1hizk?e=lQdVBw
+[Presentación Arquitectura Detallada - Seguridad](https://uniandes-my.sharepoint.com/:p:/g/personal/m_diaza2_uniandes_edu_co/IQBxV4WkMZQ2QIeySpgWEoURAQ28DfSDNQXcNcEEII1hizk?e=lQdVBw)
