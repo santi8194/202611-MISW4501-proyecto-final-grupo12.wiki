@@ -116,7 +116,7 @@ Control de Versiones:
 
 * Los frameworks se seleccionan según el tipo de prueba y el componente del sistema.
 * Se prioriza la reutilización de herramientas para mantener consistencia.
-* Las pruebas E2E se concentran en Cypress (Web) y Espresso (Mobile).
+* Las pruebas E2E se concentran en Cypress (Web) y Flutter (Mobile).
 * Las pruebas de rendimiento y seguridad se ejecutan de forma focalizada y experimental.
 
 ## 5. Tecnologías Principales del Proyecto
