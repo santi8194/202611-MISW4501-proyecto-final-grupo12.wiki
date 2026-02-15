@@ -2,7 +2,7 @@
 <img width="3389" height="400" alt="diagram-despliegue" src="https://github.com/user-attachments/assets/14697845-ef83-4897-b0f0-14cd69b3a121" />
 
 
-## Diagrama de Despliegue - TravelHub
+## Modelo de Despliegue - TravelHub
 
 Esta vista del **Diagrama de Despliegue** describe la infraestructura física y lógica sobre la cual se ejecuta TravelHub, mostrando cómo los componentes del sistema se distribuyen en **nodos de ejecución**, **zonas de red**, y **servicios externos**, garantizando los **Atributos de Calidad (ASR)**.
 
