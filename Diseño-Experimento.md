@@ -18,6 +18,13 @@ La evaluación analizará el impacto de decisiones arquitectónicas propias de m
 * Balanceo de carga entre instancias.
 
 ##  1.2 Resultados esperados
+
+1. Tiempo de respuesta ≤ 800 ms en el percentil 95.
+2. Soporte de entre 200 y 400 usuarios concurrentes durante 30 minutos continuos.
+3. Sin errores HTTP bajo carga moderada.
+4. Escalabilidad horizontal efectiva al aumentar réplicas del microservicio Search.
+5. Uso de CPU menor al 75% en nodos de Search bajo carga objetivo.
+
 ##  1.3 Recursos requeridos
 ##  1.4 Elementos de arquitectura involucrados
 ##  1.5 Esfuerzo estimado
