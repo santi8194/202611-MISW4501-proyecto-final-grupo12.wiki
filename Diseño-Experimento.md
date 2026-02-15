@@ -105,6 +105,19 @@ Incremento de recursos (Escalado vertical):  Aumento de CPU y memoria del nodo q
 
 # 6. Listado de conectores involucrados en el experimento
 
+# 6. Listado de conectores involucrados en el experimento
+
+En el experimento se utilizan conectores propios de una Arquitectura de Microservicios simplificada, enfocada exclusivamente en el modelo de consulta (Query).
+
+| Conector | Componentes que conecta | Comportamiento esperado en el experimento | Tecnología asociada |
+|-----------|--------------------------|--------------------------------------------|---------------------|
+| **HTTP REST** | JMeter → Nginx → SearchQuery | Permite el envío de solicitudes de búsqueda simulando usuarios concurrentes. Debe soportar entre 200 y 400 requests simultáneos sin generar errores 5xx. | HTTP/1.1 |
+| **Balanceo de carga** | Nginx → Instancias SearchQuery | Distribuye las solicitudes entrantes entre múltiples instancias del microservicio cuando se aplica replicación horizontal. Debe evitar saturación de una única instancia. | Nginx |
+| **Conexión a base de datos** | SearchQuery → SearchDB | Permite ejecutar consultas optimizadas sobre el índice previamente construido. Debe mantener baja latencia bajo concurrencia. | Driver PostgreSQL / Cliente ElasticSearch |
+| **Conexión interna de red (Docker Network)** | Contenedores del experimento | Permite comunicación interna entre servicios dentro del entorno controlado del experimento. | Docker Network |
+
+
+
 # 7. Tecnología asociada con el experimento (Desarrollo, infraestructura, almacenamiento)
 
 # 8. Distribución de actividades por integrante
