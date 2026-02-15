@@ -26,7 +26,26 @@ La evaluación analizará el impacto de decisiones arquitectónicas propias de m
 5. Uso de CPU menor al 75% en nodos de Search bajo carga objetivo.
 
 ##  1.3 Recursos requeridos
+
+1. Entorno Docker para despliegue de microservicios.
+2. 2 a 3 instancias del microservicio SearchQuery.
+3. Motor de base de datos optimizado como índice (PostgreSQL con índices avanzados o ElasticSearch).
+4. Balanceador de carga (Nginx).
+5. Herramienta de generación de carga (k6).
+6. Herramienta de monitoreo (Prometheus / OpenTelemetry).
+7. Infraestructura Linux para ejecución de pruebas.
+
 ##  1.4 Elementos de arquitectura involucrados
+
+La arquitectura experimental está basada en Microservicios independientes, donde cada servicio tiene responsabilidad específica:
+
+* Frontend Web (Angular).
+* API Gateway / Balanceador.
+* Microservicio SearchQuery (lado lectura).
+* Microservicio BookingService (lado escritura).
+* Microservicio SyncService (sincronización de disponibilidad).
+* SearchDB (Base de datos índice particionada).
+
 ##  1.5 Esfuerzo estimado
 
 # 2. Hipótesis de diseño
