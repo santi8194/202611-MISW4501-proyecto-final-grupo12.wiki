@@ -40,6 +40,7 @@
   * [Explicación](https://drive.google.com/file/d/1PNbA1cAS3bdk3oTcCJvEogcSNAJHiyc6/view?usp=sharing)
   * [Diseño](https://drive.google.com/file/d/1DipUJDxUW-aFOIB_gVmglSrke8QcgJG9/view?usp=sharing)
 #### Diseño Detallado - ASR - Seguridad
+  * [Explicación](https://uniandes-my.sharepoint.com/:v:/g/personal/m_diaza2_uniandes_edu_co/IQB-5sFRjzn5SLHpxsrpu8d8AUqKiPjzrHec0ICJz9Hom4A?e=oCqOGf)
   * [Diseño](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Dise%C3%B1o-Detallado-%E2%80%90-Seguridad)
 
 #### Diseño Experimentos de Arquitectura
