@@ -6,6 +6,8 @@
 | **Escalabilidad** | El sistema debe escalar horizontalmente para soportar **100 usuarios concurrentes por país** como base y hasta **600 usuarios concurrentes por país en picos estacionales**; además debe pasar de **150 TPM (base) a 800 TPM (pico)** con **autoescalado**, evitando rechazos masivos y sin afectar de forma crítica los SLA de desempeño. |
 | **Disponibilidad** | La plataforma debe garantizar **≥ 99.95% de uptime mensual**, con **redundancia geográfica activo-activo en ≥ 2 regiones**, **RTO ≤ 15 min y RPO ≤ 5 min**, además de permitir despliegues sin downtime y monitoreo/health checks frecuentes para detección rápida. |
 | **Seguridad** | La plataforma debe asegurar transacciones y datos sensibles con: **cumplimiento PCI-DSS 3.2.1** (tokenización, sin almacenar tarjeta cruda), **TLS 1.2+ en tránsito**, **AES-256 en reposo**, **MFA obligatorio para admins**, **RBAC**, auditoría completa y detección de anomalías con **alertas < 2s**. |
+| **Confiabilidad** | El sistema debe garantizar que las operaciones críticas de TravelHub —búsqueda, creación de reservas y procesamiento de pagos— se ejecuten de manera correcta y consistente incluso ante fallos parciales, picos de carga o interrupciones de servicios externos. Debe evitar pérdidas de información, duplicidad de reservas o cobros indebidos, asegurando la integridad de las transacciones confirmadas y una tasa de error mínima en temporadas de alta demanda (hasta 800 TPM). Asimismo, debe contar con mecanismos de recuperación automática y continuidad operativa que permitan restablecer el servicio en tiempos acordes con los objetivos de recuperación definidos (RTO ≤ 15 minutos y RPO ≤ 5 minutos), manteniendo la confianza de viajeros, hoteles y agencias. |
+
 
 # Escenarios de Calidad
 
