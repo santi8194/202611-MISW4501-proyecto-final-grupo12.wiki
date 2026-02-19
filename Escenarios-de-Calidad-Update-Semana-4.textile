@@ -126,3 +126,17 @@
 | **Ambiente** | Configuración o Desarrollo menor |
 | **Respuesta** | Configuración de nueva regla o ajuste menor aislado. |
 | **Medida de la respuesta** | Verificable y desplegable en producción en **≤ 8 horas-persona**. |
+
+
+
+## Confiabilidad
+
+### Escenario C1 – Creación de reserva con fallo en Payment Service
+
+| Elemento | Descripción |
+| **Fuente** | Usuario final -viajero |
+| **Estímulo** | Solicitud de creación de reserva confirmando pago |
+| **Artefacto** | API Gateway + Booking Service + Payment Service + Saga Orchestrator + RabbitMQ  |
+| **Ambiente** | Operación normal con falla temporal del Payment Service |
+| **Respuesta** |El Saga orquestador detecta la falla y ejecuta acción compensatoria cancelando la reserva provisional y liberando inventario |
+| **Medida de la respuesta** | 0 reservas inconsistentes; 0 cobros duplicados; compensación ejecutada ≤ 5 s; tasa de error < 0.5% |
