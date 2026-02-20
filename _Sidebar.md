@@ -63,5 +63,5 @@
 
 
 ### Actualizaciones
-* [Escenarios de calidad actualizados con atributo mantenibilidad](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Escenarios-de-Calidad-Update-Semana-4)
+* [Escenarios de calidad actualizados con atributo confiabilidad ](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Escenarios-de-Calidad-Update-Semana-4)
 
