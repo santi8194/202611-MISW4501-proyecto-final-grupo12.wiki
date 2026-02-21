@@ -1,6 +1,7 @@
 [Link al modelo](https://drive.google.com/file/d/14aWdo1jJ-GiBAStDnu05jrRvYHYGsc_D/view?usp=sharing)
 <img alt="image" src="https://github.com/user-attachments/assets/a72cda8d-a0f4-4208-9b6d-19ef62ea062c" />
-<img alt="VistaInformaciónFinal" src="https://github.com/user-attachments/assets/28747aa4-779a-44fa-bdf5-62f22c3f77aa" />
+<img alt="2 VistaInformaciónFinal 2 0" src="https://github.com/user-attachments/assets/a2f4d3f1-b57c-4625-a206-cb46c9e25f32" />
+
 
 Esta vista describe la estructura de los datos, las fronteras de consistencia (**Agregados**) y la lógica de negocio necesaria para cumplir con los **Atributos de Calidad (ASR)**, especialmente la búsqueda de disponibilidad en **< 800ms**, integración técnica con **1,200 hoteles** y el procesamiento confiable de pagos transaccionales de extremo a extremo.
 
