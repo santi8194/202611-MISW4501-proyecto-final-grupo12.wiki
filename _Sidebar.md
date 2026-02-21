@@ -66,5 +66,6 @@
 
 ### Actualizaciones
 * [Escenarios de calidad actualizados con atributo confiabilidad ](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Escenarios-de-Calidad-Update-Semana-4)
+* [Vista de Información Actualizada con Saga](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Vista-de-Informaci%C3%B3n-Semana-5)
 * [Modelo de componentes actualizado](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-componentes-actualizado)
 
