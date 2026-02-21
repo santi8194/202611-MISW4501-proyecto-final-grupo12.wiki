@@ -40,69 +40,8 @@ Al recibir el `FormalizarReservaCmd`, la Saga avanza emitiendo `ProcesarPagoCmd`
 ### 3.2 Ejecución Backward (Rollback LIFO)
 Si el API Gateway enruta un `RechazarReservaCmd` desde el portal de administración, el Orquestador calcula el vector de compensación y ejecuta las reversas en orden estricto de *Last In, First Out* (LIFO). Emite primero `CancelarReservaPmsCmd` y luego `ReversarPagoCmd`, asegurando que los sistemas de terceros se liberen antes de anular el estado local en el dominio.
 
-```plantuml
-@startuml
-skinparam maxMessageSize 150
-autonumber
+<img  alt="Camino Unhappy" src="https://github.com/user-attachments/assets/d918169a-a0a8-409c-9177-aa4643d455be" />
 
-actor "Viajero\n(Navegador)" as User
-participant "API Gateway\n(Unified)" as APIGW
-
-box "BookingService (Dueño del Agregado)" #LightCyan
-participant "API / Dominio" as Booking
-participant "Motor Saga\n(Orquestador)" as Saga
-end box
-
-participant "PaymentsService" as Pago
-participant "PmsIntegration" as PMS
-actor "Admin Hotel\n(Portal)" as Admin
-participant "NotificationService" as Notif
-
-box "Fase 0: Carrito (Fuera de la Saga)" #white
-User -> APIGW: Selecciona Habitación
-APIGW -> Booking: Comando HTTP: Crear Hold
-Booking --> APIGW: Hold Confirmado
-end box
-
-box "Fase 1 a 3: Ejecución Hacia Adelante" #E0FFFF
-User -> APIGW: Confirmar y Pagar
-APIGW -> Booking: Comando HTTP: FormalizarReservaCmd
-Booking -> Booking: Transacción Local: Cambia a PENDIENTE
-Booking -> Saga: Inicia Instancia de Saga (Interno)
-Saga -> Pago: Comando (Vía Bus): ProcesarPagoCmd
-Pago --> Saga: Evento (Vía Bus): PagoExitosoEvt
-Saga -> PMS: Comando (Vía Bus): ConfirmarReservaPmsCmd
-PMS --> Saga: Evento (Vía Bus): ConfirmacionPmsExitosaEvt
-end box
-
-box "Fase 4: El Detonante (Falla Manual)" #LightPink
-Admin -> APIGW: Revisa reserva en Dashboard
-Admin -> APIGW: Clic en "Rechazar"
-APIGW -> Saga: **Comando HTTP o Bus: RechazarReservaCmd**
-note left of Saga: El Motor despierta e inicia\nla compensación en orden LIFO
-end box
-
-box "Fase 5: Rollback Distribuido (Orquestación)" #LightYellow
-Saga -> PMS: Comando: CancelarReservaPmsCmd
-PMS --> Saga: Evento: ReservaCanceladaPmsEvt (Libera cupo global)
-Saga -> Pago: Comando: ReversarPagoCmd
-Pago --> Saga: Evento: PagoReversadoEvt (Ejecuta Reembolso)
-end box
-
-box "Fase 6: Rollback Local (Fin de Orquestación)" #FFE4B5
-Saga -> Booking: Comando Interno: CancelarReservaLocalCmd
-Booking -> Booking: Actualiza estado a CANCELADA
-Booking --> Notif: **Evento (Vía Bus): ReservaCanceladaEvt**
-note left of Saga: El Motor marca la Saga como\nCOMPENSADA en su base de datos.
-end box
-
-box "Fase 7: Efectos Secundarios (Coreografía)" #FFE4E1
-Notif -> User: Envía Email con motivo de rechazo y reembolso
-Notif --> Saga: Evento (Vía Bus): NotificacionFalloEnviadaEvt
-note left of Saga: El Motor guarda el registro\ndel envío en el Saga Log
-end box
-@enduml
-```
 
 **Tabla de Comandos y Eventos (Compensación LIFO):**
 
