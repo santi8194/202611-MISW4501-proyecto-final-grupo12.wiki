@@ -45,8 +45,12 @@ Si el API Gateway enruta un `RechazarReservaCmd` desde el portal de administraci
 
 **Tabla de Comandos y Eventos (Compensación LIFO):**
 
-| Fase | Comando / Acción | Emisor → Receptor | Respuesta / Evento | Descripción |
+ Fase | Comando / Acción | Emisor → Receptor | Respuesta / Evento | Descripción |
 | :--- | :--- | :--- | :--- | :--- |
+| **0. Carrito** | `CrearReservaEstadoHold` (HTTP) | API Gateway → BookingService | `Hold Confirmado` (Estado: HOLD) | Bloqueo temporal del inventario. Ocurre completamente por fuera de la Saga. |
+| **1. Checkout** | `FormalizarReservaCmd` (HTTP) | API Gateway → BookingService | *Transacción Local Exitosa* | El usuario paga. El dominio valida, cambia la reserva a PENDIENTE en su base de datos y enciende el Motor de la Saga interno. |
+| **2. Cobro** | `ProcesarPagoCmd` | Motor Saga → PaymentsService | `PagoExitosoEvt` | El orquestador instruye el débito a la tarjeta de crédito. |
+| **3. Bloqueo Global** | `ConfirmarReservaPmsCmd`| Motor Saga → PmsIntegration | `ConfirmacionPmsExitosaEvt` | El orquestador asegura el inventario real en el ecosistema del hotel y luego entra en latencia. |
 | **4. Intervención** | `RechazarReservaCmd` | API Gateway → Motor Saga | *(Inicia Rollback)* | El administrador rechaza. Detonante principal. |
 | **5. Deshacer PMS** | `CancelarReservaPmsCmd` | Motor Saga → PmsIntegration | `ReservaCanceladaPmsEvt` | Libera la habitación a nivel mundial. |
 | **5. Deshacer Pago** | `ReversarPagoCmd` | Motor Saga → PaymentsService | `PagoReversadoEvt` | Devuelve el dinero a la tarjeta del usuario. |
