@@ -3,7 +3,7 @@
 ## 1. Fundamento Arquitectónico: Patrón Saga y Consistencia Eventual
 En el ecosistema de microservicios de Travelhub, mantener transacciones ACID (Atomicidad, Consistencia, Aislamiento, Durabilidad) mediante bloqueos de base de datos distribuidos (como *Two-Phase Commit*) limitaría drásticamente la escalabilidad y acoplaría los servicios. 
 
-Por ello, se implementó el **Patrón Saga**, adoptando el modelo **BASE** (*Basically Available, Soft state, Eventual consistency*). La Saga fragmenta la transacción global (la reserva de un viaje) en una secuencia de transacciones locales independientes. Si una de estas operaciones falla o es rechazada por una regla de negocio (ej. rechazo manual del hotel), el sistema alcanza la consistencia eventual ejecutando **Transacciones Compensatorias (Rollbacks)** que deshacen los cambios de los pasos anteriores, garantizando la integridad de los datos sin comprometer la disponibilidad del sistema.
+Por ello, se implementó el **Patrón Saga**, adoptando el modelo **BASE** (*Basically Available, Soft state, Eventual consistency*). La Saga fragmenta la transacción global (la reserva de una habitación) en una secuencia de transacciones locales independientes. Si una de estas operaciones falla o es rechazada por una regla de negocio (ej. rechazo manual del hotel), el sistema alcanza la consistencia eventual ejecutando **Transacciones Compensatorias (Rollbacks)** que deshacen los cambios de los pasos anteriores, garantizando la integridad de los datos sin comprometer la disponibilidad del sistema.
 
 ---
 
