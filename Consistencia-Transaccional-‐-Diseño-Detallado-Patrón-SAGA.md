@@ -23,64 +23,8 @@ El ciclo de vida de la transacción aísla la intención de compra de la confirm
 ### 3.1 Ejecución Forward (Camino Feliz)
 Al recibir el `FormalizarReservaCmd`, la Saga avanza emitiendo `ProcesarPagoCmd` y `ConfirmarReservaPmsCmd`, transicionando a un estado de latencia (`ESPERANDO_REVISION_HOTEL`).
 
-```plantuml
-@startuml
-skinparam maxMessageSize 150
-autonumber
+<img alt="Camino Feliz" src="https://github.com/user-attachments/assets/ccad0edd-8da7-41cd-aaf9-f926ae50bcd6" />
 
-actor "Viajero\n(Navegador)" as User
-participant "API Gateway\n(Unified)" as APIGW
-
-box "BookingService (Dueño del Agregado)" #LightCyan
-participant "API / Dominio" as Booking
-participant "Motor Saga\n(Orquestador)" as Saga
-end box
-
-participant "PaymentsService" as Pago
-participant "PmsIntegration" as PMS
-actor "Admin Hotel\n(Portal)" as Admin
-participant "NotificationService" as Notif
-
-box "Fase 0: Carrito (Fuera de la Saga)" #white
-User -> APIGW: Selecciona Habitación
-APIGW -> Booking: Comando HTTP: Crear Reserva Estado Hold
-Booking --> APIGW: Hold Confirmado
-end box
-
-box "Fase 1 y 2: Checkout e Inicio (Transacción Local)" #E0FFFF
-User -> APIGW: Confirmar y Pagar
-APIGW -> Booking: Comando HTTP: FormalizarReservaCmd
-Booking -> Booking: Transacción Local: Cambia a PENDIENTE
-Booking -> Saga: Inicia Instancia de Saga (Interno)
-Saga -> Pago: Comando (Vía Bus): ProcesarPagoCmd
-Pago --> Saga: Evento (Vía Bus): PagoExitosoEvt
-end box
-
-box "Fase 3: Bloqueo Global" #LightGreen
-Saga -> PMS: Comando: ConfirmarReservaPmsCmd
-PMS --> Saga: Evento: ConfirmacionPmsExitosaEvt
-end box
-
-box "Fase 4 y 5: Confirmación Manual" #e6e6fa
-Admin -> APIGW: Revisa reserva en Dashboard
-Admin -> APIGW: Clic en "Confirmar"
-APIGW -> Saga: Comando HTTP o Bus: ConfirmarReservaManualCmd
-end box
-
-box "Fase 6: Cierre de Dominio" #D4EDDA
-Saga -> Booking: Actualiza estado a CONFIRMADA (Transacción Local)
-Booking --> Notif: **Evento (Vía Bus): ReservaConfirmadaEvt**
-note left of Saga: El Motor marca la Saga como\nCOMPLETADA en su base de datos.
-end box
-
-box "Fase 7: Efectos Secundarios (Coreografía)" #FFE4E1
-note right of Booking: Este evento asíncrono tiene\nmúltiples oyentes
-Notif -> User: Envía Email con Voucher digital
-Notif --> Saga: Evento (Vía Bus): VoucherEnviadoEvt
-note left of Saga: El Motor guarda el registro\ndel envío en el Saga Log
-end box
-@enduml
-```
 
 **Tabla de Comandos y Eventos (Avance):**
 
