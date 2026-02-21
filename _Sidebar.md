@@ -63,6 +63,8 @@
 
   * [Diseño detallado SAGA para consistencia transaccional](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Consistencia-Transaccional-%E2%80%90-Dise%C3%B1o-Detallado-Patr%C3%B3n-SAGA)
 
+#### Estrategia de pruebas semana 5
+* [Estrategia de pruebas](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Estrategia-de-pruebas-semana-5)
 
 ### Actualizaciones
 * [Escenarios de calidad actualizados con atributo confiabilidad ](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Escenarios-de-Calidad-Update-Semana-4)
