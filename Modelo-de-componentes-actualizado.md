@@ -1,6 +1,6 @@
 Diagrama de componentes [Draw.io](https://app.diagrams.net/#G19OpPb8h2Dn6BESm3f6r1kALnF0ZUehbz#%7B"pageId"%3A"cEJ-7TEfRxiCH4weYGy3"%7D)
 
-![Sem 5 Component Diagram](https://github.com/user-attachments/assets/392e4a62-7a10-4cd4-bca4-cea286910cf2)
+![Sem 5 Component Diagram final](https://github.com/user-attachments/assets/95f0d752-f313-4266-8263-6bc18a47b918)
 
 
 ---
