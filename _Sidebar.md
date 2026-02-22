@@ -63,6 +63,9 @@
 
   * [Diseño detallado SAGA para consistencia transaccional](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Consistencia-Transaccional-%E2%80%90-Dise%C3%B1o-Detallado-Patr%C3%B3n-SAGA)
 
+#### Diseño Experimento de Arquitectura
+  * [Diseño Experimento - Semana 5](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Dise%C3%B1o-Experimento-Semana-5). 
+
 #### Estrategia de pruebas semana 5
 * [Estrategia de pruebas](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Estrategia-de-pruebas-semana-5)
 
