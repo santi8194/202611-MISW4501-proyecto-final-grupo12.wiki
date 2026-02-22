@@ -159,3 +159,17 @@ Alto. Coordinar transacciones distribuidas y manejar estados de error compensato
 | **Orlando Giovanny Solarte Delgado** | Configuración del Message Broker. Diseño de casos de prueba (Postman), ejecución del escenario de fallo, validación de estado consistente y documentación de conclusiones. | 6 horas |
 
 **Total estimado: 30 horas**
+
+# 9. Diagramas de Flujo
+
+## Happy Path
+
+<img width="1843" height="449" alt="happy_path drawio" src="https://github.com/user-attachments/assets/e077a88e-684b-4b49-9414-8d1c1684d30c" />
+
+## Fallo 
+
+<img width="1843" height="632" alt="fallo drawio" src="https://github.com/user-attachments/assets/bfa7ad74-71f4-484a-8b1c-f54b56fb08df" />
+
+## Reinicio
+
+<img width="1843" height="661" alt="reinicio drawio" src="https://github.com/user-attachments/assets/2df74904-c5a3-49f5-bc83-e4e6908f4cf0" />
