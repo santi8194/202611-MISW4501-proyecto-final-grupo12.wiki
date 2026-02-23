@@ -59,7 +59,7 @@
 
 #### Diseño Detallado - ASR - Confiabilidad - Consistencia Transaccional
 
-  * [Tacticas de confiabilidad .pdf](https://github.com/user-attachments/files/25459960/Tacticas.de.confiabilidad.pdf)
+  * [Tácticas de confiabilidad](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/T%C3%A1cticas-de--confiabilidad)
 
   * [Diseño detallado SAGA para consistencia transaccional](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Consistencia-Transaccional-%E2%80%90-Dise%C3%B1o-Detallado-Patr%C3%B3n-SAGA)
 
