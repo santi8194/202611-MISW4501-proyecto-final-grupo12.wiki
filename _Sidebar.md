@@ -61,7 +61,7 @@
 
   * [Tácticas de confiabilidad](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/T%C3%A1cticas-de--confiabilidad)
 
-  * [Diseño detallado SAGA para consistencia transaccional](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Consistencia-Transaccional-%E2%80%90-Diseno-Detallado-Patron-SAGA)
+  * [Diseño detallado SAGA para consistencia transaccional](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Consistencia-Transaccional-Diseno-Detallado-Patron-SAGA)
 
 #### Diseño Experimento de Arquitectura
   * [Diseño Experimento - Semana 5](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Dise%C3%B1o-Experimento-Semana-5). 
