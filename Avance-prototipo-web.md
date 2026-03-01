@@ -1,0 +1,3 @@
+## Prototipo web Clientes [Figma](https://www.figma.com/proto/9z8wueeOtWC84I0r4lostY/TravelHubWeb?node-id=3-2528&p=f&t=SzFd60LVhmJLnOCR-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A2528)
+
+## Prototipo web Partners [Figma](https://www.figma.com/proto/9z8wueeOtWC84I0r4lostY/TravelHubWeb?node-id=41-3104&p=f&t=xta7iiov7RtBqki5-1&scaling=scale-down&content-scaling=fixed&page-id=40%3A2863&starting-point-node-id=41%3A3104)
