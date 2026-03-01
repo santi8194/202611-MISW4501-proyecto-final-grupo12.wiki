@@ -76,4 +76,4 @@
 
 ### Semana 6
 * [Avance Prototipo Movil](https://www.figma.com/proto/3iHMHli56VYQBWOOXduu9F/TravelHub-Mobile?node-id=16-2&p=f&t=9CjpmSHfQFXuNoAj-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=16%3A2)
-* [Avance Prototipo Web](https://www.figma.com/proto/9z8wueeOtWC84I0r4lostY/TravelHubWeb?t=hvzdRMHVa7VvU9in-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&node-id=3-2580&starting-point-node-id=3%3A2580)
+* [Avance Prototipo Web](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Avance-prototipo-web)
