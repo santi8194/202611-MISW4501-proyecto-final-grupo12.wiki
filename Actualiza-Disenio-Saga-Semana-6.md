@@ -107,6 +107,9 @@ Si un Microservicio responde con un evento que coincide explícitamente con la c
 1.  **Stop y Detección**: Detiene la ejecución exitosa e inicia el método LIFO `compensar_saga()`.
 2.  **Reversión en Reversa**: Lee el historial invertido para deshacer paso a paso. Específicamente deshace primero lo más reciente (PMS) y luego lo más antiguo (Pagos y Local).
 
+<img alt="image" src="https://github.com/user-attachments/assets/d40d7cb5-b651-4a8b-8375-7865a96e1fb5" />
+
+
 ```plantuml
 @startuml
 skinparam maxMessageSize 150
