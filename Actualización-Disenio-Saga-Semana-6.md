@@ -39,6 +39,9 @@ La configuración de enrutamiento (Routing Slip) en base de datos dicta el flujo
 ### 4.1 Ejecución Forward (Camino Feliz)
 Al recibir el pago y confirmación inicial del usuario, la Saga avanza paso a paso hasta llegar a un estado de completitud. Destaca la inclusión de interacciones locales (Base de Datos) e interacciones distribuidas (RabbitMQ).
 
+<img alt="image" src="https://github.com/user-attachments/assets/cfbed13e-5101-4513-9dd6-3beb1a2bbce5" />
+
+
 ```plantuml
 @startuml
 skinparam maxMessageSize 150
