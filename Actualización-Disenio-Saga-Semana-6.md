@@ -189,8 +189,3 @@ Para mitigar el anti-patrón de "Sagas Huérfanas", el Motor de la Saga y la cap
 * La mutación inicial del Agregado Raíz (reserva avanza de `HOLD` a `PENDIENTE`) y la creación del registro persistente de la `SagaInstance` se manejan atómicamente. Si el motor falla, la base de datos hace un rollback de ambas operaciones: ni hay registro falso de base de datos ni Saga huérfana en el aire.
 
 ---
-
-## 7. Deuda Técnica Actual: Hardcoding de Playloads Compensatorios
-En la iteración actual (Prototipo I), la invocación del comando de rollback cuenta con una debilidad arquitectónica de empaquetado. La inferencia de parámetros (ej: deducir de todo un JSON dinámico cómo construir la clase de Python `ReversarPagoCmd` con sus parámetros estrictos) se gestiona algorítmicamente mediante mapeos manuales y bloques `if/elif` en el método `compensar_saga()` del propio Orquestador. 
-
-El Roadmap para alcanzar una arquitectura puramente agnóstica exige refactorizar dicha porción para utilizar **Event Sourcing Dinámico** (ej. librerías dinámicas como `inspect` de Python para inyectar argumentos) o la pre-fabricación continua basada en el **Patrón Memento**, guardando en la BD los comandos de compensación totalmente serializados y listos para detonar durante las fases exitosas de avance. Esto permitirá conectar Sagas de nuevos microservicios con dependencias complejas sin alterar el código central.
