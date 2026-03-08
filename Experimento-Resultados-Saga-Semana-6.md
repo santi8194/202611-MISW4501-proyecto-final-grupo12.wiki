@@ -1,0 +1,9 @@
+## Caso 1. Consistencia Transaccional Camino exitoso y Compensación
+
+## Caso 2 — Idempotencia de compensación
+
+[Caso 2 — Idempotencia de compensación.pdf](https://github.com/user-attachments/files/25828969/Caso.2.Idempotencia.de.compensacion.pdf)
+
+## Caso 3 -  Resiliencia del Sistema ante reinicio del MicroServicio Payments
+
+## Caso 4 — Concurrencia sobre la misma habitación
