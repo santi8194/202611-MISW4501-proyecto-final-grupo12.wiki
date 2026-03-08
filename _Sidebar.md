@@ -81,5 +81,5 @@
 * [Avance Prototipo Web](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Avance-prototipo-web)
 
 ### Semana 7 - Experimento y Prototipo
-* [Experimento - Resultados](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Experimento-Resultados-Saga-Semana-6)
+* [Experimento - Resultados](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Experimento-Resultados-Saga-Semana-7)
 * [Experimento - Codigo](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/tree/develop)
