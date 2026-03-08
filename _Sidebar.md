@@ -77,6 +77,9 @@
 ### Semana 6 - Avances Experimento y Prototipo
 * [Experimento - Saga](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Actualiza-Disenio-Saga-Semana-6)
 * [Experimento - Codigo](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/tree/develop)
-* [Experimento - Resultados](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Experimento-Resultados-Saga-Semana-6)
 * [Avance Prototipo Movil](https://www.figma.com/proto/3iHMHli56VYQBWOOXduu9F/TravelHub-Mobile?node-id=16-2&p=f&t=9CjpmSHfQFXuNoAj-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=16%3A2)
 * [Avance Prototipo Web](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Avance-prototipo-web)
+
+### Semana 7 - Experimento y Prototipo
+* [Experimento - Resultados](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Experimento-Resultados-Saga-Semana-6)
+* [Experimento - Codigo](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/tree/develop)
