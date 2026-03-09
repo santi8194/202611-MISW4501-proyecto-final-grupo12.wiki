@@ -1,5 +1,5 @@
 ## Caso 1. Consistencia Transaccional Camino exitoso y Compensación
-
+[Caso 1 — Consistencia Transaccional Camino exitoso y Compensación.pdf](https://drive.google.com/file/d/14P8n6eokgdnHe_7NnLDnTQG-ZVfDvM2T/view?usp=sharing)
 ## Caso 2 — Idempotencia de compensación
 
 [Caso 2 — Idempotencia de compensación.pdf](https://github.com/user-attachments/files/25828969/Caso.2.Idempotencia.de.compensacion.pdf)
