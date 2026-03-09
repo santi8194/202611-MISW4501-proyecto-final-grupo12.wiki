@@ -87,3 +87,5 @@
 * [Experimento - Resultados](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Experimento-Resultados-Saga-Semana-7)
 * [Experimento - Codigo](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/tree/develop)
 * [Plan de trabajo](https://202611-misw4501-proyecto-final-grupo12.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?jql=textfields%20~%20"web%2A")
+* [Vista de Información Actualizada con Saga](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Vista-de-Informaci%C3%B3n-Semana-5)
+* [Modelo de componentes actualizado](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-componentes-actualizado)
