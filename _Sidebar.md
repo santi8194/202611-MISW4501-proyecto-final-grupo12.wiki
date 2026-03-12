@@ -108,4 +108,4 @@
 * [Experimento - Codigo](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/tree/develop)
 
 ### Plan de trabajo
-* [Plan de trabajo](https://202611-misw4501-proyecto-final-grupo12.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?jql=textfields%20~%20"web%2A")
+* [Plan de trabajo](https://202611-misw4501-proyecto-final-grupo12.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?epics=visible&jql=Sprint%20IN%20%281%2C%2067%2C%2068%29)
