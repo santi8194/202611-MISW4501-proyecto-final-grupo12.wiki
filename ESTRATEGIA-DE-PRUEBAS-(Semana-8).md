@@ -3,6 +3,9 @@
 
 ## Presentación
 
+Presentación Resumen:  [Estrategia de pruebas.pdf](https://github.com/user-attachments/files/25954274/Estrategia.de.pruebas.pdf)
+
+
 ### 1.1 Nombre de la Aplicación
 **TravelHub MVP** - Plataforma de Reservas de Hospedaje
 
