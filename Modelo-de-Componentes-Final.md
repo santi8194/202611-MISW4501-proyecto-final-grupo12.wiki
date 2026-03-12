@@ -143,6 +143,8 @@ Esta decisión responde a:
 
 La Saga coordina pasos mediante comandos y eventos, mantiene estado del proceso y ejecuta compensaciones cuando ocurre un fallo.
 
+[Diseño detallado SAGA para consistencia transaccional](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Consistencia-Transaccional-Diseno-Detallado-Patron-SAGA)
+
 ---
 
 ## 7. Comunicación Híbrida: Sincrónica y Basada en Eventos
