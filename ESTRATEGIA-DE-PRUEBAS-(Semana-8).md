@@ -43,46 +43,47 @@ Las funcionalidades core del MVP de TravelHub se definen a partir de las Histori
 > > > - HU-Movil-07: Detalle del precio para una reserva
 > > > - HU-Movil-09: Detalles de reserva
 
-**Pagos Seguros y Confirmación**
+>  *  **Pagos Seguros y Confirmación**
 
-Permite al usuario completar el pago de la reserva mediante pasarela externa y recibir confirmación del proceso.
+> > Permite al usuario completar el pago de la reserva mediante pasarela externa y recibir confirmación del proceso.
 
-- HU-Web-07: Pagar reserva con integración
-- HU-Web-08: Confirmación por email
+> > > - HU-Web-07: Pagar reserva con integración
+> > > - HU-Web-08: Confirmación por email
 
-**Gestión de Usuario Viajero**
+> * **Gestión de Usuario Viajero**
 
-Permite al usuario registrarse, autenticarse y consultar sus reservas actuales y pasadas.
+> > Permite al usuario registrarse, autenticarse y consultar sus reservas actuales y pasadas.
 
-- HU-Web-12: Registro de viajero
-- HU-Web-13: Autenticación de viajero
-- HU-Web-09: Consultar mis reservas
-- HU-Web-10: Ver detalle de reserva
-- HU-Web-11: Cancelar reserva
-- HU-Movil-10: Lista de reservas pasadas y futuras
+> > > - HU-Web-12: Registro de viajero
+> > > - HU-Web-13: Autenticación de viajero
+> > > - HU-Web-09: Consultar mis reservas
+> > > - HU-Web-10: Ver detalle de reserva
+> > > - HU-Web-11: Cancelar reserva
+> > > - HU-Movil-10: Lista de reservas pasadas y futuras
 
-**Portal de Hoteles / Agencias (Web)**
+> * **Portal de Hoteles / Agencias (Web)**
 
-Permite a los hoteles gestionar reservas, tarifas y consultar reportes operativos y financieros.
+> > Permite a los hoteles gestionar reservas, tarifas y consultar reportes operativos y financieros.
 
-- HU-PH-1: Dashboard de reservas de hotel
-- HU-PH-2: Detalle y trazabilidad de reserva
-- HU-PH-3: Contestar reserva
-- HU-PH-4: Gestionar tarifas y disponibilidad
-- HU-PH-5: Impacto comercial de las tarifas
-- HU-PH-6: Reporte de ocupación
-- HU-PH-7: Generar reportes financieros
-- HU-PH-8: Autenticación segura en el portal de hoteles
-- HU-PH-9: Políticas de cancelación
+> > > - HU-PH-1: Dashboard de reservas de hotel
+> > > - HU-PH-2: Detalle y trazabilidad de reserva
+> > > - HU-PH-3: Contestar reserva
+> > > - HU-PH-4: Gestionar tarifas y disponibilidad
+> > > - HU-PH-5: Impacto comercial de las tarifas
+> > > - HU-PH-6: Reporte de ocupación
+> > > - HU-PH-7: Generar reportes financieros
+> > > - HU-PH-8: Autenticación segura en el portal de hoteles
+> > > - HU-PH-9: Políticas de cancelación
 
 
-**Check-in y Notificaciones**
+> * **Check-in y Notificaciones**
 
-Funcionalidades complementarias orientadas a la experiencia del usuario durante y después de la reserva.
+>>  Funcionalidades complementarias orientadas a la experiencia del usuario durante y después de la reserva.
 
-- HU-Movil-11: Notificación push al confirmar reserva
-- HU-Movil-13: Generación de código QR para registro en hotel
+> > - HU-Movil-11: Notificación push al confirmar reserva
+> > - HU-Movil-13: Generación de código QR para registro en hotel
 
+***
 
 ### 1.5 Diagrama de contexto
 
