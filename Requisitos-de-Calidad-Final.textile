@@ -1,0 +1,373 @@
+<h1> *Requisitos de calidad*</h1>
+
+| Atributo | En que situación es importante este atributo de calidad |
+| **Mantenibilidad** | El sistema debe facilitar la evolución de la plataforma permitiendo integrar nuevos proveedores, modificar reglas de negocio, agregar funcionalidades y corrección ágil mediante una arquitectura desacoplada. Esta debe permitir **agregar un nuevo proveedor de pago en ≤ 40 horas**, **modificar políticas en ≤ 8 horas** y **nuevos canales (OTA) en ≤ 60 horas**. Debe garantizar estabilidad con **cobertura de pruebas ≥ 80%**, documentación actualizada y **CI/CD** para despliegues sin interrupción. |
+| **Desempeño** | El sistema debe responder rápidamente en operaciones críticas del flujo de reserva para evitar abandono de usuarios, para ello debe cumplir los tiempos de respuesta objetivo para operaciones críticas de conversión: **búsqueda ≤ 800 ms (p95), detalle de propiedad ≤ 500 ms (p95), consulta de disponibilidad ≤ 200 ms (p99), creación de reserva ≤ 1.5 s (p95), pago ≤ 3 s (p95), histórico de reservas ≤ 1 s (p95)**, manteniendo estabilidad en operación normal y sin degradación severa en picos. |
+| **Escalabilidad** | El sistema debe soportar incrementos de tráfico generados por temporadas altas escalando automáticamente los servicios desplegados en AWS sin afectar la experiencia del usuario. Debe poder soportar **100 usuarios concurrentes por país** como base y hasta **600 usuarios concurrentes por país en picos estacionales**; además debe pasar de **150 TPM (base) a 800 TPM (pico)** con **autoescalado**, evitando rechazos masivos y sin afectar de forma crítica los SLA de desempeño. |
+| **Disponibilidad** | La plataforma debe permanecer accesible incluso ante fallos de infraestructura o despliegues de nuevas versiones. Se debe garantizar **≥ 99.95% de uptime mensual**, con **redundancia geográfica activo-activo en ≥ 2 regiones**, **RTO ≤ 15 min y RPO ≤ 5 min**, además de permitir despliegues sin downtime y monitoreo/health checks frecuentes para detección rápida. |
+| **Seguridad** | La plataforma maneja información sensible de usuarios y pagos. Debe asegurar transacciones y datos sensibles con: **cumplimiento PCI-DSS 3.2.1** (tokenización, sin almacenar tarjeta cruda), **TLS 1.2+ en tránsito**, **AES-256 en reposo**, **MFA obligatorio para admins**, **RBAC**, auditoría completa y detección de anomalías con **alertas < 2s**. |
+| **Confiabilidad** | El sistema debe garantizar que las operaciones críticas de TravelHub como búsqueda, creación de reservas y procesamiento de pagos,  se ejecuten de manera correcta y consistente incluso ante fallos parciales, picos de carga o interrupciones de servicios. Debe evitar pérdidas de información, duplicidad de reservas o cobros indebidos, asegurando la integridad de las transacciones confirmadas y una tasa de error mínima en temporadas de alta demanda (hasta 800 TPM). Asi mismo, debe contar con mecanismos de recuperación automática y continuidad operativa que permitan **restablecer el servicio en tiempos acordes con los objetivos de recuperación definidos (RTO ≤ 15 minutos y RPO ≤ 5 minutos)**, manteniendo la confianza de viajeros, hoteles y agencias. |
+
+<br>
+
+<h1> *Escenarios de calidad*</h1>
+
+<h2> *Desempeño*</h2>
+
+<table>
+  <tr>
+    <th colspan="2">Escenario D1 - Busqueda de hospedaje</th>
+  </tr>
+  <tr>
+    <td>**Fuente**</td>
+    <td>Usuario final (viajero)</td>
+  </tr>
+  <tr>
+    <td>**Estímulo**</td>
+    <td>El usuario realiza una búsqueda ingresando ciudad, fechas y número de huéspedes.</td>
+  </tr>
+  <tr>
+    <td>**Artefacto**</td>
+    <td>API Gateway + Search Service (EC2) + SearchDB/Índice.</td>
+  </tr>
+  <tr>
+    <td>**Ambiente**</td>
+    <td>Producción normal en AWS, servicios desplegados en instancias EC2 dentro de Auto Scaling Group, acceso externo a través de Application Load Balancer.</td>
+  </tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td>El sistema procesa la solicitud de búsqueda consultando el índice optimizado y retorna resultados ordenados y consistentes con el inventario disponible.</td>
+  </tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>Tiempo de respuesta ≤ 800 ms (p95).</td>
+  </tr>
+</table>
+
+
+<table>
+  <tr>
+    <th colspan="2">Escenario D2 – Consulta de disponibilidad en tiempo real</th>
+  </tr>
+  <tr>
+    <td>**Fuente**</td>
+    <td>Usuario web/móvil o partner (agencia)</td>
+  </tr>
+  <tr>
+    <td>**Estímulo**</td>
+    <td>Consulta disponibilidad de una propiedad específica antes de realizar la reserva.</td>
+  </tr>
+  <tr>
+    <td>**Artefacto**</td>
+    <td>API Gateway + Search Service + Availability Cache + Base de datos.</td>
+  </tr>
+  <tr>
+    <td>**Ambiente**</td>
+    <td>Producción normal en AWS con servicios desplegados en EC2 detrás de Application Load Balancer.</td>
+  </tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td>El sistema consulta el índice de disponibilidad actualizado y responde consistentemente sin bloquear otros procesos de reserva.</td>
+  </tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>Tiempo de respuesta ≤ 200 ms (p99)</td>
+  </tr>
+</table>
+
+<br>
+
+<h2> *Escalabilidad*</h2>
+
+<table>
+  <tr>
+    <th colspan="2">Escenario E1 – Pico de usuarios concurrentes por país</th>
+  </tr>
+  <tr>
+    <td>**Fuente**</td>
+    <td>Usuarios concurrentes</td>
+  </tr>
+  <tr>
+    <td>**Estímulo**</td>
+    <td>Incremento de tráfico generado por temporadas altas (Semana Santa, Navidad o promociones).</td>
+  </tr>
+  <tr>
+    <td>**Artefacto**</td>
+    <td>API Gateway + Booking Services + Application Load Balancer + Auto Scaling Groups.</td>
+  </tr>
+  <tr>
+    <td>**Ambiente**</td>
+    <td>Producción en AWS con instancias EC2 distribuidas en múltiples zonas de disponibilidad.</td>
+  </tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td>El sistema incrementa automáticamente la cantidad de instancias de los microservicios afectados mediante Auto Scaling, distribuyendo la carga entre ellas.</td>
+  </tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>Soporte estable de hasta 600 usuarios concurrentes por país sin degradación crítica.</td>
+  </tr>
+</table>
+
+
+<table>
+  <tr>
+    <th colspan="2">Escenario E2 – Pico de transacciones por minuto</th>
+  </tr>
+  <tr>
+    <td>**Fuente**</td>
+    <td>Sistema de reservas</td>
+  </tr>
+  <tr>
+    <td>**Estímulo**</td>
+    <td>Campañas promocionales generan un aumento sostenido de solicitudes hasta 800 transacciones por minuto.</td>
+  </tr>
+  <tr>
+    <td>**Artefacto**</td>
+    <td>Booking Service + Payment Service + RabbitMQ + Base de datos.</td>
+  </tr>
+  <tr>
+    <td>**Ambiente**</td>
+    <td>Producción en AWS con microservicios desplegados en EC2 y comunicación asincrónica mediante mensajería.</td>
+  </tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td>El sistema desacopla procesos mediante mensajería y escala horizontalmente los servicios más demandados.</td>
+  </tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>Soporta hasta 800 TPM manteniendo los SLA definidos.</td>
+  </tr>
+</table>
+
+<br>
+
+<h2> *Disponibilidad*</h2>
+
+<table>
+  <tr>
+    <th colspan="2">Escenario A1 – Caída total de una región</th>
+  </tr>
+  <tr>
+    <td>**Fuente**</td>
+    <td>Infraestructura subyacente</td>
+  </tr>
+  <tr>
+    <td>**Estímulo**</td>
+    <td>Falla total de una región de AWS debido a problemas de infraestructura.</td>
+  </tr>
+  <tr>
+    <td>**Artefacto**</td>
+    <td>Plataforma de reservas (API Gateway + servicios + base de datos replicada).</td>
+  </tr>
+  <tr>
+    <td>**Ambiente**</td>
+    <td>Producción en arquitectura multi-región en AWS.</td>
+  </tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td>El sistema redirige el tráfico automáticamente hacia la región disponible utilizando mecanismos de failover.</td>
+  </tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>RTO ≤ 15 min y RPO ≤ 5 min.</td>
+  </tr>
+</table>
+
+
+<table>
+  <tr>
+    <th colspan="2">Escenario A2 – Despliegue de nuevas versiones</th>
+  </tr>
+  <tr>
+    <td>**Fuente**</td>
+    <td>Pipeline de CI/CD.</td>
+  </tr>
+  <tr>
+    <td>**Estímulo**</td>
+    <td>Se despliega una nueva versión del sistema.</td>
+  </tr>
+  <tr>
+    <td>**Artefacto**</td>
+    <td>Pipeline CI/CD + servicios desplegados en EC2 + balanceador de carga.</td>
+  </tr>
+  <tr>
+    <td>**Ambiente**</td>
+    <td>Producción en AWS con tráfico activo.</td>
+  </tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td>Se realiza despliegue progresivo (blue-green o canary), validando el comportamiento antes de enrutar todo el tráfico.</td>
+  </tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>Cero downtime percibido y rollback automático ante fallas.</td>
+  </tr>
+</table>
+
+<br>
+
+<h2> *Seguridad*</h2>
+
+<table>
+  <tr>
+    <th colspan="2">Escenario S1 - Protección de datos de pago</th>
+  </tr>
+  <tr>
+    <td>**Fuente**</td>
+    <td>Usuario final (viajero)</td>
+  </tr>
+  <tr>
+    <td>**Estímulo**</td>
+    <td>Realizar pagos durante un proceso de reserva, el usuario ingresa los datos de la tarjeta para completar el proceso.</td>
+  </tr>
+  <tr>
+    <td>**Artefacto**</td>
+    <td>API Gateway + Servicio de Pagos + Integración con proveedor externo + PostgreSQL RDS.</td>
+  </tr>
+  <tr>
+    <td>**Ambiente**</td>
+    <td>Producción normal en AWS, comunicaciones externas expuestas vía HTTPS, base de datos RDS en subnet privada.</td>
+  </tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td>El sistema protege los datos sensibles, evita almacenamiento de tarjeta cruda, cifra comunicaciones en transito, los datos sensibles se almacenan en PostgresQL, Así mismo, se utiliza la tokenización del proveedor externo y los logs no contienen ninguna información sensible.
+  </tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>Cumplimiento de PCI-DSS 3.2.1 validado, 100% del tráfico cifrado con TLS 1.2+ o superior, tokenización; y no persistir tarjeta en BD propia.</td>
+  </tr>
+</table>
+
+
+<table>
+  <tr>
+    <th colspan="2">Escenario S2 - Acceso administrativo no autorizado</th>
+  </tr>
+  <tr>
+    <td>**Fuente**</td>
+    <td>Actor malicioso / atacante externo o credencial comprometida.</td>
+  </tr>
+  <tr>
+    <td>**Estímulo**</td>
+    <td>Intento de login admin desde patrón inusual (ubicación/velocidad sospechosa, fuerza bruta).</td>
+  </tr>
+  <tr>
+    <td>**Artefacto**</td>
+    <td>Servicio de Autenticación (IdP en AWS) + API Gateway + Sistema de auditoría.</td>
+  </tr>
+  <tr>
+    <td>**Ambiente**</td>
+    <td>Producción en AWS, servicio expuesto públicamente vía HTTPS, con integración a servicio de identidad.</td>
+  </tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td> Se valida autenticación mediante credenciales seguras. Se exige MFA obligatorio para roles administrativos, se bloquea acceso tras intentos fallidos consecutivos y se registra el evento en logs de auditoría.</td>
+  </tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>100% de cuentas administrativas con MFA activo, bloqueo automático tras N intentos fallidos, RBAC, log con timestamp/usuario/IP.</td>
+  </tr>
+</table>
+
+<br>
+
+<h2> *Mantenibilidad*</h2>
+
+<table>
+  <tr>
+    <th colspan="2">Escenario M1 – Integración de nuevo proveedor de pagos</th>
+  </tr>
+  <tr>
+    <td>**Fuente**</td>
+    <td>Equipo de negocio/ Product Owner</td>
+  </tr>
+  <tr>
+    <td>**Estímulo**</td>
+    <td>Se requiere integrar un nuevo proveedor de pagos local.</td>
+  </tr>
+  <tr>
+    <td>**Artefacto**</td>
+    <td>Payment Service + Adaptadores.</td>
+  </tr>
+  <tr>
+    <td>**Ambiente**</td>
+    <td>Desarrollo</td>
+  </tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td>Se implementa un nuevo adaptador sin modificar el núcleo del servicio.</td>
+  </tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>Integración en ≤ 40 horas, pruebas E2E exitosas.</td>
+  </tr>
+</table>
+
+
+<table>
+  <tr>
+    <th colspan="2">Escenario M2 – Cambio en reglas de negocio</th>
+  </tr>
+  <tr>
+    <td>**Fuente**</td>
+    <td>Equipo legal o financiero.</td>
+  </tr>
+  <tr>
+    <td>**Estímulo**</td>
+    <td>Cambios en impuestos o políticas de cancelación.</td>
+  </tr>
+  <tr>
+    <td>**Artefacto**</td>
+    <td>Booking Service + motor de reglas.</td>
+  </tr>
+  <tr>
+    <td>**Ambiente**</td>
+    <td>Desarrollo.</td>
+  </tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td>Se configura la nueva regla sin modificar el núcleo del sistema.</td>
+  </tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>Impacto ≤ 1 componente.</td>
+  </tr>
+</table>
+
+
+<br>
+
+<h2> *Confiabilidad*</h2>
+
+<table>
+  <tr>
+    <th colspan="2">Escenario C1 – Falla del servicio de pagos durante una reserva</th>
+  </tr>
+  <tr>
+    <td>**Fuente**</td>
+    <td>Usuario final</td>
+  </tr>
+  <tr>
+    <td>**Estímulo**</td>
+    <td>Solicitud de reserva con fallo temporal del Payment Service.</td>
+  </tr>
+  <tr>
+    <td>**Artefacto**</td>
+    <td>API Gateway + Booking Service + Payment Service + Saga Orchestrator + RabbitMQ.</td>
+  </tr>
+  <tr>
+    <td>**Ambiente**</td>
+    <td>Producción normal en AWS.</td>
+  </tr>
+  <tr>
+    <td>**Respuesta**</td>
+    <td>El orquestador de Saga detecta la falla y ejecuta una acción compensatoria cancelando la reserva provisional y liberando inventario.</td>
+  </tr>
+  <tr>
+    <td>**Medida de la respuesta**</td>
+    <td>0 reservas inconsistentes, compensación ≤ 5 s, tasa de error < 0.5%.</td>
+  </tr>
+</table>
+
+
