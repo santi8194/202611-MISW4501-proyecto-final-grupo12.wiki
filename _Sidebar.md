@@ -92,6 +92,7 @@
 
 ### Semana 8 
 #### Diseño Arquitectura
+* [Requisitos de Calidad](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Requisitos-de-Calidad-Final)
 * [Modelo de Contexto](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Contexto)
 * [Vista de Información ](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Vista-de-Informaci%C3%B3n-Semana-5)
 * [Modelo de Componentes](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-componentes-actualizado)
