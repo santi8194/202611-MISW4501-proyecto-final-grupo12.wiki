@@ -95,7 +95,7 @@
 * [Requisitos de Calidad](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Requisitos-de-Calidad-Final)
 * [Modelo de Contexto](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Contexto)
 * [Vista de Información ](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Vista-de-Informaci%C3%B3n-Semana-5)
-* [Modelo de Componentes](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-componentes-actualizado)
+* [Modelo de Componentes](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Componentes-Final)
 * [Modelo de Despliegue]
 ### Prototipo
 * [Prototipo Movil](https://www.figma.com/proto/3iHMHli56VYQBWOOXduu9F/TravelHub-Mobile?node-id=16-2&p=f&t=MUgYaHVAIioC76Y5-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=16%3A2&show-proto-sidebar=1)
