@@ -82,6 +82,8 @@ Se plantea una **Saga de Orquestación**. El ProcessManager mantiene el estado d
 
 Esto permite consistencia de eventos, manejo explícito de errores, mejor trazabilidad del proceso y evitar transacciones distribuidas.
 
+[Diseño de flujos principales en patrón SAGA](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Consistencia-Transaccional-Diseno-Detallado-Patron-SAGA)
+
 ---
 
 # Impacto arquitectónico
