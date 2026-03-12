@@ -20,18 +20,18 @@ TravelHub es una plataforma digital de transformación de procesos de búsqueda,
 
 Las funcionalidades core del MVP de TravelHub se definen a partir de las Historias de Usuario (HU) gestionadas en Jira.
 
-**Búsqueda y Descubrimiento de Hospedaje (Web / Mobile)**
+> **Búsqueda y Descubrimiento de Hospedaje (Web / Mobile)**
 
-Permite al usuario buscar hospedajes disponibles según ciudad, fechas, capacidad y filtros relevantes, siendo el principal punto de entrada al sistema.
+> > Permite al usuario buscar hospedajes disponibles según ciudad, fechas, capacidad y filtros relevantes, siendo el principal punto de entrada al sistema.
 
-- HU-Web-01: Buscar hospedaje por ciudad, fechas y capacidad
-- HU-Web-02: Ver detalle de propiedad
-- HU-Web-03: Seleccionar oferta
-- HU-Movil-01: Búsqueda de hospedaje
-- HU-Movil-03: Filtrar resultados por precio
-- HU-Movil-04: Filtrar resultados por amenidades
-- HU-Movil-05: Filtrar resultados por tipo de propiedad
-- HU-Movil-06: Detalle de la propiedad
+> > > - HU-Web-01: Buscar hospedaje por ciudad, fechas y capacidad
+> > > - HU-Web-02: Ver detalle de propiedad
+> > > - HU-Web-03: Seleccionar oferta
+> > > - HU-Movil-01: Búsqueda de hospedaje
+> > > - HU-Movil-03: Filtrar resultados por precio
+> > > - HU-Movil-04: Filtrar resultados por amenidades
+> > > - HU-Movil-05: Filtrar resultados por tipo de propiedad
+> > > - HU-Movil-06: Detalle de la propiedad
 
 **Gestión de Reserva y Carrito de Compra**
 
