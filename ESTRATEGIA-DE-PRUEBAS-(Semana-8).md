@@ -128,7 +128,7 @@ Validar que el MVP de TravelHub cumple con los requisitos funcionales y atributo
 **Objetivos Específicos:**
 
 1. **Pruebas Unitarias**
-   - Cobertura ≥ 85% para servicios críticos (Search, Reservation, Payment)
+   - Cobertura ≥ 85% para servicios críticos (Booking, PMS, Payment)
    - Validar lógica de negocio (cálculo de tarifas, hold de inventario, reembolsos)
    - Detectar regresiones en cambios de código
 
