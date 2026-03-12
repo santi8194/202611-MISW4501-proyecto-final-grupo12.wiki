@@ -101,7 +101,7 @@
 * [Prototipo Web Clientes](www.figma.com/proto/9z8wueeOtWC84I0r4lostY/TravelHubWeb?node-id=0-1&p=f&t=MUgYaHVAIioC76Y5-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A2528)
 * [Prototipo Web Partners](https://www.figma.com/proto/9z8wueeOtWC84I0r4lostY/TravelHubWeb?node-id=150-1032&p=f&t=MUgYaHVAIioC76Y5-0&scaling=scale-down&content-scaling=fixed&page-id=40%3A2863&starting-point-node-id=150%3A1032)
 ### Estrategia de Pruebas
-* [Estrategia de Pruebas]
+* [Estrategia de Pruebas](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/ESTRATEGIA-DE-PRUEBAS-(Semana-8))
 
 ### Experimento
 * [Experimento - Resultados](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Experimento-Resultados-Saga-Semana-7)
