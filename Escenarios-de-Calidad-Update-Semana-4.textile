@@ -115,7 +115,7 @@
 | **Artefacto** | Servicio de Pagos (Payment Service) + Adaptadores |
 | **Ambiente** | Tiempo de desarrollo |
 | **Respuesta** | Implementación de nueva estrategia/adaptador sin modificar el núcleo del servicio. |
-| **Medida de la respuesta** | Esfuerzo total (implementación + pruebas + despliegue) **≤ 40 horas-persona**. |
+| **Medida de la respuesta** | El proveedor se integra como adaptador independiente sin modificar el core del PaymentService; pruebas E2E exitosas; despliegue sin incidentes. |
 
 ### Escenario M2 – Extensión de reglas de negocio (Impuestos/Políticas)
 
@@ -125,7 +125,7 @@
 | **Artefacto** | Motor de Reglas / Servicio de Reservas |
 | **Ambiente** | Configuración o Desarrollo menor |
 | **Respuesta** | Configuración de nueva regla o ajuste menor aislado. |
-| **Medida de la respuesta** | Verificable y desplegable en producción en **≤ 8 horas-persona**. |
+| **Medida de la respuesta** | Las nuevas reglas se configuran sin modificar el core; impacto ≤1 componente; pruebas E2E exitosas; despliegue sin incidentes. |
 
 
 
