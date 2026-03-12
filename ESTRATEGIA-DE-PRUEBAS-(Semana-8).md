@@ -20,7 +20,7 @@ TravelHub es una plataforma digital de transformación de procesos de búsqueda,
 
 Las funcionalidades core del MVP de TravelHub se definen a partir de las Historias de Usuario (HU) gestionadas en Jira.
 
-> **Búsqueda y Descubrimiento de Hospedaje (Web / Mobile)**
+> * **Búsqueda y Descubrimiento de Hospedaje (Web / Mobile)**
 
 > > Permite al usuario buscar hospedajes disponibles según ciudad, fechas, capacidad y filtros relevantes, siendo el principal punto de entrada al sistema.
 
