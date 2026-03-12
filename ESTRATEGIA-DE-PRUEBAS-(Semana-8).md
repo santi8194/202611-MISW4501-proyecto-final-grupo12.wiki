@@ -3,10 +3,6 @@
 
 ## Presentación
 
-<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRxC-c_OHu-0YaakwPVqwucQaZoqGR4zKXpy_jrYFzlwoITmlyBEfZmy6lWE3i7xw/pub?start=false&loop=false&delayms=3000" 
-frameborder="0" width="960" height="569" allowfullscreen="true"></iframe>
-
-
 ### 1.1 Nombre de la Aplicación
 **TravelHub MVP** - Plataforma de Reservas de Hospedaje
 
