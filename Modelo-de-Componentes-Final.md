@@ -7,7 +7,7 @@ El diagrama de componentes presenta la arquitectura lógica de alto nivel del si
 
 ## Estructura General
 
-La arquitectura se organiza en capas claramente definidas, lo que permite aislar responsabilidades técnicas y de negocio, mejorar la mantenibilidad y facilitar la evolución del sistema.
+La arquitectura se organiza en capas, lo que permite aislar responsabilidades técnicas y de negocio, mejorar la mantenibilidad y facilitar la evolución del sistema.
 
 ### **1. Canales (Front Channels)**
 
@@ -67,7 +67,7 @@ A continuación, se describen las principales decisiones adoptadas y cómo se ma
 
 ---
 
-### 1. Arquitectura por Capas con Separación Clara de Responsabilidades
+### 1. Arquitectura por Capas con Separación de Responsabilidades
 
 El modelo adopta una organización por capas (Canales, Edge, Identidad, Microservicios Core, Persistencia e Integraciones externas), con el objetivo de:
 
@@ -172,6 +172,6 @@ Esto se complementa con la coordinación explícita de la Saga.
 
 ## 9. Integración con Sistemas Externos mediante Anticorruption Layer
 
-Las integraciones con sistemas externos (pagos y PMS) se gestionan mediante servicios dedicados, evitando contaminar los modelos internos del dominio.
+Las integraciones con sistemas externos (pagos y PMS) se gestionan mediante adaptadores, evitando contaminar los modelos internos del dominio.
 
-Esta decisión preserva la integridad del diseño y reduce acoplamiento.
+- Esta decisión preserva la integridad del diseño y reduce acoplamiento.
