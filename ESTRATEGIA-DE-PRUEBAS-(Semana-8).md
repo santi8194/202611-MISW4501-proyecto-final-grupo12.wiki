@@ -4,8 +4,12 @@
 ### 1.1 Nombre de la Aplicación
 **TravelHub MVP** - Plataforma de Reservas de Hospedaje
 
+***
+
 ### 1.2 Versión
 **1.0.0-MVP** (Prototipo Funcional para Demostración de Concepto)
+
+***
 
 ### 1.3 Descripción
 TravelHub es una plataforma digital de transformación de procesos de búsqueda, reserva y pago de hospedaje, diseñada para operar en 6 países de Latinoamérica (Colombia, Perú, Ecuador, México, Chile, Argentina). El MVP incluye:
@@ -15,6 +19,8 @@ TravelHub es una plataforma digital de transformación de procesos de búsqueda,
 - **Aplicación Móvil Android**: Búsqueda, reservas, gestión de reservas y notificaciones
 - **Backend**: Servicios desacoplados para búsqueda, reservas, pagos, autenticación y notificaciones
 - **Base de Datos**: PostgreSQL con replicación para dos regiones
+
+***
 
 ### 1.4 Funcionalidades Core a Probar
 
