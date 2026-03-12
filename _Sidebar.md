@@ -89,3 +89,10 @@
 * [Plan de trabajo](https://202611-misw4501-proyecto-final-grupo12.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?jql=textfields%20~%20"web%2A")
 * [Vista de Información Actualizada con Saga](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Vista-de-Informaci%C3%B3n-Semana-5)
 * [Modelo de componentes actualizado](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-componentes-actualizado)
+
+### Semana 8 
+#### Diseño Arquitectura
+* [Modelo de Contexto](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Contexto)
+* [Vista de Información ](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Vista-de-Informaci%C3%B3n-Semana-5)
+* [Modelo de Componentes]
+* [Modelo de Despliegue]
