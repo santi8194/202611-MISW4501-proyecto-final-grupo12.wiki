@@ -33,15 +33,15 @@ Las funcionalidades core del MVP de TravelHub se definen a partir de las Histori
 > > > - HU-Movil-05: Filtrar resultados por tipo de propiedad
 > > > - HU-Movil-06: Detalle de la propiedad
 
-**Gestión de Reserva y Carrito de Compra**
+> *  **Gestión de Reserva y Carrito de Compra**
 
-Gestiona el flujo de selección, cálculo de precio y retención temporal de disponibilidad previo al pago.
+> > Gestiona el flujo de selección, cálculo de precio y retención temporal de disponibilidad previo al pago.
 
-- HU-Web-04: Carrito provisional
-- HU-Web-05: Ver precio total
-- HU-Web-06: Crear reserva
-- HU-Movil-07: Detalle del precio para una reserva
-- HU-Movil-09: Detalles de reserva
+> > > - HU-Web-04: Carrito provisional
+> > > - HU-Web-05: Ver precio total
+> > > - HU-Web-06: Crear reserva
+> > > - HU-Movil-07: Detalle del precio para una reserva
+> > > - HU-Movil-09: Detalles de reserva
 
 **Pagos Seguros y Confirmación**
 
