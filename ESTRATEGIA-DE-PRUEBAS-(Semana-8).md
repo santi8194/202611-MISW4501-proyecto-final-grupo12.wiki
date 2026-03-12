@@ -93,21 +93,21 @@ Las funcionalidades core del MVP de TravelHub se definen a partir de las Histori
 
 ### 1.5 Diagrama de contexto
 
-[Modelo de Contexto](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Contexto)
+> [Modelo de Contexto](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Contexto)
 
-El diagrama de contexto de TravelHub representa una visión global del sistema, identificando las principales entidades externas que interactúan con la plataforma. TravelHub actúa como el núcleo central que gestiona la comunicación entre usuarios, administradores, proveedores turísticos, pasarelas de pago y servicios externos, permitiendo la búsqueda, reserva y gestión de servicios turísticos de manera integrada.
+> > El diagrama de contexto de TravelHub representa una visión global del sistema, identificando las principales entidades externas que interactúan con la plataforma. TravelHub actúa como el núcleo central que gestiona la comunicación entre usuarios, administradores, proveedores turísticos, pasarelas de pago y servicios externos, permitiendo la búsqueda, reserva y gestión de servicios turísticos de manera integrada.
 
 ### 1.6 Diagrama de dominio
 
-[Modelo de Dominio](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Dominio)
+> [Modelo de Dominio](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Dominio)
 
-Describe el modelo de dominio de TravelHub, el cual representa los conceptos principales del negocio involucrados en el flujo transaccional de búsqueda, cotización, reserva y pago de hospedajes.
+> > Describe el modelo de dominio de TravelHub, el cual representa los conceptos principales del negocio involucrados en el flujo transaccional de búsqueda, cotización, reserva y pago de hospedajes.
 
 ### 1.6 Diagrama de componentes
 
-[Modelo de Componentes](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Componentes)
+> [Modelo de Componentes](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Componentes)
 
-Describe el modelo de componentes de TravelHub, el cual define cómo se organiza el sistema a nivel de servicios y canales para soportar el flujo transaccional de búsqueda, disponibilidad, reserva, postventa, pagos, notificaciones y analítica para clientes y partners.
+> > Describe el modelo de componentes de TravelHub, el cual define cómo se organiza el sistema a nivel de servicios y canales para soportar el flujo transaccional de búsqueda, disponibilidad, reserva, postventa, pagos, notificaciones y analítica para clientes y partners.
 
 
 
