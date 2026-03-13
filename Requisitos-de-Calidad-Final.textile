@@ -370,4 +370,26 @@
   </tr>
 </table>
 
+<br>
 
+<h2> *Backlog de Arquitectura*</h2>
+
+"Backlog de Arquitectura - Final":https://202611-misw4501-proyecto-final-grupo12.atlassian.net/jira/software/projects/SCRUM/list?jql=project%20%3D%20SCRUM%20ORDER%20BY%20cf%5B10019%5D%20ASC&selectedIssue=SCRUM-52
+
+<br>
+
+<h2> *Tabla de Trazabilidad Arquitectónica*</h2>
+
+| ID HUA | Atributo de Calidad | Escenario | Descripción | Decisiones / Mecanismos Arquitectónicos |
+| HU-A01 | Desempeño | D1 | Búsqueda rápida y consistente de hospedajes | Indexación de búsquedas, caché distribuido (Redis), optimización de consultas |
+| HU-A02 | Desempeño | D2 | Consulta de disponibilidad en tiempo real | Cache de disponibilidad, consultas asincrónicas, read replicas |
+| HU-A03 | Escalabilidad | E1 | Autoescalado por país en momentos de alta demanda | Kubernetes HPA, balanceadores de carga, particionamiento por región |
+| HU-A04 | Escalabilidad | E2 | Soporte de picos de transacciones durante promociones o temporadas altas | Arquitectura basada en eventos, colas de mensajería, escalado horizontal |
+| HU-A05 | Disponibilidad | A1 | Failover regional activo-activo ante caída de una región | Multi-región, replicación de bases de datos, DNS con failover |
+| HU-A06 | Disponibilidad | A2 | Despliegues sin interrupción del servicio | Blue-Green deployment o rolling updates mediante CI/CD |
+| HU-A07 | Seguridad | S1 | Procesamiento seguro de pagos y cumplimiento de estándares | TLS, cifrado en tránsito y reposo, cumplimiento PCI DSS |
+| HU-A08 | Seguridad | S2 | Protección del acceso administrativo al sistema | Autenticación multifactor (MFA), control de acceso basado en roles (RBAC) |
+| HU-A09 | Mantenibilidad | M1 | Integración flexible con múltiples proveedores de pago | Patrón Adapter / Strategy para desacoplar integraciones externas |
+| HU-A10 | Mantenibilidad | M2 | Configuración dinámica de reglas fiscales y políticas de cancelación | Motor de reglas configurable, almacenamiento de configuraciones dinámicas |
+| HU-A11 | Confiabilidad | C1 | Garantizar consistencia en el proceso de reservas | Patrón Saga, consistencia eventual, mecanismos de compensación |
+| HU-A12 | Confiabilidad | C2 | Detección temprana de anomalías operativas | Observabilidad, logging centralizado, métricas y alertas |
