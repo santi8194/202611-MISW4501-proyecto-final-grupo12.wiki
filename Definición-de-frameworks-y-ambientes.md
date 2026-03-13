@@ -10,7 +10,7 @@
 Frameworks de Pruebas:
 * Pruebas Unitarias: Pytest
 * Pruebas de Integración: Pytest + Requests
-* Pruebas End-to-End (E2E): Pytest / Kraken
+* Pruebas End-to-End (E2E): Pytest / Cypress 
 * Pruebas de Concurrencia: Pytest + threading
 * Pruebas de Seguridad (básicas): OWASP ZAP (free)
 
