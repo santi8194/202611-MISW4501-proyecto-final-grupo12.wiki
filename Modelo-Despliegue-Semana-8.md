@@ -5,6 +5,7 @@ Esta vista del **Diagrama de Despliegue** describe la infraestructura física y 
 ---
 
 ## 1. Diagrama de Despliegue
+[Enlace a Draw.IO](https://app.diagrams.net/#G15vM0OrcvntO_y9bQBSvxvEsUkKK3szBP#%7B%22pageId%22%3A%22a9RZbZl0KBY1o7wJYOq1%22%7D)
 ![Despliegue Semana8](https://github.com/user-attachments/assets/b6274d9a-0a12-4626-9f32-e1fb9ad0fb88)
 
 ---
