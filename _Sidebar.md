@@ -96,7 +96,7 @@
 * [Modelo de Contexto](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Contexto)
 * [Vista de Información ](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Vista-de-Informaci%C3%B3n-Semana-5)
 * [Modelo de Componentes](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-de-Componentes-Final)
-* [Modelo de Despliegue](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-Despliegue-Semana-4)
+* [Modelo de Despliegue](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Modelo-Despliegue-Semana-8)
 ### Prototipo
 * [Prototipo Movil](https://www.figma.com/proto/3iHMHli56VYQBWOOXduu9F/TravelHub-Mobile?node-id=16-2&p=f&t=MUgYaHVAIioC76Y5-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=16%3A2&show-proto-sidebar=1)
 * [Prototipo Web Clientes](https://www.figma.com/proto/9z8wueeOtWC84I0r4lostY/TravelHubWeb?node-id=3-2528&t=7lfTeXHCFGKmcEgE-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A2528)
