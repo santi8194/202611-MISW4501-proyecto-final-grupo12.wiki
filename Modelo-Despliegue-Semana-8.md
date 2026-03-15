@@ -8,8 +8,7 @@ Esta vista del **Diagrama de Despliegue** describe la infraestructura física y 
 
 [Enlace a Draw.IO](https://app.diagrams.net/#G15vM0OrcvntO_y9bQBSvxvEsUkKK3szBP#%7B"pageId"%3A"a9RZbZl0KBY1o7wJYOq1"%7D)
 
-
-![Despliegue Semana8](https://github.com/user-attachments/assets/90198997-c827-4644-b1f0-8d2475bef625)
+![Despliegue Semana8](https://github.com/user-attachments/assets/cdf9d7d2-e7be-42ba-b975-3daf1105a390)
 
 ---
 
