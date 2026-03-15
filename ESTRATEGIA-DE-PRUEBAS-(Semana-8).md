@@ -133,7 +133,7 @@ Validar que el MVP de TravelHub cumple con los requisitos funcionales y atributo
 **Objetivos Específicos:**
 
 1. **Pruebas Unitarias**
-   - Cobertura ≥ 85% para servicios críticos (Booking, PMS, Payment)
+   - Debido a las restricciones de tiempo del proyecto (80 horas totales) y al enfoque en un MVP funcional, las pruebas unitarias con cobertura ≥85% se aplicarán únicamente a microservicios críticos del flujo transaccional de reservas.(Booking, PMS, Payment).
    - Validar lógica de negocio (cálculo de tarifas, hold de inventario, reembolsos)
    - Detectar regresiones en cambios de código
 
