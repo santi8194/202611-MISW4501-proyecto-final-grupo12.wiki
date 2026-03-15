@@ -175,7 +175,7 @@ Validar que el MVP de TravelHub cumple con los requisitos funcionales y atributo
    - Reporte de incidencias
 
 9. **Pruebas de Internacionalización (i18n)**
-   - Correcta visualización de monedas (USD, COP, PEN, CLP, ARS, MXN)
+   - Correcta visualización de monedas (USD, COP)
    - Formato regional de fechas y números
    - Manejo de locale en frontend web y aplicación móvil
 
