@@ -267,7 +267,7 @@ La fase de experimentación arquitectónica (30 H/H) está incluida dentro del p
 
 ### 3.1 Matriz TNT - Tipos, Niveles y Técnicas
 
-Se agrega la priorización en la ultima columna. 
+La matriz TNT prioriza flujos críticos del MVP, por lo que algunas pruebas no funcionales se ejecutan de manera focalizada o experimental, en lugar de cobertura completa del sistema.
 
 | ID | Componente | Nivel | Tipo | Técnica | Herramientas | Objetivo Crítico | Automatización | Prioridad (MVP) |
 |----|-----------|-------|------|---------|-------------|------------------|----------------|----------------|
