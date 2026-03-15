@@ -125,10 +125,12 @@ Las funcionalidades core del MVP de TravelHub se definen a partir de las Histori
 **Objetivo Primario:**
 Validar que el MVP de TravelHub cumple con los requisitos funcionales y atributos de calidad definidos, especialmente en:
 - **Desempeño**: Búsqueda ≤ 800ms (p95), Detalle ≤ 500ms, Disponibilidad ≤ 200ms (p99)
-- **Escalabilidad**: Soportar 600 usuarios concurrentes por país sin degradación
-- **Disponibilidad**: Funcionalidad crítica bajo fallo de nodo individual
-- **Seguridad**: Cumplimiento PCI-DSS 3.2.1, encriptación TLS 1.2+, sin almacenamiento de datos de tarjeta
-- **Confiabilidad**: Consistencia de inventario, manejo de concurrencia, transaccionalidad
+- **Escalabilidad**: Evaluación de comportamiento bajo carga moderada en el servicio de búsqueda
+- **Disponibilidad**: Funcionalidad crítica bajo fallo de nodo individual (Flujo de reserva operativo ante fallo parcial)
+- **Seguridad**: Verificación de tokenización y no persistencia de datos sensibles.
+- **Confiabilidad**: Consistencia de inventario y manejo de concurrencia en reservas
+
+Debido a que TravelHub se encuentra en fase MVP, la estrategia de pruebas se enfoca en validar los atributos de calidad que impactan directamente el flujo de búsqueda y reserva, dejando validaciones completas de escalabilidad y cumplimiento para iteraciones posteriores.
 
 **Objetivos Específicos:**
 
