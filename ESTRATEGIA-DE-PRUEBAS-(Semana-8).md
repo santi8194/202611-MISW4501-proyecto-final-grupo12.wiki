@@ -301,6 +301,7 @@ La matriz TNT prioriza flujos críticos del MVP, por lo que algunas pruebas no f
 
 La matriz TNT del proyecto I prioriza los flujos de mayor riesgo funcional y no funcional. Las pruebas de rendimiento y seguridad se abordan de forma focalizada y experimental, con el objetivo de reducir incertidumbre técnica y validar supuestos de diseño.
 
+Las pruebas de comportamiento offline y sincronización no se incluyen en esta iteración debido a restricciones de tiempo del MVP.
 
 ## 3. DISTRIBUCIÓN DE ESFUERZO
 
