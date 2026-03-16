@@ -111,7 +111,7 @@
 * [Lecciones Aprendidas](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Lecciones-Aprendidas)
 
 ### Experimento
-* [Experimento - Concurrencia Reserva misma habitación y Fecha](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Experimento-Caso-4-%E2%80%90-Concurrencia-Misma-Habitacion-y-Fecha)
+* [Experimento - Concurrencia Reserva misma habitacion y Fecha](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Experimento-Caso-4-%E2%80%90-Concurrencia-Misma-Habitacion-y-Fecha)
 * [Experimento - Resultados](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Experimento-Resultados-Saga-Semana-7)
 * [Experimento - Codigo](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/tree/develop)
 
