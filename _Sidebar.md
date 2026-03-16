@@ -101,6 +101,8 @@
 * [Prototipo Movil](https://www.figma.com/proto/3iHMHli56VYQBWOOXduu9F/TravelHub-Mobile?node-id=16-2&p=f&t=MUgYaHVAIioC76Y5-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=16%3A2&show-proto-sidebar=1)
 * [Prototipo Web Clientes](https://www.figma.com/proto/9z8wueeOtWC84I0r4lostY/TravelHubWeb?node-id=3-2528&t=7lfTeXHCFGKmcEgE-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A2528)
 * [Prototipo Web Partners](https://www.figma.com/proto/9z8wueeOtWC84I0r4lostY/TravelHubWeb?node-id=150-1032&p=f&t=Au5IGeAPmdkC4jJ4-1&scaling=scale-down&content-scaling=fixed&page-id=40%3A2863&starting-point-node-id=150%3A1032)
+* [Guía de usuario](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Guía-de-usuario-prototipos-web-y-mobile)
+
 ### Estrategia de Pruebas
 * [Estrategia de Pruebas](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/ESTRATEGIA-DE-PRUEBAS-(Semana-8))
 
