@@ -107,6 +107,9 @@
 ### Estrategia de Pruebas
 * [Estrategia de Pruebas](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/ESTRATEGIA-DE-PRUEBAS-(Semana-8))
 
+### Lecciones Aprendidas
+* [Lecciones Aprendidas](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Lecciones-Aprendidas)
+
 ### Experimento
 * [Experimento - Resultados](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/wiki/Experimento-Resultados-Saga-Semana-7)
 * [Experimento - Codigo](https://github.com/santi8194/202611-MISW4501-proyecto-final-grupo12/tree/develop)
