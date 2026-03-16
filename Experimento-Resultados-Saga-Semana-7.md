@@ -6,7 +6,7 @@
 
 ## Caso 3 -  Resiliencia del Sistema ante reinicio del MicroServicio Payments
 [Caso 3 — Resiliencia ante la caída de un servicio.pdf](https://drive.google.com/file/d/1K6e7Wgo4g9CKteuAfIIPua6-aGcc6sQA/view?usp=sharing)
-## Caso 4 — Concurrencia sobre la misma habitación
+## Caso 4 — Concurrencia sobre la misma habitación y fecha
 
 [CASO 4 Concurrencia sobre la misma habitación y fecha](https://drive.google.com/file/d/1yqS83BpjJzoNfz7OvGo6qQAcgJHNkbIP/view?usp=sharing)
 
