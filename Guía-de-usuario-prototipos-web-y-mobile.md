@@ -20,7 +20,7 @@ La guía está orientada a:
 * Clientes (web y mobile)
 * Partners (web)
 
-Una guía de usuario efectiva explica qué hace el sistema y cómo usarlo mediante instrucciones claras y estructuradas orientadas a tareas. ([[Instrktiv](https://instrktiv.com/en/user-manual-template/?utm_source=chatgpt.com)][1])
+Una guía de usuario efectiva explica qué hace el sistema y cómo usarlo mediante instrucciones claras y estructuradas orientadas a tareas.
 
 ---
 
@@ -40,7 +40,7 @@ La plataforma web para clientes permite buscar, comparar y reservar alojamientos
 * Selección de fechas.
 * Definición de número de huéspedes.
 
-[Insertar Pantallazo – Home]
+<img width="1129" height="638" alt="image" src="https://github.com/user-attachments/assets/0bad30b5-6906-407e-ad53-191165abacaf" />
 
 ---
 
@@ -50,7 +50,7 @@ La plataforma web para clientes permite buscar, comparar y reservar alojamientos
 * Filtros por precio, calificación y disponibilidad.
 * Ordenamiento por criterios.
 
-[Insertar Pantallazo – Resultados]
+<img width="630" height="766" alt="image" src="https://github.com/user-attachments/assets/e1a6ec8e-6d0e-4738-8d4d-307bfa1396bf" />
 
 ---
 
@@ -61,7 +61,7 @@ La plataforma web para clientes permite buscar, comparar y reservar alojamientos
 * Servicios incluidos.
 * Selección de habitación.
 
-[Insertar Pantallazo – Detalle]
+<img width="630" height="732" alt="image" src="https://github.com/user-attachments/assets/b063b60c-1221-4196-811e-b2e807761a8d" />
 
 ---
 
@@ -71,16 +71,30 @@ La plataforma web para clientes permite buscar, comparar y reservar alojamientos
 * Resumen de reserva.
 * Confirmación.
 
-[Insertar Pantallazo – Reserva]
+<img width="402" height="661" alt="image" src="https://github.com/user-attachments/assets/46d32778-f2b9-498f-bb83-8be834e6b904" />
 
 ---
 
-**5. Confirmación**
+**5. Pago**
+
+* Información de pago
+* Selección de método de pago con proveedor externo
+* Resumen del pedido
+
+<img width="403" height="664" alt="image" src="https://github.com/user-attachments/assets/0d495bc5-a8d3-41fb-a71b-798208e73670" />
+
+---
+
+**6. Confirmación**
 
 * Visualización del estado de la reserva.
 * Resumen final.
 
-[Insertar Pantallazo – Confirmación]
+<img width="507" height="718" alt="image" src="https://github.com/user-attachments/assets/64fbdfb7-5a24-4f44-8885-acb7d7e5b512" />
+
+---
+
+
 
 ---
 
