@@ -58,7 +58,7 @@ La autorización se implementa de forma distribuida mediante validación de clai
 
 ### 2.4 Core Services
 
-Los microservicios principales se despliegan en un clúster **ECS Fargate multi-AZ**, mientras que los servicios genéricos se despliegan como funciones Serverless, permitiendo resiliencia y autoescalado horizontal.
+Los microservicios principales se despliegan en un clúster **ECS Fargate multi-AZ**, mientras que los servicios de soporte se despliegan como funciones Serverless, permitiendo resiliencia y autoescalado horizontal.
 
 #### Servicios principales:
 
@@ -83,7 +83,14 @@ Los microservicios principales se despliegan en un clúster **ECS Fargate multi-
 
 * Gestión de partners y configuración operativa.
 
-#### Servicios genéricos:
+**Search Service**
+
+* Servicio orientado a consultas (modelo CQRS).
+* Mantiene un índice optimizado (OpenSearch) con datos del dominio.
+* Se actualiza mediante eventos publicados por servicios core.
+* Optimiza lecturas complejas (búsqueda, filtros, ranking).
+
+#### Servicios serverless:
 
 **Sync Service**
 
@@ -91,12 +98,7 @@ Los microservicios principales se despliegan en un clúster **ECS Fargate multi-
 * Normaliza eventos y los publica al broker.
 * Mantiene estado técnico (idempotencia y reintentos).
 
-**Search Service**
 
-* Servicio orientado a consultas (modelo CQRS).
-* Mantiene un índice optimizado (OpenSearch) con datos del dominio.
-* Se actualiza mediante eventos publicados por servicios core.
-* Optimiza lecturas complejas (búsqueda, filtros, ranking).
 ---
 
 ### 2.5 Eventos y Mensajería
